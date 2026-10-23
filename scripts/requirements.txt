@@ -10,7 +10,7 @@ attrs==26.1.0
     #   requests-cache
 cattrs==26.2.1
     # via requests-cache
-certifi==2026.7.22
+certifi==2026.10.19
     # via
     #   -r requirements.in
     #   requests
@@ -30,15 +30,15 @@ idna==3.20
     # via
     #   requests
     #   url-normalize
-multidict==7.0.0
+multidict==7.1.0
     # via -r requirements.in
-pillow==12.3.0
+pillow==13.0.0
     # via
     #   -r requirements.in
     #   colorgram-py
-platformdirs==4.12.2
+platformdirs==4.13.5
     # via requests-cache
-pycparser==3.0
+pycparser==3.12
     # via cffi
 pynacl==1.6.2
     # via -r requirements.in
