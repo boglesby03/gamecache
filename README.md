@@ -39,14 +39,14 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
 
 * [GitHub](https://github.com) account (free). We will store and share your database using GitHub Releases.
 * [BoardGameGeek](https://boardgamegeek.com) account (free). We will fetch all your games and game metadata from here.
-* Computer with Python 3.8-3.12 installed.
+* Computer with Python 3.14 installed (the version used by CI and the committed dependency lock).
    <details>
-      <summary>Using a newer Python version?</summary>
-      This project is tested with Python versions up to 3.12. If you are using a newer version (like 3.13+), you may need to regenerate the dependencies file. After installing `pip-tools` (`pip install pip-tools`), run the following command:
+   <summary>Using a different Python version?</summary>
+   The committed dependency lock targets Python 3.14. To use a different Python version, install `pip-tools` (`pip install pip-tools`) and regenerate the lock for that interpreter:
       ```bash
       pip-compile scripts/requirements.in -o scripts/requirements.txt
       ```
-      Then, proceed with the installation command in step 4.
+   Then install the regenerated dependencies and verify the project in that environment.
    </details>
 
 ## Getting started
@@ -152,7 +152,7 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
       <summary>Python installation help</summary>
 
       **If you don't have Python installed:**
-      * Download Python 3.12+ from https://python.org
+      * Download Python 3.14 from https://python.org
       * During installation, make sure to check "Add Python to PATH"
       * Restart your terminal/command prompt after installing
 
@@ -403,7 +403,7 @@ python scripts/enable_hourly_updates.py
 - Try the validation script: `python scripts/validate_setup.py`
 
 **"pip not found" or "python not found"**:
-- Make sure Python 3.8+ is installed from https://python.org
+- Make sure Python 3.14 is installed to use the committed dependency lock. For other versions, regenerate the lock as described in [Requirements](#requirements).
 - On Windows: Make sure "Add Python to PATH" was checked during installation
 - Try alternatives: `python3` instead of `python`, `pip3` instead of `pip`
 - On Windows: Try `py -m pip install -r scripts/requirements.txt`

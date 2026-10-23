@@ -36,10 +36,10 @@ jobs:
           fi
       - name: Checkout
         if: steps.enabled.outputs.enabled == 'true'
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Setup Python
         if: steps.enabled.outputs.enabled == 'true'
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: '3.14'
           cache: 'pip'
