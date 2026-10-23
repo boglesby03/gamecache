@@ -135,6 +135,27 @@
         }
       ]
     },
+    "9": {
+      "name": "El Caballero",
+      "short_description": "",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "11": {
+      "name": "Bohnanza",
+      "short_description": "",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "12": {
+      "name": "Ra",
+      "short_description": "",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "13": {
       "name": "Catan",
       "short_description": "Collect and trade resources to build up the island of Catan in this modern classic.",
@@ -307,6 +328,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=759931990",
           "note": "Catan Dice Game",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2359440463",
+          "note": "The Settlers of Catan+Expansions(Scriped)",
           "online": true
         }
       ]
@@ -2790,6 +2817,13 @@
         }
       ]
     },
+    "2816": {
+      "name": "Crossfire",
+      "short_description": "Outgun your opponents in this rapid fire real time marble shooter.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "2842": {
       "name": "TransAmerica",
       "short_description": "Connect your five cities across America on a shared rail network.",
@@ -4398,6 +4432,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2117012371",
           "note": "Arkham Horror - Base Set + Expansions",
           "online": true
+        },
+        {
+          "store": "Web",
+          "url": "https://arkham-horror-digital.marcelocfontoura.workers.dev/",
+          "note": "Arkham Horror 2nd Edition",
+          "online": true
         }
       ]
     },
@@ -4979,6 +5019,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=596417410",
           "note": "Merchants & Marauders",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2116335436",
+          "note": "Merchants & Marauders + SoG (Revised)",
           "online": true
         }
       ]
@@ -6197,6 +6243,12 @@
           "url": "https://en.boardgamearena.com/gamepanel?game=formulad",
           "note": "BGA Free",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2092460061",
+          "note": "Formula D: Big Box Mod",
+          "online": true
         }
       ]
     },
@@ -6810,6 +6862,12 @@
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/hansa-teutonica",
           "note": "Hansa Teutonica",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2505191951",
+          "note": "Hansa Teutonica Big Box 2021",
           "online": true
         }
       ]
@@ -7754,6 +7812,13 @@
           "online": true
         }
       ]
+    },
+    "67877": {
+      "name": "Anomia",
+      "short_description": "Try Anomia or use as an add-on to the main game",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
     },
     "67888": {
       "name": "Lords of Scotland",
@@ -12441,6 +12506,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1237112888",
           "note": "Splendor",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2423051936",
+          "note": "Splendor (Chinese)",
+          "online": true
         }
       ]
     },
@@ -12511,6 +12582,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3777088116",
           "note": "Maquis - Star Wars (ANDOR)",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2988034878",
+          "note": "Maquis (2021 edition - scripted)",
           "online": true
         }
       ]
@@ -14496,6 +14573,12 @@
           "url": "https://play.google.com/store/apps/details?id=com.fantasyflightgames.swdice",
           "note": "Star Wars Dice",
           "support_app": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3708938024",
+          "note": "Star Wars: Armada Expanded 2.0: Bought With Blood Money",
+          "online": true
         }
       ]
     },
@@ -14632,6 +14715,7 @@
         {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/703980/Star_Wars_Imperial_Assault__Legends_of_the_Alliance/",
+          "note": "Star Wars: Imperial Assault",
           "support_app": true
         },
         {
@@ -14668,6 +14752,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2180852424",
           "note": "Star Wars Imperial Assault Campaign Mission Guides",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2053535831",
+          "note": "Star Wars: Imperial Assault (Solo/Co-op)",
           "online": true
         }
       ]
@@ -24240,6 +24330,22 @@
           "url": "https://gamefound.com/projects/side-room-games/black-sonata-the-fair-youth"
         }
       ],
+      "android": [
+        {
+          "store": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.boardnaut.blacksonata",
+          "note": "Black Sonata",
+          "wishlisted": true
+        }
+      ],
+      "ios": [
+        {
+          "store": "App Store",
+          "url": "https://apps.apple.com/us/app/black-sonata-board-game/id6773453795",
+          "note": "Black Sonata",
+          "wishlisted": true
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -26794,6 +26900,21 @@
         }
       ]
     },
+    "248562": {
+      "name": "",
+      "short_description": "Command armies, gather spells and artifacts as you conquer a fantasy land.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1721301081",
+          "note": "Mage Knight Plus (Highly Scripted)",
+          "online": true
+        }
+      ]
+    },
     "248900": {
       "name": "Ceylon",
       "short_description": "Plant, harvest, and ship teas. Establish presence in Ceylon and develop technologies.",
@@ -29003,6 +29124,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3715851232",
           "note": "Weimar: The Fight for Democracy [Updated+]",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3789335261",
+          "note": "The Weimar Republic",
           "online": true
         }
       ]
@@ -32261,6 +32388,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2050138599",
           "note": "CARD PROMO - MARVEL CHAMPIONS",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2011437167",
+          "note": "Odysseus' Marvel Champions Custom Stuff",
+          "online": true
         }
       ]
     },
@@ -32464,7 +32597,15 @@
       "short_description": "Build networks of merchants along the roads and market towns of the Hanseatic League.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2505191951",
+          "note": "Hansa Teutonica Big Box 2021",
+          "online": true
+        }
+      ]
     },
     "287084": {
       "name": "Oriflamme",
@@ -35004,6 +35145,21 @@
         }
       ]
     },
+    "306482": {
+      "name": "Ice",
+      "short_description": "Lead a team of archeologists to search for artifacts on a frozen wasteland.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2333576686",
+          "note": "Ice",
+          "online": true
+        }
+      ]
+    },
     "306735": {
       "name": "Under Falling Skies",
       "short_description": "You alone command the forces of a city holding off invading aliens.",
@@ -36113,6 +36269,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2353670168",
           "note": "Dune - Imperium (Discord Community Edition)",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522149839",
+          "note": "Dune Uprising Bloodlines scripted",
           "online": true
         }
       ]
@@ -37375,6 +37537,12 @@
         }
       ],
       "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2931011437",
+          "note": "Terraforming Mars – Ares Expedition (New Script)",
+          "online": true
+        },
         {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2793118592",
@@ -39429,6 +39597,21 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "341974": {
+      "name": "Power Plants",
+      "short_description": "Grow a magical garden full of unique and powerful plants.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3810833640",
+          "note": "Power Plants [Scripted]",
+          "online": true
+        }
+      ]
+    },
     "342070": {
       "name": "Thunder Road: Vendetta",
       "short_description": "Crews race and shoot to win the race... or be the last car standing.",
@@ -40144,6 +40327,12 @@
           "note": "BGA Premium",
           "online": true,
           "monthly_subscription": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2821801578",
+          "note": "Azul: Queen's Garden",
+          "online": true
         }
       ]
     },
@@ -41356,7 +41545,15 @@
       "short_description": "Cooperatively lay tiles to keep the ghosts in check, but beware of haunted cemeteries",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2884567595",
+          "note": "Mists over Carcassonne",
+          "online": true
+        }
+      ]
     },
     "358216": {
       "name": "Thorgal: The Board Game",
@@ -47689,6 +47886,22 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
+      "android": [
+        {
+          "store": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.mantitagames.castlecombo&hl=en_US",
+          "note": "Castle Combo",
+          "wishlisted": true
+        }
+      ],
+      "ios": [
+        {
+          "store": "App Store",
+          "url": "https://apps.apple.com/ca/app/castle-combo/id6798749152",
+          "note": "Castle Combo",
+          "wishlisted": true
+        }
+      ],
       "pc": [
         {
           "store": "BGA",
@@ -48612,6 +48825,21 @@
         }
       ]
     },
+    "425549": {
+      "name": "Moon Colony Bloodbath",
+      "short_description": "Whatever can go wrong will go wrong. Players compete to keep their colonists alive.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Web",
+          "url": "https://mcb.games.dev/",
+          "note": "Moon Colony Bloodbath",
+          "online": true
+        }
+      ]
+    },
     "426318": {
       "name": "7th Inning Stretch",
       "short_description": "Build a championship caliber baseball team",
@@ -48662,6 +48890,13 @@
     "427509": {
       "name": "Gamma Guild",
       "short_description": "Manage your Guild's strengths and perks to complete 12 quests before time runs out.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "428031": {
+      "name": "Let's Go! To Japan: Matsuri Edition",
+      "short_description": "Create a travel itinerary and go on your dream vacation to Japan.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
@@ -49107,6 +49342,13 @@
           "url": "https://gamefound.com/en/projects/cmon/the-dead-keep/updates/16"
         }
       ]
+    },
+    "432456": {
+      "name": "dnup",
+      "short_description": "Flip cards to get the right numbers and ditch your cards.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
     },
     "432527": {
       "name": "Ethnos: 2nd Edition",
@@ -49583,6 +49825,12 @@
           "note": "BGA Premium",
           "online": true,
           "monthly_subscription": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3810110716",
+          "note": "Forest Shuffle: Dartmoor + Exmoor [Scripted]",
+          "online": true
         }
       ]
     },
@@ -50386,6 +50634,13 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "452742": {
+      "name": "Star Wars: Unlimited – Intro Battle: Hoth",
+      "short_description": "Imperial forces invade Echo Base.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "453134": {
       "name": "Storybook Saga",
       "short_description": "A solo game where classic heroes take on classic villains.",
@@ -51019,6 +51274,13 @@
         }
       ]
     },
+    "460428": {
+      "name": "Cat Trick",
+      "short_description": "Collect colorful toys by winning tricks. But: too much greed makes your stash crash!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "461919": {
       "name": "Wine & Cheese",
       "short_description": "Beat your opponent by cleverly balancing your production of wine and cheese.",
@@ -51346,7 +51608,15 @@
       "short_description": "A bigger sushi-drafting showdown with all-new cards and menus.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3793112104",
+          "note": "Sushi Go Party! Chef's Special [Scripted]",
+          "online": true
+        }
+      ]
     },
     "468108": {
       "name": "River Valley Jewelcraft",
@@ -51575,6 +51845,20 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "475972": {
+      "name": "Unmatched: Slay the Spire",
+      "short_description": "The iconic warriors from Slay the Spire join the Unmatched universe.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "475989": {
+      "name": "Lorenzo il Magnifico: Prima Lux",
+      "short_description": "Return to Lorenzo's court and discover how magnificent it has become.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "477957": {
       "name": "DC Deck-Building Game: Green Lantern Corps",
       "short_description": "Take the oath and join the Green Lantern Corps!",
@@ -51592,6 +51876,62 @@
           "url": "https://www.kickstarter.com/projects/cze/dc-dbg-glc"
         }
       ]
+    },
+    "478643": {
+      "name": "Star Trek: Captain's Chair – Resistance is Futile",
+      "short_description": "More Star Trek Captains and cards for the game.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "478656": {
+      "name": "Hobbit: Riddles in the Dark, The",
+      "short_description": "Join Bilbo Baggins in a battle of wits against the mysterious Gollum!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "478890": {
+      "name": "Yourshire",
+      "short_description": "Lead a team of archeologists to search for artifacts on a frozen wasteland.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "479039": {
+      "name": "Fantasy Realms: Egyptian Legends",
+      "short_description": "",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "479347": {
+      "name": "Cheap Date",
+      "short_description": "Perfect balance might unlock a second date.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "479350": {
+      "name": "Intertwined",
+      "short_description": "Intertwine - Connecting items that are more complexly, not just linearly, connected.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "479457": {
+      "name": "Braided Skies",
+      "short_description": "Soar across a topographical map in airships to share wonders with tourists.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "480302": {
+      "name": "Doom Machine: Death Hack",
+      "short_description": "Hack nodes to cripple and destroy an ever-growing biomechanical horror.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
     }
   }
 }
