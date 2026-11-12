@@ -137,21 +137,21 @@
     },
     "9": {
       "name": "El Caballero",
-      "short_description": "",
+      "short_description": "Discover and control the new world by establishing influence on the edges of islands.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
     },
     "11": {
       "name": "Bohnanza",
-      "short_description": "",
+      "short_description": "Farm and trade beans to earn the most coins in this classic card game.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
     },
     "12": {
       "name": "Ra",
-      "short_description": "",
+      "short_description": "Fancy an auction to acquire ancient monuments, pharaohs, and relics? Invoke Ra!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
@@ -411,7 +411,7 @@
     },
     "42": {
       "name": "Tigris & Euphrates",
-      "short_description": "",
+      "short_description": "Keep your Mesopotamian civilization in perfect balance through revolutions and wars.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -1516,7 +1516,7 @@
     },
     "552": {
       "name": "Bus",
-      "short_description": "",
+      "short_description": "TExpand your bus line and maybe bend time in this worker placement classic!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -4779,7 +4779,7 @@
     },
     "22345": {
       "name": "Yspahan",
-      "short_description": "",
+      "short_description": "Take dice from the tower to stock souks with goods and manipulate the camel train.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -7960,7 +7960,7 @@
     },
     "70149": {
       "name": "Ora et Labora",
-      "short_description": "",
+      "short_description": "Build and manage a monastery in medieval Europe, balancing resources and monks.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -8764,7 +8764,7 @@
     },
     "95103": {
       "name": "Fortune and Glory: The Cliffhanger Game",
-      "short_description": "",
+      "short_description": "Feel like Indiana Jones on the hunt for ancient artifacts around the world.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -9078,7 +9078,7 @@
           "store": "Steam",
           "url": "https://store.steampowered.com/app/3216750/Caverna/",
           "note": "Caverna",
-          "wishlisted": true
+          "owned": true
         },
         {
           "store": "BGA",
@@ -11624,7 +11624,7 @@
     },
     "143519": {
       "name": "Quantum",
-      "short_description": "",
+      "short_description": "Puzzle your way to victory through clever positioning to dominate the galaxy.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -14508,7 +14508,7 @@
     },
     "163474": {
       "name": "V-Commandos/V-Sabotage",
-      "short_description": "",
+      "short_description": "Get your team in, complete your mission, then get out with minimal casualties.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -14796,7 +14796,7 @@
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1837550/Biblios_Dice/",
           "note": "Biblios Dice",
-          "wishlisted": true
+          "owned": true
         }
       ]
     },
@@ -14830,7 +14830,7 @@
     },
     "165346": {
       "name": "Mint Tin Pirates",
-      "short_description": "",
+      "short_description": "High seas pirate battles sized to fit in a buccaneer's coat pocket.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -14944,7 +14944,7 @@
     },
     "166571": {
       "name": "Tramways",
-      "short_description": "",
+      "short_description": "Ensure your citizens' happiness by delivering them swiftly across your rail network.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -19708,7 +19708,7 @@
     },
     "197097": {
       "name": "Four Against Darkness",
-      "short_description": "",
+      "short_description": "It's all up to you to kick down the door, check for traps, and try to survive!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -21853,7 +21853,7 @@
     },
     "212516": {
       "name": "Keyper",
-      "short_description": "",
+      "short_description": "Innovative worker placement game covering four seasons in Keydom.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -25983,7 +25983,7 @@
     },
     "242520": {
       "name": "All Bridges Burning: Red Revolt and White Guard in Finland, 1917-1918",
-      "short_description": "",
+      "short_description": "Decide the fate of Finland as one of three factions in COIN: Volume X.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -26412,6 +26412,22 @@
           "name": "Orchard: 9 card solitaire game",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/sideroomgames/orchard"
+        }
+      ],
+      "android": [
+        {
+          "store": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.vientomsa.orchard",
+          "note": "Orchard",
+          "wishlisted": true
+        }
+      ],
+      "ios": [
+        {
+          "store": "App Store",
+          "url": "https://apps.apple.com/us/app/orchard-mobile/id6775655935",
+          "note": "Orchard Mobile",
+          "wishlisted": true
         }
       ],
       "pc": [
@@ -27303,7 +27319,7 @@
     },
     "252153": {
       "name": "Tang Garden",
-      "short_description": "",
+      "short_description": "Design and landscape a garden with majestic vistas gazed upon by noblemen.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [
@@ -32785,7 +32801,7 @@
     },
     "290236": {
       "name": "Canvas",
-      "short_description": "",
+      "short_description": "Artistically layer your paintings to create a masterpiece and win the Best in Show!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [
@@ -33255,7 +33271,7 @@
     },
     "295103": {
       "name": "Almoravid: Reconquista and Riposte in Spain 1085-1086",
-      "short_description": "",
+      "short_description": "Muslims and Christians levy and supply their lords to clash over Spain.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [
@@ -34805,7 +34821,7 @@
     },
     "302336": {
       "name": "Marvel Villainous: Infinite Power",
-      "short_description": "",
+      "short_description": "Claim Infinite Power as one of many Marvel Villains in the next chapter of Villainous",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -35774,7 +35790,7 @@
     },
     "312618": {
       "name": "Flourish",
-      "short_description": "",
+      "short_description": "Neighbors strive to create the most beautiful garden.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -36309,7 +36325,7 @@
     },
     "317119": {
       "name": "Spring and Autumn: Story of China",
-      "short_description": "",
+      "short_description": "An immersive 4x game set during a unique period of China's history",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -39971,7 +39987,7 @@
     },
     "343905": {
       "name": "Boonlake",
-      "short_description": "",
+      "short_description": "Build, raise cattle, expand and explore in a fictional Western US region.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -40042,7 +40058,7 @@
     },
     "344925": {
       "name": "Bardwood Grove",
-      "short_description": "",
+      "short_description": "Craft songs, tell tales, play shows, save creatures, and boast to earn glory!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -40522,7 +40538,7 @@
     },
     "348073": {
       "name": "Crescent Moon",
-      "short_description": "",
+      "short_description": "An ambitious asymmetric area control game of tense negotiations.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -42436,6 +42452,13 @@
         }
       ]
     },
+    "364641": {
+      "name": "Joan of Arc: Orléans Draw & Write",
+      "short_description": "A “Draw and Write” adaptation of the game Orléans.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "364766": {
       "name": "MicroMacro: Crime City – All In",
       "short_description": "Once more you solve murder cases in crime city.",
@@ -42794,7 +42817,7 @@
     },
     "367041": {
       "name": "Scholars of the South Tigris",
-      "short_description": "",
+      "short_description": "Gather scrolls and bring them back to the House of Wisdom to be translated.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [
@@ -44910,7 +44933,7 @@
     },
     "381819": {
       "name": "Zhanguo: The First Empire",
-      "short_description": "",
+      "short_description": "Assist the Emperor and build a new era for China!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -45144,7 +45167,7 @@
     },
     "383360": {
       "name": "Flock Together",
-      "short_description": "",
+      "short_description": "Level up your teammates and fight off the predators before the final season ends!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -46316,7 +46339,7 @@
     },
     "396989": {
       "name": "Evenfall",
-      "short_description": "",
+      "short_description": "The battle for the Enchanted Throne begins!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -47193,6 +47216,13 @@
           "online": true
         }
       ]
+    },
+    "407317": {
+      "name": "Cascadia: Rolling Hills",
+      "short_description": "Flip-and-roll-and-write to create the prairie landscapes of Cascadia!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
     },
     "407343": {
       "name": "Ironwood",
@@ -48384,7 +48414,7 @@
     },
     "421208": {
       "name": "Wrath of Fire Mountain",
-      "short_description": "",
+      "short_description": "Claim territory with cavemen, hatch dinosaur eggs, or appease the volcano!",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
@@ -49412,6 +49442,13 @@
           "url": "https://gamefound.com/en/projects/cmon/dmd-forbidden-reaches/updates/72"
         }
       ]
+    },
+    "433891": {
+      "name": "Urban Sketchers",
+      "short_description": "Manage resources, draw iconic scenes, and master the world of urban art!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
     },
     "434425": {
       "name": "General Orders: Sengoku Jidai",
@@ -50992,6 +51029,13 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "456236": {
+      "name": "Queen Alice",
+      "short_description": "Rivals in the court strive to crown Alice as the White or the Red Queen.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "456364": {
       "name": "Claustrophobia 1692",
       "short_description": "Battle infernal forces from the depths of Hell.",
@@ -51281,6 +51325,13 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "460716": {
+      "name": "Enchanted Ivy",
+      "short_description": "Handle eccentric guests while cultivating the magical ivy covering your walls.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "461919": {
       "name": "Wine & Cheese",
       "short_description": "Beat your opponent by cleverly balancing your production of wine and cheese.",
@@ -51433,6 +51484,13 @@
         }
       ]
     },
+    "463605": {
+      "name": "Hell of a Deal",
+      "short_description": "A cooperative poker game against The Devil Himself!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "463717": {
       "name": "Happiest Cat In The World, The",
       "short_description": "Build the best apartment for your cat by purchasing the best attractions and letting.",
@@ -51573,6 +51631,13 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "466678": {
+      "name": "Forest Rivals",
+      "short_description": "Bears and bees battle through the forest for control of honeyed hives.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "466720": {
       "name": "Hitman: The Board Game",
       "short_description": "1-4 players work to be the first to assassinate the target.",
@@ -51675,6 +51740,13 @@
     "469328": {
       "name": "Fury of Dracula (Fifth Edition)",
       "short_description": "Hunt for Dracula in a deduction game inspired by Bram Stoker's classic novel.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "469383": {
+      "name": "Greenwood",
+      "short_description": "Gather companions from different clans to free the mystical creatures of Greenwood.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
@@ -51845,6 +51917,13 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "475440": {
+      "name": "Upland & Prairie",
+      "short_description": "Embark on a map-drawing adventure, and save the world along the way!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "475972": {
       "name": "Unmatched: Slay the Spire",
       "short_description": "The iconic warriors from Slay the Spire join the Unmatched universe.",
@@ -51854,6 +51933,13 @@
     },
     "475989": {
       "name": "Lorenzo il Magnifico: Prima Lux",
+      "short_description": "Return to Lorenzo's court and discover how magnificent it has become.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "475990": {
+      "name": "Lorenzo il Magnifico: Maiestas",
       "short_description": "Return to Lorenzo's court and discover how magnificent it has become.",
       "rulebooks": [],
       "supplemental_files": [],
@@ -51926,9 +52012,44 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "480084": {
+      "name": "Cartographers Adventures",
+      "short_description": "Embark on a map-drawing adventure, and save the world along the way!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "480161": {
+      "name": "Anomia: Promotional Edition",
+      "short_description": "Try Anomia or use as an add-on to the main game",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "480302": {
       "name": "Doom Machine: Death Hack",
       "short_description": "Hack nodes to cripple and destroy an ever-growing biomechanical horror.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "481281": {
+      "name": "Flip 7: The 12 Days of Flipmas",
+      "short_description": "All-new special cards can help or hurt your opponents - and you!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "481557": {
+      "name": "Helvetia: Second Edition",
+      "short_description": "Updated and upgraded edition of a lively town-building eurogame set in the Swiss Alps",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "482565": {
+      "name": "Lord of the Rings: The Return of the King – Trick-Taking Game, The",
+      "short_description": "The conclusion of J.R.R. Tolkien’s classic story in the form of trick-taking",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
