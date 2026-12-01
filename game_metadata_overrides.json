@@ -335,6 +335,18 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2359440463",
           "note": "The Settlers of Catan+Expansions(Scriped)",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847680596",
+          "note": "The Settlers of Catan – Scripted + New UI",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=588314703",
+          "note": "Catan Vanilla - Most comfortable - Customisable",
+          "online": true
         }
       ]
     },
@@ -1106,6 +1118,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=687155539",
           "note": "Risk",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2453605907",
+          "note": "Risk Napoleon 2nd Ed.",
+          "online": true
         }
       ]
     },
@@ -1583,7 +1601,15 @@
       "short_description": "Can the prisoners evade the Germans and escape the notorious prison camp?",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2060195012",
+          "note": "Escape from Colditz",
+          "online": true
+        }
+      ]
     },
     "760": {
       "name": "Battle Line",
@@ -2135,6 +2161,12 @@
         {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=848552603",
+          "note": "Clue",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=499253939",
           "note": "Clue",
           "online": true
         }
@@ -4383,7 +4415,13 @@
       "short_description": "Work as a team to save the town of Arkham from monsters and a Great Old One.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Arkham Horror Remastered - Vault Series",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/asmodee/arkham-horror"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -4490,6 +4528,21 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "17392": {
+      "name": "Here I Stand",
+      "short_description": "Europe in conflict during the Protestant Reformation of the 16th century.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1466187317",
+          "note": "Here I Stand - 500th Anniversary Edition [ENG]",
+          "online": true
+        }
+      ]
+    },
     "17405": {
       "name": "1846: The Race for the Midwest",
       "short_description": "Finance, build, and run railways in the American Midwest.",
@@ -4537,11 +4590,6 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [
-        {
-          "name": "Lord of the Rings: The Confrontation",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/ghost-galaxy-games/lord-of-the-rings-the-confrontation-ultimate-edition"
-        },
         {
           "name": "Lord of the Rings: The Confrontation",
           "site": "Gamefound",
@@ -4889,6 +4937,12 @@
           "url": "https://www.brettspielwelt.de/Spiele/DieSaeulenDerErde/",
           "note": "Die Saeulen der Erde",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=698823294",
+          "note": "Pillars of the Earth, The w/ Expansion (Scripted) [ENG]",
+          "online": true
         }
       ]
     },
@@ -5026,6 +5080,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2116335436",
           "note": "Merchants & Marauders + SoG (Revised)",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845367102",
+          "note": "Merchants & Marauders (Colors of War)",
+          "online": true
         }
       ]
     },
@@ -5090,6 +5150,21 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
+    },
+    "26566": {
+      "name": "Hoemsteaders",
+      "short_description": "Homesteaders in the old west build a frontier settlement up into a town.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1081332816",
+          "note": "Hoemsteaders",
+          "online": true
+        }
+      ]
     },
     "26997": {
       "name": "1989: Dawn of Freedom",
@@ -5234,6 +5309,12 @@
           "url": "https://store.steampowered.com/app/595930/Steam_Rails_to_Riches/",
           "note": "Steam with USA-Canada Map, Carcassonne Map, Southwestern Map, Northern England Map, Belgium & Luxenberg Map",
           "owned": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=647328001",
+          "note": "Steam",
+          "online": true
         }
       ]
     },
@@ -5764,6 +5845,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3685323205",
           "note": "Stone Age",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=389777819",
+          "note": "Stone Age",
+          "online": true
         }
       ]
     },
@@ -5772,7 +5859,13 @@
       "short_description": "Being close is what counts in this game about animal characteristics.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Fauna - The Animal Trivia Game",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/rathskellers/fauna-the-animal-trivia-game"
+        }
+      ]
     },
     "35503": {
       "name": "Ra: The Dice Game",
@@ -5856,6 +5949,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=964542273",
           "note": "Le Havre [Scripted]",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=580747010",
+          "note": "Le Havre",
           "online": true
         }
       ]
@@ -6543,6 +6642,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=260424768",
           "note": "Dixit",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1582889600",
+          "note": "Dixit Scripted",
+          "online": true
         }
       ]
     },
@@ -6732,6 +6837,21 @@
         }
       ]
     },
+    "40831": {
+      "name": "Pillars of the Earth: Builders Duel, The",
+      "short_description": "Face off in a race to build a cathedral as a monk or a fortress as a noble.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=641683023",
+          "note": "Pillars of the Earth, The: Builders Duel (Scripted) [ENG]",
+          "online": true
+        }
+      ]
+    },
     "41010": {
       "name": "My First Carcassonne",
       "short_description": "Complete roads and get all your meeples out first, a twist on a classic tile game.",
@@ -6869,6 +6989,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2505191951",
           "note": "Hansa Teutonica Big Box 2021",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1345939486",
+          "note": "Hansa Teutonica w/ Expansions [ENG]",
+          "online": true
         }
       ]
     },
@@ -6928,6 +7054,21 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3317548115",
           "note": "Assyria",
+          "online": true
+        }
+      ]
+    },
+    "43528": {
+      "name": "World Without End",
+      "short_description": "A board game based on the novel by Ken Follett, a sequel to The Pillars of the Earth.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1117665144",
+          "note": "World Without End",
           "online": true
         }
       ]
@@ -7616,6 +7757,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=899632172",
           "note": "Innovation & Echoes expansion",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1731226684",
+          "note": "Innovation 3rd Edition (Scripted)",
+          "online": true
         }
       ]
     },
@@ -7670,6 +7817,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2088866130",
           "note": "Forbidden Island (Fully Automated Scripting)",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=382321893",
+          "note": "Forbidden Island w/fixes",
+          "online": true
         }
       ]
     },
@@ -7678,7 +7831,13 @@
       "short_description": "Fantasy heroes join forces and cards to defeat the ever advancing enemy hordes.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Defenders of the Realm: Definitive Edition",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/greater-than-games/defenders-of-the-realm"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -7939,6 +8098,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2081630525",
           "note": "7 Wonders [Scripted] [Fixed]",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2123310254",
+          "note": "srednoW 6+1 Gold Edition (Scripted) [ENG]",
           "online": true
         }
       ]
@@ -9801,6 +9966,12 @@
           "url": "https://www.yucata.de/en/GameInfo/Targi",
           "note": "Targi",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=633270930",
+          "note": "Targi w/ Action Tokens (Scripted) [ENG]",
+          "online": true
         }
       ]
     },
@@ -9985,11 +10156,6 @@
           "name": "Robinson Crusoe: Adventures on the Cursed Island",
           "site": "Gamefound",
           "url": "https://gamefound.com/projects/portalgames/robinson-crusoe-collectors-edition"
-        },
-        {
-          "name": "Robinson Crusoe: Adventures on the Cursed Island",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/projects/draft/ge2z6ah81pgpz59whhzkwob8mk9"
         }
       ],
       "android": [
@@ -11321,6 +11487,14 @@
           "site": "Gamefound",
           "url": "https://gamefound.com/en/projects/phalanx/-hands-in-the-sea"
         }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1520099693",
+          "note": "Hands in the Sea",
+          "online": true
+        }
       ]
     },
     "137297": {
@@ -12198,7 +12372,13 @@
       "short_description": "Compete head-to-head to create the most powerful deck of spaceships and bases.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Star Realms Conquest",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/wise-wizard-games/star-realms-conquest"
+        }
+      ],
       "pc": [
         {
           "store": "Steam",
@@ -12348,7 +12528,13 @@
       "short_description": "An app-optional Werewolf that lasts but a single night. Wolves and villagers beware!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "One Night Ultimate Werewolf",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/tedalspach/1-night-onlyone-night-ultimate-werewolf-in-time-fo"
+        }
+      ],
       "android": [
         {
           "store": "Play Store",
@@ -12543,7 +12729,7 @@
         {
           "name": "Maquis",
           "site": "Gamefound",
-          "url": "https://gamefound.com/projects/side-room-games/maquis/users/joinproject"
+          "url": "https://gamefound.com/projects/side-room-games/maquis"
         },
         {
           "name": "Maquis",
@@ -13402,6 +13588,24 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "156858": {
+      "name": "Black Orchestra",
+      "short_description": "Team up to conceive and enact a plot to assassinate Hitler.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Black Orchestra",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/gamesalute/black-orchestra"
+        },
+        {
+          "name": "Black Orchestra: Resistance Expansion, and Valkyrie Stand-Alone Game",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/tabletop-tycoon/black-orchestra-resistance-expansion-and-valkyrie-stand-alone-game"
+        }
+      ]
+    },
     "156943": {
       "name": "Saint Petersburg (Second Edition)",
       "short_description": "Hire workers and influence aristocrats to build prestigious buildings!",
@@ -13636,7 +13840,13 @@
       "short_description": "Command a mercenary army in a steampunk-influenced renaissance universe,",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Dogs of War",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/play-to-z/dogs-of-war"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -13879,6 +14089,11 @@
           "name": "Conan",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/monolithboardgames/conan"
+        },
+        {
+          "name": "Tales of Tortage and Zamora",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/monolithboardgames/conan-by-monolith-tales-of-tortage-and-zamora"
         }
       ],
       "android": [
@@ -14284,12 +14499,6 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3548857149",
           "note": "Pandemic Legacy: Season 1",
           "online": true
-        },
-        {
-          "store": "Tabletop Simulator",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2486331092",
-          "note": "Pandemic Legacy Season 0",
-          "online": true
         }
       ]
     },
@@ -14420,6 +14629,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3272411703",
           "note": "Custom Spirit - Tempest of the Island's Ire",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845031785",
+          "note": "Spirit Island [5p Fix]",
+          "online": true
         }
       ]
     },
@@ -14428,7 +14643,13 @@
       "short_description": "No ordinary game of Werewolf as now everyone has special roles. Werewolves beware!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "One Night Ultimate Werewolf DAYBREAK",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/tedalspach/one-night-ultimate-werewolf-daybreak"
+        }
+      ],
       "android": [
         {
           "store": "Play Store",
@@ -14656,7 +14877,13 @@
       "short_description": "Create mighty combinations, write epic legends, and earn the favour of the Gods.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Elysium: Pantheon Edition",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/lucky-duck-games/elysium-pantheon-edition"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -16165,6 +16392,12 @@
           "url": "https://tabletopia.com/games/orleans public",
           "note": "Orléans: Deluxe Edition",
           "monthly_subscription": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=658319885",
+          "note": "Orléans w/ Trade & Intrigue (Scripted) [ENG]",
+          "online": true
         }
       ]
     },
@@ -18367,7 +18600,15 @@
       "short_description": "The Empire and the Rebellion go head to head in three theaters of war...not Risk!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=579159131",
+          "note": "Risk: Star Wars Edition",
+          "online": true
+        }
+      ]
     },
     "184267": {
       "name": "On Mars",
@@ -21939,7 +22180,18 @@
       "short_description": "Manage companies, invest in stocks and optimize delivery of goods in 1870's Chicago.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Chicago 1875: City of the Big Shoulders",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/quined-games/chicago-1875-city-of-the-big-shoulders"
+        },
+        {
+          "name": "City of the Big Shoulders",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/parallelgames/city-of-the-big-shoulders"
+        }
+      ],
       "pc": [
         {
           "store": "BGA",
@@ -22168,6 +22420,11 @@
           "name": "Clans of Caledonia",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/680649956/clans-of-caledonia-a-game-about-whisky-trade-and-g"
+        },
+        {
+          "name": "Karma Games PM - Clans of Caledonia: Industria",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/juma/karma-games-2025"
         }
       ],
       "pc": [
@@ -22896,18 +23153,6 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2076752344",
           "note": "Pandemic Legacy: Season 2",
           "online": true
-        },
-        {
-          "store": "Tabletop Simulator",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2486331092",
-          "note": "Pandemic Legacy Season 0",
-          "online": true
-        },
-        {
-          "store": "Tabletop Simulator",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2175296182",
-          "note": "Pandemic Legacy Season 0 Demo - SPOILER FREE",
-          "online": true
         }
       ]
     },
@@ -23075,16 +23320,6 @@
           "name": "Lords of Hellas",
           "site": "Gamefound",
           "url": "https://gamefound.com/projects/awaken-realms/lords-of-hellas"
-        },
-        {
-          "name": "Lords of Hellas",
-          "site": "Kickstarter",
-          "url": "https://www.kickstarter.com/projects/awakenrealms/lords-of-hellas/posts/2648794"
-        },
-        {
-          "name": "Lords of Hellas",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/projects/awaken-realms/essen-preorder/products/details/2495"
         }
       ],
       "pc": [
@@ -23127,9 +23362,9 @@
       "supplemental_files": [],
       "crowdfunding_links": [
         {
-          "name": "Batman: Gotham City Chronicles - Season 3 and RPG",
+          "name": "Batman: Gotham City Chronicles",
           "site": "Kickstarter",
-          "url": "https://www.kickstarter.com/projects/806316071/batmantm-gotham-city-chronicles-season-3-and-rpg"
+          "url": "https://www.kickstarter.com/projects/806316071/batman-gotham-city-chronicles-season-2"
         },
         {
           "name": "Batman: Gotham City Chronicles - Season 2",
@@ -23137,9 +23372,14 @@
           "url": "https://www.kickstarter.com/projects/806316071/batmantm-gotham-city-chronicles"
         },
         {
-          "name": "Batman: Gotham City Chronicles",
+          "name": "Batman: Gotham City Chronicles - Season 3 and RPG",
           "site": "Kickstarter",
-          "url": "https://www.kickstarter.com/projects/806316071/batman-gotham-city-chronicles-season-2"
+          "url": "https://www.kickstarter.com/projects/806316071/batmantm-gotham-city-chronicles-season-3-and-rpg"
+        },
+        {
+          "name": "Batman: Gotham City Chronicles - Season 4",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/monolith-board-games-sarl/batman-gotham-city-chronicles---season-4"
         }
       ],
       "pc": [
@@ -24173,6 +24413,11 @@
           "name": "Time of Legends: Joan of Arc",
           "site": "Game On Tabletop",
           "url": "https://www.gameontabletop.com/cf96/time-of-legends-joan-of-arc.html"
+        },
+        {
+          "name": "Time of Legends: Joan of Arc 1.5",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/mythic-games/time-of-legends-joan-of-arc-15"
         }
       ]
     },
@@ -24918,6 +25163,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1709680050",
           "note": "Endeavor - Age of Sail (Scripted) [ENG]",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1093039604",
+          "note": "Endeavor Remastered [ENG]",
+          "online": true
         }
       ]
     },
@@ -25427,9 +25678,9 @@
           "url": "https://www.kickstarter.com/projects/2074786394/root-the-underworld-expansion"
         },
         {
-          "name": "Root",
-          "site": "BackerKit",
-          "url": "https://www.backerkit.com/backer_accounts/profile/login_account"
+          "name": "Root: The Homeland Expansion",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/ledergames/root-the-homeland-expansion"
         }
       ],
       "android": [
@@ -25661,6 +25912,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2516434159",
           "note": "Root - Ultimate Collection",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/comments/3848123004",
+          "note": "Root: Unscripted ALL FACTIONS AND MAPS",
           "online": true
         }
       ]
@@ -26069,6 +26326,21 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "244049": {
+      "name": "Forum Trajanum",
+      "short_description": "Find out who's hiding in your Roman settlement and put them to work for your neighbor",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1724483313",
+          "note": "Forum Trajanum (Scripted) [ENG]",
+          "online": true
+        }
+      ]
+    },
     "244114": {
       "name": "Yellow & Yangtze",
       "short_description": "Keep your warring states in perfect balance through wars and revolts.",
@@ -26272,6 +26544,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2046293116",
           "note": "Quacks of Quedlinburg (Minor Scripts)",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834056982",
+          "note": "Quacks: All-In Edition [Scripted]",
+          "online": true
         }
       ]
     },
@@ -26398,7 +26676,16 @@
         {
           "store": "Play Store",
           "url": "https://play.google.com/store/apps/details?id=com.beziergames.werewords",
+          "note": "Werewords Deluxe Edition",
           "support_app": true
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2044167514",
+          "note": "Werewords Deluxe Edition",
+          "online": true
         }
       ]
     },
@@ -26435,6 +26722,18 @@
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=orchard",
           "note": "BGA Free",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1852788151",
+          "note": "Orchard",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2110106309",
+          "note": "Orchard (Scripted)",
           "online": true
         }
       ]
@@ -26881,12 +27180,17 @@
         {
           "name": "Atlantis Rising (Second Edition)",
           "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/brentdickman/atlantis-rising-the-cooperative-worker-placement-g"
+        },
+        {
+          "name": "Atlantis Rising: Monstrosities",
+          "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/brentdickman/atlantis-rising-monstrosities"
         },
         {
-          "name": "Atlantis Rising (Second Edition)",
+          "name": "Atlantis Rising: Monstrosities",
           "site": "Gamefound",
-          "url": "https://gamefound.com/projects/elf-creek-games/atlantis-rising-monstrosities/users/joinproject"
+          "url": "https://gamefound.com/projects/elf-creek-games/atlantis-rising-monstrosities/"
         }
       ],
       "pc": [
@@ -27039,6 +27343,11 @@
           "name": "Nanty Narking",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/phalanxgames/nanty-narking"
+        },
+        {
+          "name": "Nanty Narking: The Rise of Cthulhu",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/phalanx/nanty-narking-cthulhu"
         }
       ],
       "pc": [
@@ -27261,6 +27570,11 @@
           "name": "Dale of Merchants Collection",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/snowdale/dale-of-merchants-collection"
+        },
+        {
+          "name": "Dale of Merchants: 10-year Anniversary",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/snowdale/dale-of-merchants-10-year-anniversary"
         }
       ],
       "pc": [
@@ -27301,7 +27615,7 @@
         {
           "name": "Oathsworn: Into the Deepwood",
           "site": "Gamefound",
-          "url": "https://gamefound.com/projects/shadowborne-games/oathsworn-into-the-deepwood-2nd-printing/users/joinproject"
+          "url": "https://gamefound.com/projects/shadowborne-games/oathsworn-into-the-deepwood-2nd-printing"
         },
         {
           "name": "Oathsworn: Into the Deepwood",
@@ -28513,11 +28827,11 @@
       "crowdfunding_links": [
         {
           "name": "Planet Unknown",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/projects/adams-apple-games/planet-unknown-supermoon-expansion-and-deluxe-edition-reprint"
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/adamsapplegames/planet-unknown"
         },
         {
-          "name": "Planet Unknown",
+          "name": "Planet Unknown Supermoon expansion and Deluxe Edition reprint",
           "site": "Gamefound",
           "url": "https://gamefound.com/en/projects/adams-apple-games/planet-unknown-supermoon-expansion-and-deluxe-edition-reprint"
         }
@@ -28925,11 +29239,6 @@
       "crowdfunding_links": [
         {
           "name": "Tainted Grail: The Fall of Avalon",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/projects/awaken-realms/tainted-grail-kings-of-ruin"
-        },
-        {
-          "name": "Tainted Grail: The Fall of Avalon",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/awakenrealms/tainted-grail-the-fall-of-avalon"
         },
@@ -28937,6 +29246,11 @@
           "name": "Tainted Grail: The Fall of Avalon",
           "site": "Gamefound",
           "url": "https://gamefound.com/projects/awaken-realms/tainted-grail"
+        },
+        {
+          "name": "Tainted Grail: The Fall of Avalon - Digital Game Collector's Edition",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/awaken-realms/tainted-grail-the-fall-of-avalon---pc-game-collectors-edition"
         }
       ],
       "android": [
@@ -29101,6 +29415,12 @@
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/glen-more-ii-chronicles",
           "note": "Glen More II: Chronicles",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848343460",
+          "note": "Glen More II: Chronicles - Highlands Edition",
           "online": true
         }
       ]
@@ -29930,6 +30250,21 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2075513543",
           "note": "Corinth [Scripted]",
+          "online": true
+        }
+      ]
+    },
+    "270239": {
+      "name": "Moonrakers",
+      "short_description": "Mercenaries fight for sovereignty of the galaxy's outlaw coalition - The Moonrakers.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2251591512",
+          "note": "Moonrakers",
           "online": true
         }
       ]
@@ -30812,6 +31147,38 @@
         }
       ]
     },
+    "278304": {
+      "name": "Fief: France",
+      "short_description": "Lead your noble house to greatness through war, negotiation, misfortune and betrayal.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "FIEF France 45th Anniversary Edition",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/international-team/fief-france-new-edition"
+        },
+        {
+          "name": "Fief England - Alliances, Treachery, and Power",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/academy-games/fief-england"
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3260690469",
+          "note": "Fief: France - Complete",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2522447791",
+          "note": "A song of Ice and Fief 2 - Unscripted",
+          "online": true
+        }
+      ]
+    },
     "278553": {
       "name": "Silver",
       "short_description": "Use your village residents abilities to try and have the fewest werewolves in town.",
@@ -31202,6 +31569,11 @@
           "name": "Lands of Galzyr",
           "site": "Gamefound",
           "url": "https://gamefound.com/projects/snowdale/lands-of-galzyr"
+        },
+        {
+          "name": "Lands of Galzyr: Dreams and Mysteries",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/snowdale/lands-of-galzyr-dreams-and-mysteries"
         }
       ]
     },
@@ -31391,9 +31763,14 @@
           "url": "https://www.kickstarter.com/projects/gamebrewer/paris-0"
         },
         {
-          "name": "Paris",
+          "name": "Paris L'Etoile",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/gamebrewer/paris-expansion"
+        },
+        {
+          "name": "Paris L'Etoile",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/gamebrewer/paris-letoile"
         }
       ],
       "pc": [
@@ -32066,13 +32443,14 @@
         {
           "name": "Destinies",
           "site": "Gamefound",
-          "url": "https://gamefound.com/projects/lucky-duck-games/time-of-legends-destinies/projects/joinprojectconfirmation"
+          "url": "https://gamefound.com/projects/lucky-duck-games/time-of-legends-destinies"
         }
       ],
       "android": [
         {
           "store": "Play Store",
           "url": "https://play.google.com/store/apps/details?id=com.luckyduckgames.destinies",
+          "note": "Destinies",
           "support_app": true
         }
       ],
@@ -32409,6 +32787,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2011437167",
           "note": "Odysseus' Marvel Champions Custom Stuff",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829416349",
+          "note": "Shadowland Scenario Pack",
           "online": true
         }
       ]
@@ -33301,7 +33685,18 @@
       "short_description": "Work together to locate the hidden sniper before they complete their objectives.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Sniper Elite",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/rebellionunplugged/sniper-elite-the-board-game"
+        },
+        {
+          "name": "Sniper Elite: Operation Kraken & Reprint",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/rebellionunplugged/sniper-elite-operation-kraken"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -33416,6 +33811,12 @@
           "url": "https://store.steampowered.com/app/1677980/Unmatched_Digital_Edition/",
           "note": "Unmatched",
           "wishlisted": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2132611236",
+          "note": "Unmatched Official",
+          "online": true
         },
         {
           "store": "Tabletop Simulator",
@@ -33683,8 +34084,8 @@
         },
         {
           "store": "Tabletop Simulator",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2132611236",
-          "note": "Unmatched Official",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827670802",
+          "note": "Cryptids & Conspiracies",
           "online": true
         }
       ]
@@ -33978,7 +34379,18 @@
       "short_description": "You are alone: power up your ship to fight against a swarm of enemies.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Warp's Edge",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/renegadegamestudios/warps-edge"
+        },
+        {
+          "name": "Wreckland Run/Warp's Edge Anomaly",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/renegade-game-studios/wreckland-run---a-solo-game-from-the-creators-of-warps-edge"
+        }
+      ]
     },
     "296345": {
       "name": "Sherlock Holmes Consulting Detective: The Baker Street Irregulars",
@@ -34414,6 +34826,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3059100548",
           "note": "Clash of Cultures ME (Scripted++)",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1463295556",
+          "note": "Clash of Cultures Remastered (+ Civilizations) [ENG]",
           "online": true
         }
       ]
@@ -35633,11 +36051,6 @@
         {
           "name": "Masters of the Universe: – Clash for Eternia",
           "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/cmon/masters-of-the-universe/pledge/paymentsuccess"
-        },
-        {
-          "name": "Masters of the Universe: – Clash for Eternia",
-          "site": "Gamefound",
           "url": "https://gamefound.com/en/projects/cmon/masters-of-the-universe"
         }
       ],
@@ -35862,18 +36275,6 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2175296182",
           "note": "Pandemic Legacy Season 0 Demo - SPOILER FREE",
-          "online": true
-        },
-        {
-          "store": "Tabletop Simulator",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2370566938",
-          "note": "Pandemic Legacy Season 1 Scripted",
-          "online": true
-        },
-        {
-          "store": "Tabletop Simulator",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2236267539",
-          "note": "Pandemic Legacy Season 2 (Partially Scripted)",
           "online": true
         }
       ]
@@ -36100,6 +36501,21 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
+    },
+    "315695": {
+      "name": "Veiled Fate",
+      "short_description": "Divine beings vie to place their descendant on the throne.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2263557248",
+          "note": "Veiled Fate - [Scripted, High-Quality]",
+          "online": true
+        }
+      ]
     },
     "315767": {
       "name": "Cartographers Heroes",
@@ -36699,6 +37115,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3161969941",
           "note": "Hegemony: Lead Your Class to Victory with Counters",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3638946806",
+          "note": "Hegemony [SCRIPTED]",
+          "online": true
         }
       ]
     },
@@ -37160,6 +37582,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3263415603",
           "note": "Schadenfreude",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834053171",
+          "note": "Schadenfreude [Scripted]",
+          "online": true
         }
       ]
     },
@@ -37386,6 +37814,11 @@
           "name": "Castles of Mad King Ludwig: Collector's Edition",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/tedalspach/castles-of-mad-king-ludwig-collectors-edition"
+        },
+        {
+          "name": "Renovations & 2nd Edition!",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/tedalspach/castles-of-mad-king-ludwig-renovations"
         }
       ],
       "pc": [
@@ -38496,11 +38929,6 @@
           "name": "Robinson Crusoe: Adventures on the Cursed Island – Collector's Edition (Gamefound Edition)",
           "site": "Gamefound",
           "url": "https://gamefound.com/projects/portalgames/robinson-crusoe-collectors-edition"
-        },
-        {
-          "name": "Robinson Crusoe: Adventures on the Cursed Island – Collector's Edition (Gamefound Edition)",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/projects/draft/ge2z6ah81pgpz59whhzkwob8mk9"
         }
       ],
       "android": [
@@ -39041,6 +39469,11 @@
           "name": "Paperback Adventures",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/fowers/paperback-adventures-a-novel-solo-word-game"
+        },
+        {
+          "name": "Paperback Adventures: Volume 2",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/tim-fowers/paperback-adventures-volume-2"
         }
       ],
       "pc": [
@@ -39774,6 +40207,14 @@
           "note": "Mythic Mischief",
           "owned": true
         }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2585714450",
+          "note": "Mythic Mischief - [Scripted, High-Quality]",
+          "online": true
+        }
       ]
     },
     "342921": {
@@ -39915,6 +40356,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776951002",
           "note": "Ark Nova: Insect Kingdom",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3812420704",
+          "note": "Ark Nova - Complete Scripted",
           "online": true
         }
       ]
@@ -40235,7 +40682,13 @@
       "short_description": "Win tricks without knowing the colour of your cards until you play them.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Colossal Cat in the Box",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/tedalspach/colossal-cat-in-the-box"
+        }
+      ],
       "pc": [
         {
           "store": "BGA",
@@ -40458,6 +40911,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2813932239",
           "note": "Ostia: Complete Edition (Merchant/Patronus/Pirates Expansion + Trajan's Triumph)",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845057689",
+          "note": "Ostia [Scripted]",
+          "online": true
         }
       ]
     },
@@ -40508,7 +40967,13 @@
       "short_description": "Erect stunning buildings with the world-renowned marble in beautiful Tuscany.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Palaces of Carrara (Second Edition), The",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/gamebrewer/the-palaces-of-carrara"
+        }
+      ],
       "pc": [
         {
           "store": "BGA",
@@ -40586,6 +41051,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3040902576",
           "note": "Dice Throne - larger cards",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831618416",
+          "note": "Marvel Dice Throne Colossal Threat Homebrew Collection",
           "online": true
         }
       ]
@@ -41003,7 +41474,7 @@
       "supplemental_files": [],
       "crowdfunding_links": [
         {
-          "name": "River Mild",
+          "name": "River Wild & Ancient Realm",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/239309591/river-wild-and-ancient-realm"
         }
@@ -41014,7 +41485,13 @@
       "short_description": "Manage resources to create a mighty civilization replete with wonders of the world.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "River Wild & Ancient Realm",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/button-shy-games/river-wild--ancient-realm"
+        }
+      ]
     },
     "352599": {
       "name": "Exploring Galapagos",
@@ -41205,11 +41682,6 @@
           "name": "Amun-Re: 20th Anniversary Edition",
           "site": "Gamefound",
           "url": "https://gamefound.com/projects/alley-cat-games/amun-re-20th-anniversary-edition"
-        },
-        {
-          "name": "Amun-Re: 20th Anniversary Edition",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/projects/draft/psnrxee6vxfltigtv1l1stexan1"
         }
       ]
     },
@@ -41230,6 +41702,21 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2953624967",
           "note": "Undaunted: Stalingrad",
+          "online": true
+        }
+      ]
+    },
+    "354768": {
+      "name": "Dark Quarter, The",
+      "short_description": "Investigators solve mysteries in 1980s while dealing with the dark and supernatural.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3515277421",
+          "note": "Dark Quarter, The",
           "online": true
         }
       ]
@@ -41469,7 +41956,13 @@
       "short_description": "Civilizations compete over thousands of years to crown the winner.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Millennia: Tracks of Time",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/juma/karma-games-2025"
+        }
+      ]
     },
     "356905": {
       "name": "Room 25: Hypercube",
@@ -41518,7 +42011,13 @@
       "short_description": "Build, deal and raze the ultimate state with the base game and 6 expansions.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "51st State: Ultimate Edition",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/portalgames/51st-state-ultimate-edition"
+        }
+      ],
       "pc": [
         {
           "store": "BGA",
@@ -41657,6 +42156,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3258669203",
           "note": "Betrayal at the House on the Hill 3rd Edition",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3138770599",
+          "note": "Betrayal: The Yuletide Tale [expansion]",
+          "online": true
         }
       ]
     },
@@ -41665,11 +42170,18 @@
       "short_description": "Search for the lost species in a deduction game followup to the Search for Planet X!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Search for Lost Species, The",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/renegadegamestudios/the-search-for-lost-species"
+        }
+      ],
       "android": [
         {
           "store": "Play Store",
           "url": "https://play.google.com/store/apps/details?id=com.renegadegames.lostspecies",
+          "note": "Search for Lost Species, The",
           "support_app": true
         }
       ],
@@ -41687,7 +42199,13 @@
       "short_description": "Factions clash on the edge of the galaxy!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Andromeda's Edge: Genesis",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/cardboard-alchemy/andromedas-edge-genesis"
+        }
+      ]
     },
     "358816": {
       "name": "Rear Window",
@@ -41818,7 +42336,13 @@
       "short_description": "Three ruinous kings conspire against you as you try to escape Avalon.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Tainted Grail: Kings of Ruin",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/awaken-realms/tainted-grail-kings-of-ruin"
+        }
+      ],
       "android": [
         {
           "store": "Play Store",
@@ -41945,6 +42469,33 @@
           "name": "Tiny Epic Vikings",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/tinyepic/tiny-epic-vikings"
+        }
+      ]
+    },
+    "360899": {
+      "name": "Harrow County",
+      "short_description": "An asymmetric game where you try to protect, destroy, rule, or infect Harrow County.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Harrow County",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/jay-cormier/harrow-county-the-game-of-gothic-conflict"
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3202286834",
+          "note": "Harrow County: All Chapters",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2459502028",
+          "note": "Harrow County",
+          "online": true
         }
       ]
     },
@@ -42516,6 +43067,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3200984547",
           "note": "Village Rails [Scripted]",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1105793633",
+          "note": "Village Remastered (+ Expansions) [ENG]",
+          "online": true
         }
       ]
     },
@@ -42848,11 +43405,6 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [
-        {
-          "name": "Dragons of Etchinstone",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/chip-theory-games/dragons-of-etchinstone"
-        },
         {
           "name": "Dragons of Etchinstone",
           "site": "Gamefound",
@@ -43794,7 +44346,13 @@
       "short_description": "Three ruinous kings conspire against you as you try to escape Avalon.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Tainted Grail: Kings of Ruin",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/awaken-realms/tainted-grail-kings-of-ruin"
+        }
+      ],
       "android": [
         {
           "store": "Play Store",
@@ -44150,6 +44708,11 @@
           "name": "Speakeasy",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/eaglegryphon/speakeasy-1"
+        },
+        {
+          "name": "Speakeasy",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/eagle-gryphon-games/speakeasy"
         }
       ],
       "pc": [
@@ -44263,7 +44826,13 @@
       "short_description": "An asymmetric card driven duel between the British and German fleets.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Hunt, The",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/saltandpepper/the-hunt"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -44758,22 +45327,7 @@
         {
           "name": "Nemesis: Retaliation",
           "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/awaken-realms/nemesis-retaliation/updates/30\\"
-        },
-        {
-          "name": "Nemesis: Retaliation",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/awaken-realms/nemesis-retaliation/updates/30"
-        },
-        {
-          "name": "Nemesis: Retaliation",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/awaken-realms/nemesis-retaliation/comments\\"
-        },
-        {
-          "name": "Nemesis: Retaliation",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/awaken-realms/nemesis-retaliation/comments"
+          "url": "https://gamefound.com/en/projects/awaken-realms/nemesis-retaliation"
         }
       ],
       "pc": [
@@ -44788,6 +45342,12 @@
           "store": "Web",
           "url": "https://randomboardgame.com/game/nemesis-retaliation",
           "note": "Randomizer",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3245600308",
+          "note": "Nemesis: Retaliation",
           "online": true
         }
       ]
@@ -44890,6 +45450,11 @@
           "name": "Teotihuacan: City of Gods – Deluxe Master Set",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/boardanddice/teotihuacan-city-of-gods-deluxe-master-set"
+        },
+        {
+          "name": "Teotihuacan: City of Gods Deluxe Master Set 2nd print",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/board-and-dice/teotihuacan-city-of-gods-deluxe-master-set-2nd-edition"
         }
       ],
       "pc": [
@@ -45226,7 +45791,13 @@
       "short_description": "A coven of witches prove their innocence and defend a village from the supernatural.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Witchcraft!",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/saltandpepper/witchcraft-"
+        }
+      ],
       "android": [
         {
           "store": "Play Store",
@@ -46544,6 +47115,27 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "398887": {
+      "name": "Hispania",
+      "short_description": "Lead your legions to bring Hispania into the Roman Empire!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Hispania",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/draco-ideas/hispania"
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3646564923",
+          "note": "Hispania (Invasion Series) (Castellano)",
+          "online": true
+        }
+      ]
+    },
     "398994": {
       "name": "Rise of Babel",
       "short_description": "Assemble a deck of cards, tactically position resource tiles on the Tower of Babel.",
@@ -46815,7 +47407,18 @@
       "short_description": "Buy boats, cast nets, sell tins and make money while trying not to overfish the seas!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Conservas",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/saltandpepper/conservas"
+        },
+        {
+          "name": "Pasteles & Conservas: Exotic Tides",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/saltandpepper/pasteles--conservas-exotic-tides"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -47080,7 +47683,13 @@
       "short_description": "Perfect your mixology skills and create delicious cocktails for your customers!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "The Mix",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/guime/the-mix"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -47104,6 +47713,21 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2512586963",
           "note": "Mix&Mechs",
+          "online": true
+        }
+      ]
+    },
+    "405923": {
+      "name": "Moonrollers",
+      "short_description": "Roll dice and take risks to compete for crew on your starship.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3097926880",
+          "note": "Moonrollers",
           "online": true
         }
       ]
@@ -47422,7 +48046,13 @@
       "short_description": "A campaign game about ancient civilizations and wonders.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Epos: A Gentes Game",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/spielworxx/epos-a-gentes-game"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -47769,6 +48399,13 @@
         }
       ]
     },
+    "415312": {
+      "name": "Lenin's Legacy",
+      "short_description": "Stalin and Trotsky compete for control of the USSR.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "415465": {
       "name": "Citizens of the Spark",
       "short_description": "Recruit the strongest and most brilliant animal citizens to your city.",
@@ -47899,6 +48536,27 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2516877401",
           "note": "Talisman Unofficial Expansion - Atlantis",
+          "online": true
+        }
+      ]
+    },
+    "415845": {
+      "name": "Grimcoven",
+      "short_description": "Boss battler game set in a dark Victorian universe.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Grimcoven",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/awaken-realms/grimcoven"
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3384050261",
+          "note": "Grimcoven: Prototype 2.0",
           "online": true
         }
       ]
@@ -48046,7 +48704,13 @@
       "short_description": "Lead Rome to glory—or obscurity—as you develop and operate your empire!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Rome: Fate of an Empire (DELUXE) [Solo Game of the Month]",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/gabe-barrett/rome-fate-of-an-empire-deluxe-solo-game-of-the-month"
+        }
+      ]
     },
     "418556": {
       "name": "Rebel Princess: Deluxe Edition",
@@ -48133,7 +48797,13 @@
       "short_description": "Wildly different factions vie for control of Arrakis through alliance and treachery.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Dune: Kwisatz Haderach Edition",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/gf9/dune"
+        }
+      ]
     },
     "419704": {
       "name": "Phoenix New Horizon",
@@ -48613,6 +49283,21 @@
         }
       ]
     },
+    "422780": {
+      "name": "Mistborn: The Deckbuilding Game",
+      "short_description": "Burn metals in fast-paced allomantic battles.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3841912506",
+          "note": "Mistborn: The Deckbuilding Game (Scripted)",
+          "online": true
+        }
+      ]
+    },
     "422796": {
       "name": "RA and Write",
       "short_description": "Make your mark on Egyptian history!",
@@ -48883,6 +49568,32 @@
         }
       ]
     },
+    "426353": {
+      "name": "Onoda",
+      "short_description": "Recreate the fascinating life of Hiroo Onoda.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Onoda",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/saltandpepper/onoda"
+        }
+      ]
+    },
+    "426355": {
+      "name": "Onoda",
+      "short_description": "",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Onoda",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/saltandpepper/onoda"
+        }
+      ]
+    },
     "426580": {
       "name": "Legendary: Marvel (Second Edition)",
       "short_description": "Assemble Marvel's finest Heroes to combat Masterminds and thwart their Schemes!",
@@ -48916,6 +49627,32 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []
+    },
+    "427388": {
+      "name": "Tend",
+      "short_description": "Farm, explore, and fish on an alien world.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Tend: Hive & Cellar Expansions",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/iv-studio/tend-expansions"
+        },
+        {
+          "name": "Tend",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/ivstudios/tend-0"
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3356045383",
+          "note": "Tend",
+          "online": true
+        }
+      ]
     },
     "427509": {
       "name": "Gamma Guild",
@@ -49364,12 +50101,28 @@
         {
           "name": "Super Fantasy Brawl: Reborn",
           "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/cmon/the-dead-keep/updates/16\\"
-        },
+          "url": "https://gamefound.com/en/projects/cmon/super-fantasy-brawl-reborn"
+        }
+      ]
+    },
+    "432392": {
+      "name": "Tales of the Arabian Nights: 40th Anniversary",
+      "short_description": "Experience intriguing Arabian legends while competing to find your story and destiny.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
         {
-          "name": "Super Fantasy Brawl: Reborn",
+          "name": "Tales of the Arabian Nights: 40th Anniversary",
           "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/cmon/the-dead-keep/updates/16"
+          "url": "https://gamefound.com/en/projects/play-to-z/tales-of-arabian-nights-40th-anniversary-edition"
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3011050945",
+          "note": "Tales of the Arabian Nights - The Sultan's Quest",
+          "online": true
         }
       ]
     },
@@ -49404,6 +50157,11 @@
           "name": "The Great Library",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/eaglegryphon/vital-lacerda-the-great-library"
+        },
+        {
+          "name": "The Great Library",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/eagle-gryphon-games/the-great-library"
         }
       ],
       "pc": [
@@ -49425,21 +50183,6 @@
           "name": "Cthulhu: Death May Die – Forbidden Reaches",
           "site": "Gamefound",
           "url": "https://gamefound.com/en/projects/cmon/dmd-forbidden-reaches"
-        },
-        {
-          "name": "Cthulhu: Death May Die – Forbidden Reaches",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/cmon/dmd-forbidden-reaches"
-        },
-        {
-          "name": "Cthulhu: Death May Die – Forbidden Reaches",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/cmon/dmd-forbidden-reaches/updates/72\\"
-        },
-        {
-          "name": "Cthulhu: Death May Die – Forbidden Reaches",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/cmon/dmd-forbidden-reaches/updates/72"
         }
       ]
     },
@@ -49944,7 +50687,13 @@
       "short_description": "Decipher the undecipherable. Unravel the mystery. Will you crack the Voynich?",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "The Voynich Puzzle",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/saltandpepper/the-voynich-puzzle"
+        }
+      ]
     },
     "440147": {
       "name": "Agricola: Special Edition",
@@ -49964,7 +50713,13 @@
       "short_description": "Farming meets survival in a post-apocalyptic world.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Agricola: Dead Harvest",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/awaken-realms/agricola-dead-harvest"
+        }
+      ]
     },
     "440775": {
       "name": "Legendary: Game of Thrones",
@@ -49992,7 +50747,15 @@
       "short_description": "Build a modern zoo for animals and achieve conservation goals.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836645896",
+          "note": "Sanctuary",
+          "online": true
+        }
+      ]
     },
     "442093": {
       "name": "Class of '89",
@@ -50013,7 +50776,13 @@
       "short_description": "Eliminate hordes of zombies and look great while doing it.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Zombie Princess and Haunted Mouse",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/tedalspach/zombie-princess"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -50215,6 +50984,11 @@
           "name": "Cascadia: Alpine Lakes",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/flatoutgames/cascadia-alpine-lakes"
+        },
+        {
+          "name": "Flatout Games - 2026 Releases",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/flatout-games/2026-releases"
         }
       ],
       "pc": [
@@ -50316,6 +51090,21 @@
         }
       ]
     },
+    "447570": {
+      "name": "Mythologies",
+      "short_description": "Draft legendary entities from ancient mythologies to your ever-evolving pantheon.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3679162406",
+          "note": "Mythologies",
+          "online": true
+        }
+      ]
+    },
     "447575": {
       "name": "Spirits of the Wild: Awakening",
       "short_description": "Breed your horses to be best!",
@@ -50354,6 +51143,27 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3743607770",
           "note": "Tianxia",
+          "online": true
+        }
+      ]
+    },
+    "447776": {
+      "name": "Game Makers, The",
+      "short_description": "Follow your dreams and manufacture the greatest board games of all time.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "The Game Makers",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/tedalspach/the-game-makers"
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847545629",
+          "note": "The Game Makers",
           "online": true
         }
       ]
@@ -50489,7 +51299,13 @@
       "short_description": "Grab treasures, dodge traps, and escape the temple before the boulder crushes you!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Adventurers, The",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/cmon/adventurers"
+        }
+      ]
     },
     "450013": {
       "name": "Menagerie: Unlock the Wonders of a Miniature World",
@@ -50539,7 +51355,28 @@
       "short_description": "A worker placement game set in the Viking Age world of A Feast for Odin.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "The Danes - A Feast for Odin game",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/feuerland/the-danes---a-feast-for-odin-game"
+        }
+      ]
+    },
+    "451034": {
+      "name": "Bordeaux",
+      "short_description": "Make wine in this paper-and-pencil adaptation of Fromage.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816307971",
+          "note": "Bordeaux [Scripted]",
+          "online": true
+        }
+      ]
     },
     "451082": {
       "name": "DOOM: Arena",
@@ -50568,7 +51405,13 @@
       "short_description": "Become a Witcher and be a part of an epic, immersive story.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "The Witcher: Legacy",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/go-on-board/the-witcher-legacy"
+        }
+      ]
     },
     "451428": {
       "name": "Song of Silveranth",
@@ -50664,6 +51507,21 @@
         }
       ]
     },
+    "452304": {
+      "name": "Orchestra",
+      "short_description": "Players run rival music academies, training students for a legendary performance.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3697053182",
+          "note": "Orchestra",
+          "online": true
+        }
+      ]
+    },
     "452646": {
       "name": "Dustbiters: Pocket Edition",
       "short_description": "Two rival car gangs race to outrun a giant dust storm!",
@@ -50684,11 +51542,6 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [
-        {
-          "name": "Storybook Saga",
-          "site": "Gamefound",
-          "url": "https://gamefound.com/en/projects/gabe-barrett/storybook-saga-solo-game-of-the-month"
-        },
         {
           "name": "Storybook Saga",
           "site": "Gamefound",
@@ -50841,7 +51694,7 @@
         {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3571528259",
-          "note": "Magical Athlete (2025 Edition) [Scripted]",
+          "note": "Magical Athlete: Second Wind [Scripted]",
           "online": true
         },
         {
@@ -50866,6 +51719,12 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2762163192",
           "note": "Magical Athlete - Capcom Edition",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847549682",
+          "note": "Magical Athlete But Deadlock",
           "online": true
         }
       ]
@@ -51034,7 +51893,15 @@
       "short_description": "Rivals in the court strive to crown Alice as the White or the Red Queen.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3685844283",
+          "note": "Queen Alice [Scripted]",
+          "online": true
+        }
+      ]
     },
     "456364": {
       "name": "Claustrophobia 1692",
@@ -51113,9 +51980,9 @@
       "supplemental_files": [],
       "crowdfunding_links": [
         {
-          "name": "FORAGE",
-          "site": "Kickstarter",
-          "url": "https://www.kickstarter.com/projects/sideroomgames/forage"
+          "name": "Flatout Games - 2026 Releases",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/flatout-games/2026-releases"
         }
       ],
       "pc": [
@@ -51132,7 +51999,13 @@
       "short_description": "Set and avoid traps, collect supplies, and try to outwit your rival bear spies!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Flatout Games - 2026 Releases",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/flatout-games/2026-releases"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletopia",
@@ -51181,7 +52054,21 @@
       "short_description": "Gather your companions and shape your story in this unique worker placement game.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825337601",
+          "note": "Greylune [GC2 Mix]",
+          "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3819083215",
+          "note": "Greylune [Scripted]",
+          "online": true
+        }
+      ]
     },
     "459411": {
       "name": "Adventurous: Outlands",
@@ -51258,6 +52145,12 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3378263212",
           "note": "Towers of Sifnos",
           "online": true
+        },
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805741941",
+          "note": "Towers of Sifnos [GC2 Mix]",
+          "online": true
         }
       ]
     },
@@ -51271,11 +52164,6 @@
           "name": "Dungeon Crawler Carl: Unstoppable",
           "site": "BackerKit",
           "url": "https://www.backerkit.com/c/projects/renegade-game-studios/dungeon-crawler-carl-rpg-unstoppable"
-        },
-        {
-          "name": "Dungeon Crawler Carl: Unstoppable",
-          "site": "BackerKit",
-          "url": "https://www.backerkit.com/backer_accounts/profile/login_account"
         }
       ]
     },
@@ -51412,7 +52300,13 @@
       "short_description": "Create stars, form planets, and guide life from microbes to animals.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": [],
+      "crowdfunding_links": [
+        {
+          "name": "Entropy",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/board-and-dice/entropy"
+        }
+      ],
       "pc": [
         {
           "store": "Tabletop Simulator",
@@ -51467,7 +52361,15 @@
       "short_description": "The True King of Monsters finally joins King of Tokyo!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "android": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807095373",
+          "note": "King of Tokyo Godzilla",
+          "online": true
+        }
+      ]
     },
     "463441": {
       "name": "Flip 7: With A Vengeance",
@@ -51556,7 +52458,13 @@
       "short_description": "Using unique abilities, fulfill contracts and reach your goals along the Silk Road.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Marco Polo Deluxe Master Set",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/board-and-dice/marco-polo-deluxe-master-set"
+        }
+      ]
     },
     "464729": {
       "name": "Thunder Road: Ignition",
@@ -51609,7 +52517,15 @@
       "short_description": "New map, new rules, more chaos!",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831512499",
+          "note": "King of Tokyo: Duel – Tokyo Bay",
+          "online": true
+        }
+      ]
     },
     "465819": {
       "name": "Concordia: Special Edition",
@@ -51666,7 +52582,13 @@
       "short_description": "The climactic final battles in The Lord of The Rings come alive on an epic board.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "The Lord of the Rings: The King’s Gambit",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/restorationgames/the-lord-of-the-rings-the-kings-gambit"
+        }
+      ]
     },
     "467999": {
       "name": "Sushi Go Party Chef's Special",
@@ -51782,6 +52704,19 @@
           "name": "Rebels Against Rebellion",
           "site": "Kickstarter",
           "url": "https://www.kickstarter.com/projects/markhwalker/rebels-against-rebellion"
+        }
+      ]
+    },
+    "472846": {
+      "name": "Rage of the Feathered Serpent",
+      "short_description": "Rival clans battle for control of the Aztec Empire and the favor of Quetzalcoatl.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Rage of the Feathered Serpent",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/tabletop-tycoon/rage-of-the-feathered-serpent"
         }
       ]
     },
@@ -51924,6 +52859,34 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "475595": {
+      "name": "Through the Mountains",
+      "short_description": "Lead your caravan of yaks through the treacherous mountains.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Through the Mountains",
+          "site": "Kickstarter",
+          "url": "https://www.kickstarter.com/projects/1296268806/through-the-mountains-through-the-desert-deluxe-more"
+        }
+      ],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3828793261",
+          "note": "Through the Mountains [Scripted]",
+          "online": true
+        }
+      ]
+    },
+    "475971": {
+      "name": "Unmatched Adventures: A Study in Terror",
+      "short_description": "A terrifying new addition to the Unmatched Adventures series.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "475972": {
       "name": "Unmatched: Slay the Spire",
       "short_description": "The iconic warriors from Slay the Spire join the Unmatched universe.",
@@ -51936,14 +52899,26 @@
       "short_description": "Return to Lorenzo's court and discover how magnificent it has become.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Lorenzo il Magnifico - A New Renaissance",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/cranio-creations/lorenzo-il-magnifico-a-new-renaissance"
+        }
+      ]
     },
     "475990": {
       "name": "Lorenzo il Magnifico: Maiestas",
       "short_description": "Return to Lorenzo's court and discover how magnificent it has become.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [
+        {
+          "name": "Lorenzo il Magnifico - A New Renaissance",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/cranio-creations/lorenzo-il-magnifico-a-new-renaissance"
+        }
+      ]
     },
     "477957": {
       "name": "DC Deck-Building Game: Green Lantern Corps",
@@ -51951,11 +52926,6 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [
-        {
-          "name": "DC Deck-Building Game: Green Lantern Corps",
-          "site": "Kickstarter",
-          "url": "www.kickstarter.com/projects/cze/dc-dbg-glc"
-        },
         {
           "name": "DC Deck-Building Game: Green Lantern Corps",
           "site": "Kickstarter",
@@ -52047,9 +53017,85 @@
       "supplemental_files": [],
       "crowdfunding_links": []
     },
+    "481687": {
+      "name": "Zodiac Chess",
+      "short_description": "An expansion for the classic game Chess.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "482554": {
+      "name": "Dreadstock",
+      "short_description": "Invade the farm, build Dread, and race to score while the Farmer fights back.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "482558": {
+      "name": "Alien Theory",
+      "short_description": "Explore alien worlds, uncover hidden clues, and make the best theory to score.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
     "482565": {
       "name": "Lord of the Rings: The Return of the King – Trick-Taking Game, The",
       "short_description": "The conclusion of J.R.R. Tolkien’s classic story in the form of trick-taking",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "482837": {
+      "name": "Magical Athlete: Second Wind",
+      "short_description": "Pit even more racers against one another in four races full of magical chaos!",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
+    },
+    "484019": {
+      "name": "Hilt",
+      "short_description": "Win battles and claim chips, but every card you spend is gone for the next fight.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Tabletop Simulator",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3841912897",
+          "note": "Hilt [Scripted]",
+          "online": true
+        }
+      ]
+    },
+    "484035": {
+      "name": "Watergate (2026)",
+      "short_description": "The rivalry between the government and the fourth estate during the Watergate scandal",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Watergate & Public Enemy",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/francois-gilles-ricard/watergate-public-enemy?ref=backer-center_your-projects_card-all_3"
+        }
+      ]
+    },
+    "484037": {
+      "name": "Public Enemy",
+      "short_description": "The showdown between Al Capone and Eliot Ness during Prohibition in Chicago.",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [
+        {
+          "name": "Watergate & Public Enemy",
+          "site": "Gamefound",
+          "url": "https://gamefound.com/en/projects/francois-gilles-ricard/watergate-public-enemy"
+        }
+      ]
+    },
+    "484066": {
+      "name": "Thronehold",
+      "short_description": "Wrest control of the realm away from the corrupt Regent trying to steal your crown.",
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": []

@@ -3,7 +3,7 @@
     {
       "id": 231231,
       "name": "7 Wonders: Leaders – Phryne Alternate Art Card",
-      "comment": "Not sure this will work for accessories"
+      "comment": "Accessory"
     },
     {
       "id": 375371,
@@ -132,6 +132,10 @@
       "id": 155192,
       "name": "Knightmare Chess (Third Edition)",
       "comment": "Knightmare Chess should be treated as a base game."
+    },
+    {
+      "id": 481687,
+      "name": "Zodiac Chess"
     }
   ],
   "accessory_mappings": [
@@ -211,6 +215,13 @@
       "name": "Carcassonne Map Chips",
       "baseId": 822,
       "baseName": "Carcassonne"
+    },
+    {
+      "id": 476485,
+      "name": "Fallen Tower Tile",
+      "baseId": 355997,
+      "baseName": "Thunder Road: Vendetta – Maximum Chrome",
+      "comment": "Have requested this added in BGG"
     },
     {
       "id": 70704,
@@ -297,6 +308,13 @@
       "baseName": "Rebel Princess: Deluxe Edition"
     },
     {
+      "id": 476484,
+      "name": "Sinkhole Swerve tile",
+      "baseId": 355997,
+      "baseName": "Thunder Road: Vendetta – Maximum Chrome",
+      "comment": "Have requested this added in BGG"
+    },
+    {
       "id": 131188,
       "name": "TTR: Africa",
       "baseId": 14996,
@@ -349,20 +367,6 @@
       "name": "Viticulture Promo Cards",
       "baseId": 183394,
       "baseName": "Viticulture Essential Edition"
-    },
-    {
-      "id": 476484,
-      "name": "Sinkhole Swerve tile",
-      "baseId": 355997,
-      "baseName": "Thunder Road: Vendetta – Maximum Chrome",
-      "comment": "Have requested this added in BGG"
-    },
-    {
-      "id": 476485,
-      "name": "Fallen Tower Tile",
-      "baseId": 355997,
-      "baseName": "Thunder Road: Vendetta – Maximum Chrome",
-      "comment": "Have requested this added in BGG"
     }
   ],
   "unpublished_collection_ids": [
