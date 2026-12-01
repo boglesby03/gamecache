@@ -1282,20 +1282,23 @@ button[data-action="save-row"] {
   min-width: 0;
 }
 
-.platform-row input[data-key="url"].error-malformed {
+.platform-row input[data-key="url"].error-malformed,
+.crowdfunding-row input[data-key="url"].error-malformed {
   border-color: #d4731c;
   background: #fff7f0;
   box-shadow: 0 0 0 2px rgba(212, 115, 28, 0.14);
 }
 
-.platform-row.duplicate-url .platform-row-main {
+.platform-row.duplicate-url .platform-row-main,
+.crowdfunding-row.duplicate-url .platform-row-main {
   padding: 0.35rem;
   border: 1px solid var(--danger);
   border-radius: 10px;
   background: rgba(166, 27, 41, 0.08);
 }
 
-.platform-row input[data-key="url"].duplicate-url {
+.platform-row input[data-key="url"].duplicate-url,
+.crowdfunding-row input[data-key="url"].duplicate-url {
   border-color: var(--danger);
   background: #fff1f2;
   box-shadow: 0 0 0 2px rgba(166, 27, 41, 0.14);

@@ -178,13 +178,6 @@
     }
   }
 
-  function isValidUrl(urlStr) {
-    try {
-      new URL(urlStr);
-      return true;
-    } catch { return false; }
-  }
-
   function normalizeStoreKey(value) {
     return String(value || "")
       .toLowerCase()
@@ -289,6 +282,50 @@
     if (/^https?:\/\//i.test(trimmed)) return trimmed;
     if (/^www\./i.test(trimmed)) return `https://${trimmed}`;
     return trimmed;
+  }
+
+  function cleanCrowdfundingUrl(url) {
+    const normalized = normalizeUrl(url);
+    if (!normalized) return "";
+
+    try {
+      const parsed = new URL(normalized);
+      const trackingParameters = [
+        "dclid",
+        "fbclid",
+        "gclid",
+        "gbraid",
+        "igshid",
+        "li_fat_id",
+        "mc_cid",
+        "mc_eid",
+        "msclkid",
+        "ref",
+        "referrer",
+        "s_cid",
+        "twclid",
+        "utm_id",
+        "vero_conv",
+        "vero_id",
+        "wbraid",
+      ];
+
+      for (const key of Array.from(parsed.searchParams.keys())) {
+        if (key.toLowerCase().startsWith("utm_") || trackingParameters.includes(key.toLowerCase())) {
+          parsed.searchParams.delete(key);
+        }
+      }
+      parsed.hash = "";
+      return parsed.toString();
+    } catch {
+      return normalized;
+    }
+  }
+
+  function getCrowdfundingUrlKey(url) {
+    return cleanCrowdfundingUrl(url)
+      .replace(/\/+(?=($|\?))/, "")
+      .toLowerCase();
   }
 
   function isValidUrl(urlStr) {
@@ -1185,6 +1222,39 @@
     }
   }
 
+  function refreshDuplicateCrowdfundingUrls() {
+    const rows = Array.from(els.crowdfundingList.querySelectorAll(".crowdfunding-row"));
+    const rowsByUrl = new Map();
+
+    for (const row of rows) {
+      const input = row.querySelector('[data-key="url"]');
+      const url = getCrowdfundingUrlKey(input?.value || "");
+
+      if (input && input.value.trim()) {
+        input.classList.toggle("error-malformed", !isValidUrl(input.value.trim()));
+      } else {
+        input?.classList.remove("error-malformed");
+      }
+
+      if (!url) continue;
+      const matchingRows = rowsByUrl.get(url) || [];
+      matchingRows.push(row);
+      rowsByUrl.set(url, matchingRows);
+    }
+
+    for (const row of rows) {
+      const input = row.querySelector('[data-key="url"]');
+      const url = getCrowdfundingUrlKey(input?.value || "");
+      const duplicate = Boolean(url && (rowsByUrl.get(url) || []).length > 1);
+      row.classList.toggle("duplicate-url", duplicate);
+      if (input) {
+        input.classList.toggle("duplicate-url", duplicate);
+        input.setAttribute("aria-invalid", duplicate ? "true" : "false");
+        input.title = duplicate ? "This crowdfunding URL is already used for this game." : "";
+      }
+    }
+  }
+
   function getPlatformState(entry) {
     if (!entry || typeof entry !== "object") return "";
     if (entry.monthly_subscription === true) return "monthly_subscription";
@@ -1334,6 +1404,7 @@
     renderDocList(els.rulebooksList, entry.rulebooks || []);
     renderDocList(els.supplementalList, entry.supplemental_files || []);
     renderDocList(els.crowdfundingList, entry.crowdfunding_links || []);
+    refreshDuplicateCrowdfundingUrls();
 
     for (const platform of PLATFORM_KEYS) {
       renderPlatformList(platform, normalizePlatformEntries(entry[platform]), entry.name);
@@ -2342,6 +2413,7 @@ ${entries.join(",\n")}
     if (action === "remove") {
       row.remove();
       refreshDuplicatePlatformUrls();
+      refreshDuplicateCrowdfundingUrls();
       commitEditorToState();
       return;
     }
@@ -2353,6 +2425,8 @@ ${entries.join(",\n")}
         const tmp = displayNameInput.value;
         displayNameInput.value = urlInput.value;
         urlInput.value = tmp;
+        updateCrowdfundingSourceFromUrl(row);
+        refreshDuplicateCrowdfundingUrls();
         updateRowViewPreview(row);
       }
       return;
@@ -2364,6 +2438,21 @@ ${entries.join(",\n")}
     }
 
     if (action === "save-row") {
+      if (row.dataset.docKind === "crowdfunding") {
+        const urlInput = row.querySelector('[data-key="url"]');
+        if (!urlInput || !isValidUrl(urlInput.value.trim())) {
+          refreshDuplicateCrowdfundingUrls();
+          alert("Crowdfunding rows need a valid URL before saving.");
+          return;
+        }
+        urlInput.value = cleanCrowdfundingUrl(urlInput.value);
+        updateCrowdfundingSourceFromUrl(row);
+        refreshDuplicateCrowdfundingUrls();
+        if (row.classList.contains("duplicate-url")) {
+          alert("This crowdfunding URL is already used for this game.");
+          return;
+        }
+      }
       const payload = readDocRowInputs(row);
       if (!payload) {
         alert("Document rows need a URL before saving.");
@@ -2450,6 +2539,7 @@ ${entries.join(",\n")}
         updatePlatformRowIcon(platformRow);
       }
       if (platformRow) refreshDuplicatePlatformUrls();
+      if (docRow?.dataset.docKind === "crowdfunding") refreshDuplicateCrowdfundingUrls();
       updateRowViewPreview(docRow || platformRow);
       updateRowLinkPreview(docRow || platformRow);
       return;
@@ -2640,7 +2730,9 @@ ${entries.join(",\n")}
     });
 
     els.addCrowdfunding.addEventListener("click", () => {
-      addDocRow(els.crowdfundingList, {}, { editing: true, hasSaved: false });
+      const gameName = String(els.fieldName.value || "").trim();
+      addDocRow(els.crowdfundingList, { name: gameName }, { editing: true, hasSaved: false });
+      refreshDuplicateCrowdfundingUrls();
     });
 
     document.querySelectorAll('button[data-action="add-platform-entry"]').forEach((button) => {
