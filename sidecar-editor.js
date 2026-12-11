@@ -417,7 +417,7 @@
       "vassal": { label: "VAS", title: "VASSAL", iconUrl: "https://vassalengine.org/favicon.ico" },
       "brettspielwelt": { label: "BSW", title: "BrettspielWelt", iconUrl: "https://www.brettspielwelt.de/favicon.ico" },
       "boardspace": { label: "BSP", title: "Boardspace", iconUrl: "https://boardspace.net/favicon.ico" },
-      "dized": { label: "DIZED", title: "Dized", iconUrl: getFaviconUrl("dized.com") },
+      "dized": { label: "DIZED", title: "Dized", iconUrl: "https://app.dized.com/favicon.ico" },
       "forteller narratives": { label: "FORT", title: "Forteller Narratives", iconUrl: "https://fortellergames.com/cdn/shop/files/favicon.svg?crop=center&height=32&v=1687927219&width=32", bgColor: "#5b2aa6" },
       "forteller": { label: "FORT", title: "Forteller Narratives", iconUrl: "https://fortellergames.com/cdn/shop/files/favicon.svg?crop=center&height=32&v=1687927219&width=32", bgColor: "#5b2aa6" },
       "play store": { label: "PLAY", title: "Google Play", iconUrl: getFaviconUrl("play.google.com") },
