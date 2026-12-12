@@ -28522,6 +28522,12 @@
       ],
       "pc": [
         {
+          "store": "Rulepop",
+          "url": "https://sleeping-gods.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
+        },
+        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2414404713",
           "note": "Sleeping Gods",
@@ -29845,6 +29851,12 @@
       ],
       "pc": [
         {
+          "store": "Rulepop",
+          "url": "https://wingspan.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
+        },
+        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1054490/Wingspan/",
           "note": "Wingspan",
@@ -30894,6 +30906,12 @@
       "supplemental_files": [],
       "crowdfunding_links": [],
       "pc": [
+        {
+          "store": "Rulepop",
+          "url": "https://deliverance.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
+        },
         {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2244236921",
@@ -38392,6 +38410,12 @@
       "crowdfunding_links": [],
       "pc": [
         {
+          "store": "Rulepop",
+          "url": "https://red-rising.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
+        },
+        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/4653530/Red_Rising/",
           "note": "Red Rising",
@@ -42401,6 +42425,12 @@
         }
       ],
       "pc": [
+        {
+          "store": "Rulepop",
+          "url": "https://distant-skies.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
+        },
         {
           "store": "Forteller Narratives",
           "url": "https://fortellergames.com/products/sleeping-gods-distant-skies",
@@ -49244,7 +49274,15 @@
       "short_description": "Explore an entire planet's open world from a first-person perspective.",
       "rulebooks": [],
       "supplemental_files": [],
-      "crowdfunding_links": []
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Rulepop",
+          "url": "https://vantage.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
+        }
+      ]
     },
     "420077": {
       "name": "Mandalorian: Adventures, The",
@@ -52257,6 +52295,12 @@
           "store": "Dized",
           "url": "https://app.dized.com/game/ChE2s1u3TeG_fuQcrpe-xQ/origin-story",
           "note": "Dized Tutorial",
+          "support_app": true
+        },
+        {
+          "store": "Rulepop",
+          "url": "https://origin-story.rulepop.com",
+          "note": "Official rules reference",
           "support_app": true
         },
         {

@@ -88,7 +88,7 @@
   const PLATFORM_STORE_OPTIONS = {
     android: ["Play Store", "BGG", "Humble", "Amazon Appstore", "Samsung Galaxy Store", "itch.io"],
     ios: ["App Store", "TestFlight", "itch.io"],
-    pc: ["Steam", "Web", "Tabletopia", "Yucata", "VASSAL", "BrettspielWelt", "Boardspace", "Dized", "Forteller Narratives", "BGA", "Epic", "EA app", "Ubisoft Connect", "GOG", "Microsoft Store", "itch.io", "Humble", "Amazon"],
+    pc: ["Steam", "Web", "Tabletopia", "Yucata", "VASSAL", "BrettspielWelt", "Boardspace", "Dized", "Rulepop", "Forteller Narratives", "BGA", "Epic", "EA app", "Ubisoft Connect", "GOG", "Microsoft Store", "itch.io", "Humble", "Amazon"],
     online: ["Tabletop Simulator", "Tabletopia", "Board Game Arena", "Yucata", "VASSAL", "BrettspielWelt", "Boiteajeux", "Subscrybe", "Boardspace"],
   };
   const CROWDFUNDING_SOURCES = [
@@ -376,6 +376,7 @@
       if (host.includes("brettspielwelt.de")) return "brettspielwelt";
       if (host.includes("boardspace.net")) return "boardspace";
       if (host.includes("dized.com")) return "dized";
+      if (host.includes("rulepop.com")) return "rulepop";
       if (host.includes("fortellergames.com") || host.includes("forteller.gg")) return "forteller narratives";
       if (host.includes("boardgamearena")) return "board game arena";
       if (host.includes("steampowered") || host.includes("steamcommunity")) return "steam";
@@ -418,6 +419,7 @@
       "brettspielwelt": { label: "BSW", title: "BrettspielWelt", iconUrl: "https://www.brettspielwelt.de/favicon.ico" },
       "boardspace": { label: "BSP", title: "Boardspace", iconUrl: "https://boardspace.net/favicon.ico" },
       "dized": { label: "DIZED", title: "Dized", iconUrl: "https://app.dized.com/favicon.ico" },
+      "rulepop": { label: "RP", title: "Rulepop", iconUrl: "https://rulepop.com/media/meta/favicon-32.png" },
       "forteller narratives": { label: "FORT", title: "Forteller Narratives", iconUrl: "https://fortellergames.com/cdn/shop/files/favicon.svg?crop=center&height=32&v=1687927219&width=32", bgColor: "#5b2aa6" },
       "forteller": { label: "FORT", title: "Forteller Narratives", iconUrl: "https://fortellergames.com/cdn/shop/files/favicon.svg?crop=center&height=32&v=1687927219&width=32", bgColor: "#5b2aa6" },
       "play store": { label: "PLAY", title: "Google Play", iconUrl: getFaviconUrl("play.google.com") },
