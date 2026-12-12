@@ -120,8 +120,8 @@
           <p id="field-cover-status" class="cover-preview-status"></p>
         </section>
 
-        <section class="short-description-shell" aria-label="Short Description">
-          <div class="short-description-head">
+        <details class="short-description-shell collapsible-section" aria-label="Short Description" open>
+          <summary class="short-description-head">
             <span>Short Description</span>
             <div class="row-actions">
               <button type="button" id="short-description-edit" class="btn mini ghost" title="Edit short description">
@@ -131,81 +131,81 @@
                 <span class="material-symbols-rounded" aria-hidden="true">save</span>
               </button>
             </div>
-          </div>
+          </summary>
           <div id="field-short-description-view" class="short-description-view">-</div>
           <input id="field-short-description" class="hidden" type="text" />
-        </section>
+        </details>
 
-        <section class="doc-section">
-          <div class="section-head">
+        <details class="doc-section collapsible-section" open>
+          <summary class="section-head">
             <h3>Rulebooks</h3>
             <button type="button" id="add-rulebook" class="btn mini" title="Add rulebook">
               <span class="material-symbols-rounded" aria-hidden="true">add</span>
             </button>
-          </div>
+          </summary>
           <div id="rulebooks-list" class="doc-list"></div>
-        </section>
+        </details>
 
-        <section class="doc-section">
-          <div class="section-head">
+        <details class="doc-section collapsible-section" open>
+          <summary class="section-head">
             <h3>Supplemental Files</h3>
             <button type="button" id="add-supplemental" class="btn mini" title="Add supplemental file">
               <span class="material-symbols-rounded" aria-hidden="true">add</span>
             </button>
-          </div>
+          </summary>
           <div id="supplemental-list" class="doc-list"></div>
-        </section>
+        </details>
 
-        <section class="doc-section">
-          <div class="section-head">
+        <details class="doc-section collapsible-section" open>
+          <summary class="section-head">
             <h3>Crowdfunding Links</h3>
             <button type="button" id="add-crowdfunding" class="btn mini" title="Add crowdfunding link">
               <span class="material-symbols-rounded" aria-hidden="true">add</span>
             </button>
-          </div>
+          </summary>
           <div id="crowdfunding-list" class="doc-list"></div>
-        </section>
+        </details>
 
         <section class="platform-grid">
-          <article class="platform-card" data-platform="support">
-            <div class="section-head">
+          <details class="platform-card collapsible-section" data-platform="support" open>
+            <summary class="section-head">
               <h3 class="platform-title"><span class="material-symbols-rounded" aria-hidden="true">support_agent</span><span>Support Apps &amp; Instructions</span></h3>
               <button type="button" class="btn mini" data-action="add-platform-entry" data-platform="support" title="Add support app or instructions">
                 <span class="material-symbols-rounded" aria-hidden="true">add</span>
               </button>
-            </div>
+            </summary>
             <div class="platform-entry-list" data-platform-list="support"></div>
-          </article>
+          </details>
 
-          <article class="platform-card" data-platform="pc">
-            <div class="section-head">
+          <details class="platform-card collapsible-section" data-platform="pc" open>
+            <summary class="section-head">
               <h3 class="platform-title"><span class="material-symbols-rounded" aria-hidden="true">desktop_windows</span><span>PC</span></h3>
               <button type="button" class="btn mini" data-action="add-platform-entry" data-platform="pc" title="Add PC entry">
                 <span class="material-symbols-rounded" aria-hidden="true">add</span>
               </button>
-            </div>
+            </summary>
             <div class="platform-entry-list" data-platform-list="pc"></div>
-          </article>
+          </details>
 
-          <article class="platform-card" data-platform="android">
-            <div class="section-head">
+          <details class="platform-card collapsible-section" data-platform="android" open>
+            <summary class="section-head">
               <h3 class="platform-title"><span class="material-symbols-rounded" aria-hidden="true">android</span><span>Android</span></h3>
               <button type="button" class="btn mini" data-action="add-platform-entry" data-platform="android" title="Add Android entry">
                 <span class="material-symbols-rounded" aria-hidden="true">add</span>
               </button>
-            </div>
+            </summary>
             <div class="platform-entry-list" data-platform-list="android"></div>
-          </article>
+          </details>
 
-          <article class="platform-card" data-platform="ios">
-            <div class="section-head">
+          <details class="platform-card collapsible-section" data-platform="ios" open>
+            <summary class="section-head">
               <h3 class="platform-title"><img src="https://cdn.simpleicons.org/apple" alt="Apple" class="platform-logo" loading="lazy" referrerpolicy="no-referrer" /><span>iOS</span></h3>
               <button type="button" class="btn mini" data-action="add-platform-entry" data-platform="ios" title="Add iOS entry">
                 <span class="material-symbols-rounded" aria-hidden="true">add</span>
               </button>
-            </div>
+            </summary>
             <div class="platform-entry-list" data-platform-list="ios"></div>
-          </article>
+          </details>
         </section>
 
         <div class="actions">

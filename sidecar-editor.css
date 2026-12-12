@@ -1003,8 +1003,33 @@ button[data-action="save-row"] {
   min-width: 0;
 }
 
+.collapsible-section > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.collapsible-section > summary::-webkit-details-marker {
+  display: none;
+}
+
+.collapsible-section > summary::before {
+  content: "expand_more";
+  font-family: "Material Symbols Rounded";
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform 120ms ease;
+}
+
+.collapsible-section[open] > summary::before {
+  transform: rotate(0deg);
+}
+
+.collapsible-section:not([open]) > summary::before {
+  transform: rotate(-90deg);
+}
+
 .platform-card h3 {
-  margin: 0 0 0.45rem;
+  margin: 0;
   font-size: 0.95rem;
 }
 
@@ -1028,6 +1053,32 @@ button[data-action="save-row"] {
 
 .platform-card .section-head {
   margin-bottom: 0.5rem;
+  justify-content: flex-start;
+  gap: 0.35rem;
+}
+
+.platform-card:not([open]) .section-head {
+  margin-bottom: 0;
+}
+
+.platform-card .section-head .btn {
+  margin-left: auto;
+}
+
+.short-description-head,
+.doc-section > summary {
+  justify-content: flex-start;
+  gap: 0.35rem;
+}
+
+.short-description-head .row-actions,
+.doc-section > summary .btn {
+  margin-left: auto;
+}
+
+.short-description-shell:not([open]) > summary,
+.doc-section:not([open]) > summary {
+  margin-bottom: 0;
 }
 
 .platform-entry-list {

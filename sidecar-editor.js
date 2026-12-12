@@ -2770,6 +2770,17 @@ ${entries.join(",\n")}
       refreshDuplicateCrowdfundingUrls();
     });
 
+    document.querySelectorAll('.collapsible-section > summary button').forEach((button) => {
+      button.addEventListener('click', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        const card = button.closest(".collapsible-section");
+        if (card instanceof HTMLDetailsElement) {
+          card.open = true;
+        }
+      }, true);
+    });
+
     document.querySelectorAll('button[data-action="add-platform-entry"]').forEach((button) => {
       button.addEventListener('click', () => {
         const gameName = state.selectedId && state.data.games[state.selectedId]
