@@ -319,6 +319,18 @@ function normalizeDigitalPlatformEntries(rawValue) {
     .filter(Boolean);
 }
 
+function isSupportClientEntry(entry) {
+  if (!entry || typeof entry !== 'object') return false;
+  const storeKey = normalizeStoreKey(entry.store || '');
+  return Boolean(entry.support_app || entry.supportApp) ||
+    entry.state === 'support_app' ||
+    storeKey === 'web' ||
+    storeKey === 'dized' ||
+    storeKey === 'rulepop' ||
+    storeKey === 'forteller' ||
+    storeKey === 'forteller narratives';
+}
+
 function readDigitalEntry(game) {
   const saved = game && game.digital_versions && typeof game.digital_versions === 'object'
     ? game.digital_versions
@@ -334,6 +346,7 @@ function readDigitalEntry(game) {
   DIGITAL_PLATFORMS.forEach((platform) => {
     entry.platforms[platform] = normalizeDigitalPlatformEntries(saved[platform]);
   });
+  entry.platforms.support = normalizeDigitalPlatformEntries(saved.support);
 
   return entry;
 }
@@ -351,8 +364,9 @@ function renderDigitalVersionsSection(clone, game) {
     android: { label: 'Android', icon: 'android' },
     ios: { label: 'iOS', iconUrl: 'https://cdn.simpleicons.org/apple' },
     pc: { label: 'PC', icon: 'desktop_windows' },
+    support: { label: 'Support Apps & Instructions', icon: 'support_agent' },
   };
-  const platformDisplayOrder = ['pc', 'android', 'ios', 'online'];
+  const platformDisplayOrder = ['support', 'pc', 'android', 'ios', 'online'];
 
   function getDigitalItemPriority(item) {
     if (item.owned) return 0;
@@ -394,6 +408,38 @@ function renderDigitalVersionsSection(clone, game) {
 
         return String(a.note || '').toLowerCase().localeCompare(String(b.note || '').toLowerCase());
       });
+  });
+
+  const toDisplayItem = (service, platform) => ({
+    storeMeta: getDigitalStoreMeta(service.store, service.url, platform),
+    platform,
+    label: platformMeta[platform].label,
+    icon: platformMeta[platform].icon,
+    store: String(service.store || '').trim(),
+    note: String(service.note || game.name || '').trim(),
+    owned: Boolean(service.owned),
+    wishlisted: Boolean(service.wishlisted),
+    preordered: Boolean(service.preordered),
+    online: Boolean(service.online),
+    monthlySubscription: Boolean(service.monthly_subscription),
+    supportApp: Boolean(service.support_app),
+    url: normalizeDigitalUrl(service.url || ''),
+  });
+
+  itemsByPlatform.support = (entry.platforms.support || [])
+    .map((service) => toDisplayItem(service, 'support'));
+  itemsByPlatform.support.push(...DIGITAL_PLATFORMS.flatMap((platform) =>
+    (itemsByPlatform[platform] || [])
+      .filter((item) => isSupportClientEntry(item))
+      .map((item) => ({ ...item, platform: 'support', label: 'Support Apps & Instructions' }))
+  ));
+  DIGITAL_PLATFORMS.forEach((platform) => {
+    itemsByPlatform[platform] = (itemsByPlatform[platform] || []).filter((item) => !isSupportClientEntry(item));
+  });
+  itemsByPlatform.support.sort((a, b) => {
+    const priorityDiff = getDigitalItemPriority(a) - getDigitalItemPriority(b);
+    if (priorityDiff !== 0) return priorityDiff;
+    return String(a.store || '').localeCompare(String(b.store || ''));
   });
 
   itemsByPlatform.online = DIGITAL_PLATFORMS.flatMap((platform) =>
@@ -1557,30 +1603,37 @@ function setupWishlistFilter() {
 
 function gameDigitalFlags(game) {
   const entry = readDigitalEntry(game);
+  const supportEntries = [
+    ...(entry.platforms.support || []),
+    ...DIGITAL_PLATFORMS.flatMap(platform =>
+      (entry.platforms[platform] || []).filter(isSupportClientEntry)
+    ),
+  ];
 
   const platforms = {};
   DIGITAL_PLATFORMS.forEach((platform) => {
     const platformEntries = entry.platforms[platform] || [];
+    const implementationEntries = platformEntries.filter(item => !isSupportClientEntry(item));
     platforms[platform] = {
-      any: platformEntries.some(item => !item.online),
-      owned: platformEntries.some(item => Boolean(item.owned)),
-      wishlisted: platformEntries.some(item => Boolean(item.wishlisted)),
-      preordered: platformEntries.some(item => Boolean(item.preordered)),
-      monthlySubscription: platformEntries.some(item => Boolean(item.monthly_subscription)),
-      supportApp: platformEntries.some(item => Boolean(item.support_app)),
-      link: platformEntries.some(item => Boolean(item.url)),
+      any: implementationEntries.some(item => !item.online),
+      owned: implementationEntries.some(item => Boolean(item.owned)),
+      wishlisted: implementationEntries.some(item => Boolean(item.wishlisted)),
+      preordered: implementationEntries.some(item => Boolean(item.preordered)),
+      monthlySubscription: implementationEntries.some(item => Boolean(item.monthly_subscription)),
+      supportApp: platformEntries.some(isSupportClientEntry),
+      link: implementationEntries.some(item => Boolean(item.url)),
     };
   });
 
   const hasOnline = DIGITAL_PLATFORMS.some(platform =>
-    (entry.platforms[platform] || []).some(item => Boolean(item.online))
+    (entry.platforms[platform] || []).some(item => !isSupportClientEntry(item) && Boolean(item.online))
   );
   const hasAnyPlatform = DIGITAL_PLATFORMS.some(platform => platforms[platform].any) || hasOnline;
   const hasOwned = DIGITAL_PLATFORMS.some(platform => platforms[platform].owned);
   const hasWishlisted = DIGITAL_PLATFORMS.some(platform => platforms[platform].wishlisted);
   const hasPreordered = DIGITAL_PLATFORMS.some(platform => platforms[platform].preordered);
   const hasMonthlySubscription = DIGITAL_PLATFORMS.some(platform => platforms[platform].monthlySubscription);
-  const hasSupportApp = DIGITAL_PLATFORMS.some(platform => platforms[platform].supportApp);
+  const hasSupportApp = supportEntries.length > 0;
   const hasLink = DIGITAL_PLATFORMS.some(platform => platforms[platform].link);
 
   return {

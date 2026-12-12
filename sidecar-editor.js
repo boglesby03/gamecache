@@ -83,12 +83,14 @@
     overridesEditor: document.getElementById("overrides-editor"),
   };
 
-  const PLATFORM_KEYS = ["android", "ios", "pc"];
+  const PLATFORM_KEYS = ["android", "ios", "pc", "support"];
+  const SUPPORT_STORE_KEYS = new Set(["web", "dized", "rulepop", "forteller", "forteller narratives"]);
   const PLATFORM_FLAGS = ["owned", "online", "wishlisted", "preordered", "monthly_subscription"];
   const PLATFORM_STORE_OPTIONS = {
     android: ["Play Store", "BGG", "Humble", "Amazon Appstore", "Samsung Galaxy Store", "itch.io"],
     ios: ["App Store", "TestFlight", "itch.io"],
-    pc: ["Steam", "Web", "Tabletopia", "Yucata", "VASSAL", "BrettspielWelt", "Boardspace", "Dized", "Rulepop", "Forteller Narratives", "BGA", "Epic", "EA app", "Ubisoft Connect", "GOG", "Microsoft Store", "itch.io", "Humble", "Amazon"],
+    pc: ["Steam", "Tabletopia", "Yucata", "VASSAL", "BrettspielWelt", "Boardspace", "BGA", "Epic", "EA app", "Ubisoft Connect", "GOG", "Microsoft Store", "itch.io", "Humble", "Amazon"],
+    support: ["Web", "Rulepop", "Dized", "Forteller Narratives"],
     online: ["Tabletop Simulator", "Tabletopia", "Board Game Arena", "Yucata", "VASSAL", "BrettspielWelt", "Boiteajeux", "Subscrybe", "Boardspace"],
   };
   const CROWDFUNDING_SOURCES = [
@@ -596,6 +598,13 @@
   function normalizePlatformEntries(raw) {
     const items = Array.isArray(raw) ? raw : (raw && typeof raw === "object" ? [raw] : []);
     return items.map(normalizePlatformEntry).filter(Boolean);
+  }
+
+  function isSupportPlatformEntry(entry) {
+    if (!entry || typeof entry !== "object") return false;
+    return Boolean(entry.support_app) ||
+      entry.state === "support_app" ||
+      SUPPORT_STORE_KEYS.has(normalizeStoreKey(entry.store || ""));
   }
 
   function getStoreOptions(platform) {
@@ -1263,6 +1272,7 @@
     if (!entry || typeof entry !== "object") return "";
     if (entry.monthly_subscription === true) return "monthly_subscription";
     if (entry.support_app === true) return "support_app";
+    if (SUPPORT_STORE_KEYS.has(normalizeStoreKey(entry.store || ""))) return "support_app";
     if (entry.preordered === true) return "preordered";
     if (entry.wishlisted === true) return "wishlisted";
     if (entry.online === true || isOnlineEntry(entry, entry.store || "", entry.url || "", entry.note || "")) return "online";
@@ -1411,7 +1421,19 @@
     refreshDuplicateCrowdfundingUrls();
 
     for (const platform of PLATFORM_KEYS) {
-      renderPlatformList(platform, normalizePlatformEntries(entry[platform]), entry.name);
+      const platformEntries = normalizePlatformEntries(entry[platform]);
+      renderPlatformList(
+        platform,
+        platform === "pc"
+          ? platformEntries.filter((item) => !isSupportPlatformEntry(item))
+          : platform === "support"
+            ? [
+                ...platformEntries,
+                ...normalizePlatformEntries(entry.pc).filter(isSupportPlatformEntry),
+              ]
+            : platformEntries,
+        entry.name
+      );
     }
     refreshDuplicatePlatformUrls();
 
@@ -2089,7 +2111,10 @@ ${entries.join(",\n")}
     return row;
   }
 
-  function getPlatformDefaultEntry() {
+  function getPlatformDefaultEntry(platform = "pc") {
+    if (platform === "support") {
+      return { name: "Web", url: "", store: "Web", state: "support_app" };
+    }
     return { name: "Tabletop Simulator", url: "", store: "Tabletop Simulator", state: "online" };
   }
 
@@ -2170,6 +2195,12 @@ ${entries.join(",\n")}
       entry.online = true;
     } else {
       entry.owned = true;
+    }
+    if (row.dataset.platform === "support") {
+      delete entry.owned;
+      if (!entry.monthly_subscription && !entry.support_app) {
+        entry.support_app = true;
+      }
     }
     return entry;
   }
@@ -2744,7 +2775,7 @@ ${entries.join(",\n")}
         const gameName = state.selectedId && state.data.games[state.selectedId]
           ? String(state.data.games[state.selectedId].name || '').trim()
           : '';
-        addPlatformRow(button.dataset.platform, getPlatformDefaultEntry(), { editing: true, hasSaved: false, defaultNote: gameName });
+        addPlatformRow(button.dataset.platform, getPlatformDefaultEntry(button.dataset.platform), { editing: true, hasSaved: false, defaultNote: gameName });
       });
     });
 

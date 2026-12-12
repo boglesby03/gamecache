@@ -109,7 +109,7 @@ def normalize_entry(raw: Any, fallback_name: str = "") -> Dict[str, Any]:
         "supplemental_files": supplemental_files,
     }
 
-    for platform in ("android", "ios", "pc"):
+    for platform in ("android", "ios", "pc", "support"):
         platform_data = normalize_platform(raw.get(platform, {}))
         if platform_data:
             out[platform] = platform_data
@@ -231,7 +231,7 @@ def edit_platform(entry: Dict[str, Any], platform: str) -> None:
 def summarize_entry(entry: Dict[str, Any]) -> str:
     docs = len(entry.get("rulebooks", []))
     supplements = len(entry.get("supplemental_files", []))
-    platform_count = sum(1 for p in ("android", "ios", "pc") if isinstance(entry.get(p), dict) and entry.get(p))
+    platform_count = sum(1 for p in ("android", "ios", "pc", "support") if isinstance(entry.get(p), dict) and entry.get(p))
     return f"docs={docs}, supplemental={supplements}, platforms={platform_count}"
 
 
@@ -287,7 +287,7 @@ def edit_game_entry(data: Dict[str, Any], key: str, fallback_name: str) -> bool:
     entry["rulebooks"] = edit_documents("Rulebooks", list(entry.get("rulebooks", [])))
     entry["supplemental_files"] = edit_documents("Supplemental files", list(entry.get("supplemental_files", [])))
 
-    for platform in ("android", "ios", "pc"):
+    for platform in ("android", "ios", "pc", "support"):
         edit_platform(entry, platform)
 
     games[key] = normalize_entry(entry, fallback_name=entry.get("name", ""))

@@ -48,7 +48,7 @@ DEFAULT_DB = ROOT_DIR / "gamecache.sqlite"
 
 def _collect_platform_urls(entry: Dict[str, Any]) -> Set[str]:
     urls: Set[str] = set()
-    for platform in ("android", "ios", "pc"):
+    for platform in ("android", "ios", "pc", "support"):
         items = entry.get(platform)
         if isinstance(items, dict):
             items = [items]

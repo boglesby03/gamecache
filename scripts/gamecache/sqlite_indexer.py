@@ -332,7 +332,7 @@ class SqliteIndexer:
         if crowdfunding_links:
             normalized['crowdfunding_links'] = crowdfunding_links
 
-        for platform in ('android', 'ios', 'pc'):
+        for platform in ('android', 'ios', 'pc', 'support'):
             platform_data = self._normalize_digital_platform_list(entry.get(platform))
             if platform_data:
                 normalized[platform] = platform_data

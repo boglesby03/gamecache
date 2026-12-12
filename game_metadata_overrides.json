@@ -636,12 +636,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/sJNCoKKhThyFklJ2SmGfxQ/el-grande",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=elgrande",
           "note": "BGA Free",
@@ -682,6 +676,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2195636224",
           "note": "El Grande (English version, scripted startup, automation)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/sJNCoKKhThyFklJ2SmGfxQ/el-grande",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -816,12 +818,6 @@
       "supplemental_files": [],
       "crowdfunding_links": [],
       "pc": [
-        {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/b-ZK6BY0R86nbgX24n6fGA/chess",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
         {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/211070/Check_vs_Mate/",
@@ -971,6 +967,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2852356076",
           "note": "Chess 2: The Better Chess",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/b-ZK6BY0R86nbgX24n6fGA/chess",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -1692,12 +1696,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/xkm9dRfpQqisrXG-hwoGzQ/carcassonne",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/598810/Carcassonne__Tiles__Tactics/",
           "note": "with Inns & Cathedrals, The River, The Princess & the Dragon, Traders and Builders, Winter and Gingerbread man",
@@ -1793,6 +1791,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2339027372",
           "note": "Carcassonne – Jäger und Sammler (Hunters & Gatherers)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/xkm9dRfpQqisrXG-hwoGzQ/carcassonne",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -2398,16 +2404,18 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/qWc8YoYFRdm6S2UQjZ8rpA/munchkin",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1722860/Munchkin_Digital/",
           "note": "Munchkin",
           "owned": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/qWc8YoYFRdm6S2UQjZ8rpA/munchkin",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -2796,7 +2804,9 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=582231256",
           "note": "Power Grid (USA Map)",
           "online": true
-        },
+        }
+      ],
+      "support": [
         {
           "store": "Web",
           "url": "https://xbigtk13x.github.io/power-grid-automa/",
@@ -4494,7 +4504,9 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2117012371",
           "note": "Arkham Horror - Base Set + Expansions",
           "online": true
-        },
+        }
+      ],
+      "support": [
         {
           "store": "Web",
           "url": "https://arkham-horror-digital.marcelocfontoura.workers.dev/",
@@ -5549,17 +5561,19 @@
           "owned": true
         },
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/Pandemic/Default.aspx",
-          "note": "Setup Helper",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=pandemic",
           "note": "BGA Premium",
           "online": true,
           "monthly_subscription": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/Pandemic/Default.aspx",
+          "note": "Setup Helper",
+          "support_app": true
         }
       ]
     },
@@ -5631,12 +5645,6 @@
           "owned": true
         },
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/Agricola/Default.aspx",
-          "note": "Turn Order",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=sevenwondersduel",
           "note": "BGA Premium",
@@ -5672,6 +5680,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=867304804",
           "note": "Agricola (Round Script)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/Agricola/Default.aspx",
+          "note": "Turn Order",
+          "support_app": true
         }
       ]
     },
@@ -6162,16 +6178,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/hSUgwbdaTY2RBysZuHHBWQ/pyramid-of-pengqueen",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2550743024",
           "note": "Gangsi / Pyramid of Pengqueen / Pyramid / Fluch de Mumie [Scripted]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/hSUgwbdaTY2RBysZuHHBWQ/pyramid-of-pengqueen",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -7617,12 +7635,6 @@
           "owned": true
         },
         {
-          "store": "Web",
-          "url": "https://softec.hu/labyrinth/",
-          "note": "Companion",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2919441940",
           "note": "Labyrinth - The Forever War, 2015 - ? (Cards & chits)",
@@ -7645,6 +7657,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2368105536",
           "note": "Labyrinth Minis",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://softec.hu/labyrinth/",
+          "note": "Companion",
+          "support_app": true
         }
       ]
     },
@@ -8052,18 +8072,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/pmaODHsUS_65I0ac8XvnoQ/7-wonders",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/SevenWonders/Default.aspx",
-          "note": "Setup Helper",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=sevenwonders",
           "note": "BGA Premium",
@@ -8142,6 +8150,20 @@
           "note": "srednoW 6+1 Gold Edition (Scripted) [ENG]",
           "online": true
         }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/pmaODHsUS_65I0ac8XvnoQ/7-wonders",
+          "note": "Dized Tutorial",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/SevenWonders/Default.aspx",
+          "note": "Setup Helper",
+          "support_app": true
+        }
       ]
     },
     "69292": {
@@ -8187,12 +8209,6 @@
       "supplemental_files": [],
       "crowdfunding_links": [],
       "pc": [
-        {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/EfzZnrT4RhCFV67EufxXeg/king-of-tokyo",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
         {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/3232870/King_of_Tokyo__Richard_Garfield/",
@@ -8241,6 +8257,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=644768856",
           "note": "Display Cards for King of Tokyo",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/EfzZnrT4RhCFV67EufxXeg/king-of-tokyo",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -9388,18 +9412,6 @@
       ],
       "pc": [
         {
-          "store": "Steam",
-          "url": "https://store.steampowered.com/app/477200/Descent_Road_to_Legend/",
-          "note": "Road to Legend",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/descent2ed",
-          "note": "Randomizer",
-          "online": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2599359537",
           "note": "Descent: Legends of the Dark (Act 1+2)",
@@ -9439,6 +9451,20 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2247450980",
           "note": "Kisho's Descent: Journeys in the Dark (2nd Edition)",
+          "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Steam",
+          "url": "https://store.steampowered.com/app/477200/Descent_Road_to_Legend/",
+          "note": "Road to Legend",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/descent2ed",
+          "note": "Randomizer",
           "online": true
         }
       ]
@@ -9784,18 +9810,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://www.youtube.com/watch?v=D4dOTK4JYH0",
-          "note": "YouTube Timer",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://www.youtube.com/watch?v=w-cIk5k5sso",
-          "note": "Indiana Jones Timer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=478737539",
           "note": "Escape: The Curse of the Temple / Illusions",
@@ -9812,6 +9826,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3126102909",
           "note": "Escape: The Curse of the Temple [Scripted]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://www.youtube.com/watch?v=D4dOTK4JYH0",
+          "note": "YouTube Timer",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://www.youtube.com/watch?v=w-cIk5k5sso",
+          "note": "Indiana Jones Timer",
+          "support_app": true
         }
       ]
     },
@@ -9872,12 +9900,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/QyWMz3nySiqXu-1OHZ9PIg/war-of-the-ring-second-edition",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3714979242",
           "note": "War of the Ring: The Hobbit Edition",
@@ -9918,6 +9940,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1538211623",
           "note": "War of the ring (+ Expansions and 3D models)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/QyWMz3nySiqXu-1OHZ9PIg/war-of-the-ring-second-edition",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -10224,16 +10254,18 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/RobinsonCrusoe/Default.aspx",
-          "note": "Scenario Selector",
-          "support_app": true
-        },
-        {
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/robinson-crusoe",
           "note": "Robinson Crusoe: Adventures on the Cursed Island",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/RobinsonCrusoe/Default.aspx",
+          "note": "Scenario Selector",
+          "support_app": true
         },
         {
           "store": "Web",
@@ -10453,12 +10485,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/Bnz3BSthQUyJotDtJ_mG8w/tokaido",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/648750/Tokaido/",
           "note": "Tokaido",
@@ -10476,6 +10502,14 @@
           "url": "https://tabletopia.com/games/tokaido-2025",
           "note": "Tokaido",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/Bnz3BSthQUyJotDtJ_mG8w/tokaido",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -11221,12 +11255,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/xzsTtI3VTV-2wvos3otxIg/coup",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=coupcitystate",
           "note": "BGA Premium",
@@ -11262,6 +11290,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=849760552",
           "note": "Coup Rebellion G54 Illuminati Edition <Scripted>",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/xzsTtI3VTV-2wvos3otxIg/coup",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -12057,12 +12093,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/RussianRailroads/",
-          "note": "Setup Helper",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=russianrailroads",
           "note": "BGA Free",
@@ -12085,6 +12115,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2718241902",
           "note": "Russian Railroads [Scripted]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/RussianRailroads/",
+          "note": "Setup Helper",
+          "support_app": true
         }
       ]
     },
@@ -12217,12 +12255,6 @@
           "wishlisted": true
         },
         {
-          "store": "Web",
-          "url": "https://metapone.github.io/eldritch-horror-card-clerk-plus/",
-          "note": "Card Clerk+",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3594997458",
           "note": "Eldritch Horror: Colliding Worlds",
@@ -12251,6 +12283,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2584626054",
           "note": "Eldritch Horror Complete +",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://metapone.github.io/eldritch-horror-card-clerk-plus/",
+          "note": "Card Clerk+",
+          "support_app": true
         }
       ]
     },
@@ -12700,12 +12740,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/vdDSzuu4RsC8F45PsW0TKw/splendor",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/376680/Splendor/",
           "note": "With Cities, The Strongholds, The Trading Posts",
@@ -12764,6 +12798,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2423051936",
           "note": "Splendor (Chinese)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/vdDSzuu4RsC8F45PsW0TKw/splendor",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -13454,7 +13496,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Web",
           "url": "http://tabi.org/helpers/power_grid_deluxe.html",
@@ -14655,12 +14697,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/zuxKPAGpQWaqnMZgld8YBg/spirit-island",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1236720/Spirit_Island/",
           "note": "Spirit Island",
@@ -14707,6 +14743,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845031785",
           "note": "Spirit Island [5p Fix]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/zuxKPAGpQWaqnMZgld8YBg/spirit-island",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -14898,16 +14942,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/xt_FUYJeTdeO2nuOvnqbbQ/feudum",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2413105320",
           "note": "Feudum, [Scripted] [FR] Automatic score calculation",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/xt_FUYJeTdeO2nuOvnqbbQ/feudum",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -14918,12 +14964,6 @@
       "supplemental_files": [],
       "crowdfunding_links": [],
       "pc": [
-        {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/rDQkN0DjRNaODZCljX_lVA/tiny-epic-galaxies",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
         {
           "store": "Tabletop Simulator",
           "url": "https://store.steampowered.com/app/437590/",
@@ -14953,6 +14993,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2449920505",
           "note": "Ultra Tiny Epic Galaxies (co)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/rDQkN0DjRNaODZCljX_lVA/tiny-epic-galaxies",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -15024,18 +15072,6 @@
       ],
       "pc": [
         {
-          "store": "Steam",
-          "url": "https://store.steampowered.com/app/703980/Star_Wars_Imperial_Assault__Legends_of_the_Alliance/",
-          "note": "Star Wars: Imperial Assault",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/imperial-assault",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1302788285",
           "note": "Star Wars: Imperial Assault - Scripted Skirmish Table",
@@ -15070,6 +15106,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2053535831",
           "note": "Star Wars: Imperial Assault (Solo/Co-op)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Steam",
+          "url": "https://store.steampowered.com/app/703980/Star_Wars_Imperial_Assault__Legends_of_the_Alliance/",
+          "note": "Star Wars: Imperial Assault",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/imperial-assault",
+          "note": "Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -15302,12 +15352,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://www.yucata.de/en/GameInfo/PuertoRicoCard",
-          "note": "San Juan (Second Edition)",
-          "online": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3316729277",
           "note": "San Juan (Scripted)",
@@ -15335,6 +15379,14 @@
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3189672715",
           "note": "San Juan events",
+          "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://www.yucata.de/en/GameInfo/PuertoRicoCard",
+          "note": "San Juan (Second Edition)",
           "online": true
         }
       ]
@@ -15397,12 +15449,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/nemesis",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3462763348",
           "note": "Nemesis: Redux",
@@ -15462,6 +15508,14 @@
           "note": "Nemesis (Italiano)",
           "online": true
         }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/nemesis",
+          "note": "Randomizer",
+          "support_app": true
+        }
       ]
     },
     "167400": {
@@ -15506,18 +15560,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://ashes.live/",
-          "note": "Ashes.live",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://www.felttable.com/ashes",
-          "note": "Felt Table",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2483016790",
           "note": "Ashes Reborn Deckbuilding Table",
@@ -15546,6 +15588,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3749499407",
           "note": "Ashes Reborn",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://ashes.live/",
+          "note": "Ashes.live",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://www.felttable.com/ashes",
+          "note": "Felt Table",
+          "support_app": true
         }
       ]
     },
@@ -15577,12 +15633,6 @@
         }
       ],
       "pc": [
-        {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/Y2e4M8-fRH-fyWwjwVHsbw/terraforming-mars",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
         {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/800270/Terraforming_Mars/",
@@ -15679,6 +15729,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2675874322",
           "note": "Ares Expedition Terraforming Mars [ORGANIZE TABLE] Counter Resources",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/Y2e4M8-fRH-fyWwjwVHsbw/terraforming-mars",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -15786,12 +15844,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/WxgrTCZFTQ6fGVm8kF-zRQ/roll-player",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1939940/Roll_Player__The_Board_Game/",
           "note": "Roll Player",
@@ -15838,6 +15890,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1099154098",
           "note": "[Scripted] Roll Player + Monsters & Minions",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/WxgrTCZFTQ6fGVm8kF-zRQ/roll-player",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -15889,12 +15949,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/qjEyV--bTu-DXKGZWToM1A/scythe",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/718560/Scythe_Digital_Edition/",
           "note": "Scythe with Invaders from Afar",
@@ -15918,6 +15972,14 @@
           "url": "https://tabletopia.com/games/scythe",
           "note": "Scythe",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/qjEyV--bTu-DXKGZWToM1A/scythe",
+          "note": "Dized Tutorial",
+          "support_app": true
         },
         {
           "store": "Web",
@@ -16093,12 +16155,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/8mhSnWp6QFijr_ZCDSjP_w/blood-rage",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://store.steampowered.com/app/610700/",
           "note": "Official DLC: Blood Rage",
@@ -16136,12 +16192,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/blood-rage",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2394304306",
           "note": "Blood Rage HD (Scripted)",
@@ -16176,6 +16226,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1633919432",
           "note": "Blood Rage (v1.1)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/8mhSnWp6QFijr_ZCDSjP_w/blood-rage",
+          "note": "Dized Tutorial",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/blood-rage",
+          "note": "Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -16560,7 +16624,9 @@
           "url": "https://vassalengine.org/library/projects/Burgle_Bros.",
           "note": "Burgle Bros.",
           "online": true
-        },
+        }
+      ],
+      "support": [
         {
           "store": "Web",
           "url": "https://randomboardgame.com/game/burgle-bros",
@@ -16663,12 +16729,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/9tZ3KBeJQeiFbjco54bFdw/champions-of-midgard",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/champions-of-midgard",
           "note": "Champions of Midgard",
@@ -16691,6 +16751,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1154899801",
           "note": "Champions of Midgard + Expansions (Scripted)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/9tZ3KBeJQeiFbjco54bFdw/champions-of-midgard",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -16846,12 +16914,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://app.boardandgamer.com/7wonders-duel-solo/",
-          "note": "7 Wonders Duel Solo",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=sevenwondersduel",
           "note": "BGA Premium",
@@ -16893,6 +16955,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3369459832",
           "note": "7 Wonders Duel: 4 Custom Progress Tokens",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://app.boardandgamer.com/7wonders-duel-solo/",
+          "note": "7 Wonders Duel Solo",
+          "support_app": true
         }
       ]
     },
@@ -16992,12 +17062,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/I7lEsCGOS2-zgol-ZRNf3g/gloomhaven",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/780290/Gloomhaven/",
           "note": "Gloomhaven",
@@ -17014,18 +17078,6 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2954297337",
           "note": "Gloomhaven",
           "online": true
-        },
-        {
-          "store": "Forteller Narratives",
-          "url": "https://fortellergames.com/products/gloomhaven?variant=32321286668427",
-          "note": "Gloomhaven 1st Edition",
-          "monthly_subscription": true
-        },
-        {
-          "store": "Forteller Narratives",
-          "url": "https://fortellergames.com/products/forgotten-circles?variant=40659113050274",
-          "note": "Forgotten Circles",
-          "monthly_subscription": true
         },
         {
           "store": "Tabletop Simulator",
@@ -17056,6 +17108,26 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=901327717",
           "note": "Gloomhaven - Chronomancer Class",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/I7lEsCGOS2-zgol-ZRNf3g/gloomhaven",
+          "note": "Dized Tutorial",
+          "support_app": true
+        },
+        {
+          "store": "Forteller Narratives",
+          "url": "https://fortellergames.com/products/gloomhaven?variant=32321286668427",
+          "note": "Gloomhaven 1st Edition",
+          "monthly_subscription": true
+        },
+        {
+          "store": "Forteller Narratives",
+          "url": "https://fortellergames.com/products/forgotten-circles?variant=40659113050274",
+          "note": "Forgotten Circles",
+          "monthly_subscription": true
         }
       ]
     },
@@ -17275,12 +17347,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/Vinhos/Default.aspx",
-          "note": "Region Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3037951988",
           "note": "Vinhos: Deluxe Edition w/ All Content [Scripted]",
@@ -17297,6 +17363,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2161888311",
           "note": "Vinhos Deluxe Edition",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/Vinhos/Default.aspx",
+          "note": "Region Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -17513,7 +17587,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/7bF_VA-lTz-BC7Bhervt5A/icecool",
@@ -17885,16 +17959,18 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://the7thcontinent.seriouspoulp.com/en/resources/music",
-          "note": "Music",
-          "support_app": true
-        },
-        {
           "store": "VASSAL",
           "url": "https://vassalengine.org/library/projects/The_7th_Continent",
           "note": "7th Continent, The",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://the7thcontinent.seriouspoulp.com/en/resources/music",
+          "note": "Music",
+          "support_app": true
         }
       ]
     },
@@ -18056,12 +18132,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/BoOCIw70Q6migVgr488M1Q/potion-explosion",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/788420/Potion_Explosion/",
           "note": "Potion Explosion with The Fifth Ingredient",
@@ -18091,6 +18161,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2065116476",
           "note": "Potion Explosion (Scripted Setup)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/BoOCIw70Q6migVgr488M1Q/potion-explosion",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -18389,12 +18467,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://www.hoho.cz/app/frontiers/",
-          "note": "Dummy Player",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3333214199",
           "note": "Star Trek Frontiers: The Return of Khan (Solo)",
@@ -18405,6 +18477,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=971996052",
           "note": "Trek Knight (Star Trek : Frontiers) - Tragic Edition",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://www.hoho.cz/app/frontiers/",
+          "note": "Dummy Player",
+          "support_app": true
         }
       ]
     },
@@ -18470,12 +18550,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/GrandAustriaHotel/Default.aspx",
-          "note": "Setup Helper",
-          "support_app": true
-        },
-        {
           "store": "Yucata",
           "url": "https://www.yucata.de/en/GameInfo/GrandAustria",
           "note": "Grand Austria Hotel",
@@ -18510,6 +18584,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2125604786",
           "note": "Grand Austria Hotel - Scripted. Tweaked by John McDonald",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/GrandAustriaHotel/Default.aspx",
+          "note": "Setup Helper",
+          "support_app": true
         }
       ]
     },
@@ -18810,7 +18892,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Web",
           "url": "https://rising5.rktech.dev/",
@@ -18955,18 +19037,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/StarWarsRebellion/",
-          "note": "Map Generator",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://rebellionhelper.app/",
-          "note": "Rebellion Helper",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709346671",
           "note": "Star Wars: Rebellion de-Scripted (with RotE)",
@@ -18995,6 +19065,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3162812877",
           "note": "Star Wars Rebellion (Clone Wars Total Conversion)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/StarWarsRebellion/",
+          "note": "Map Generator",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://rebellionhelper.app/",
+          "note": "Rebellion Helper",
+          "support_app": true
         }
       ]
     },
@@ -19625,12 +19709,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/46yjZ_1TTx-9p6vbG3Q_Wg/super-fantasy-brawl",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=superfantasybrawl",
           "note": "BGA Free",
@@ -19671,6 +19749,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3576284690",
           "note": "Super Fantasy Brawl Fixed",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/46yjZ_1TTx-9p6vbG3Q_Wg/super-fantasy-brawl",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -20062,12 +20148,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/massive-darkness",
-          "note": "Randomizer",
-          "owned": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3740171322",
           "note": "Massive Darkness 2",
@@ -20084,6 +20164,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3518698553",
           "note": "Massive Darkness 2 - COMPLETE WITH ZWD HEROES",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/massive-darkness",
+          "note": "Randomizer",
+          "owned": true
         }
       ]
     },
@@ -20425,12 +20513,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/HogwartsBattle/Default.aspx",
-          "note": "Setup Helper",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1349868208",
           "note": "Harry Potter: Hogwarts Battle & Monsters Box of Monsters & Charms and Potions",
@@ -20478,6 +20560,14 @@
           "note": "Harry Potter Hogwarts Battle 'Homestyle' IN TEST",
           "online": true
         }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/HogwartsBattle/Default.aspx",
+          "note": "Setup Helper",
+          "support_app": true
+        }
       ]
     },
     "199182": {
@@ -20509,12 +20599,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/NO4Xy2cRQwC3tn7fc_wBCw/flamme-rouge",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3569544893",
           "note": "Flamme Rouge",
@@ -20537,6 +20621,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2134666217",
           "note": "Flamme Rouge + All Stages (Routes)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/NO4Xy2cRQwC3tn7fc_wBCw/flamme-rouge",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -20563,12 +20655,6 @@
         }
       ],
       "pc": [
-        {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/Wqh2feRDSVGeLznkllpeJA/sagrada",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
         {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/965590/Sagrada/?curator_clanid=5557305",
@@ -20598,6 +20684,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1178387286",
           "note": "Sagrada - Updated",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/Wqh2feRDSVGeLznkllpeJA/sagrada",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -20925,12 +21019,6 @@
           "owned": true
         },
         {
-          "store": "Steam",
-          "url": "https://store.steampowered.com/app/1406720/Dire_Wolf_Game_Room/",
-          "note": "Dire Wolf Game Room",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3217952555",
           "note": "Clank! [Scripted+]",
@@ -20971,6 +21059,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=912353521",
           "note": "Clank! [Scripted]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Steam",
+          "url": "https://store.steampowered.com/app/1406720/Dire_Wolf_Game_Room/",
+          "note": "Dire Wolf Game Room",
+          "support_app": true
         }
       ]
     },
@@ -21210,7 +21306,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Web",
           "url": "http://tabi.org/helpers/risk_europe.html",
@@ -21317,12 +21413,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/LoWHRItcSqy8wcg0LA1VJg/kingdomino",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/3029180/Kingdomino/",
           "note": "Kingdomino",
@@ -21334,6 +21424,14 @@
           "note": "BGA Premium",
           "online": true,
           "monthly_subscription": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/LoWHRItcSqy8wcg0LA1VJg/kingdomino",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -21374,12 +21472,6 @@
       ],
       "pc": [
         {
-          "store": "Steam",
-          "url": "https://store.steampowered.com/app/478980/Mansions_of_Madness/",
-          "note": "with Turn of a Page, What Lies Within, Dark Reflections, Altered Fates",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2862963955",
           "note": "Mansions of Madness First Edition (1e)",
@@ -21402,6 +21494,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=803492730",
           "note": "Mansions of Madness - 2nd Edition - Ultimate set up",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Steam",
+          "url": "https://store.steampowered.com/app/478980/Mansions_of_Madness/",
+          "note": "with Turn of a Page, What Lies Within, Dark Reflections, Altered Fates",
+          "support_app": true
         }
       ]
     },
@@ -21857,18 +21957,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/W1GZwvkATMG4fSjvXU0CLQ/rising-sun",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/rising-sun",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2918989780",
           "note": "Rising Sun",
@@ -21891,6 +21979,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2138349923",
           "note": "Red Sun RIsing - SPI",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/W1GZwvkATMG4fSjvXU0CLQ/rising-sun",
+          "note": "Dized Tutorial",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/rising-sun",
+          "note": "Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -22738,12 +22840,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/QuestforElDorado/Default.aspx",
-          "note": "Map Builder",
-          "owned": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3502991676",
           "note": "Quest for El Dorado with Expansion Collection (Fully Scripted)",
@@ -22760,6 +22856,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3176672032",
           "note": "The Quest for El Dorado ENG",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/QuestforElDorado/Default.aspx",
+          "note": "Map Builder",
+          "owned": true
         }
       ]
     },
@@ -22859,12 +22963,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/mdnUBFXESSa-a3lLUAz_ww/paper-tales",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1470300/Paper_Tales__Catch_Up_Games/",
           "wishlisted": true
@@ -22892,6 +22990,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1437252476",
           "note": "Paper Tales [EN]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/mdnUBFXESSa-a3lLUAz_ww/paper-tales",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -23127,12 +23233,6 @@
           "wishlisted": true
         },
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/GaiaProject/Default.aspx",
-          "note": "Map Generator",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=gaiaproject",
           "note": "BGA Premium",
@@ -23179,6 +23279,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3324405933",
           "note": "Gaia Project : Lost Fleet : Timers",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/GaiaProject/Default.aspx",
+          "note": "Map Generator",
+          "support_app": true
         }
       ]
     },
@@ -23636,12 +23744,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://fantasy-realms.github.io/index.html",
-          "note": "Scoring",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2497992321",
           "note": "Fantasy Realms",
@@ -23664,6 +23766,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3655525026",
           "note": "Fantasy Realms - Deluxe Edition",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://fantasy-realms.github.io/index.html",
+          "note": "Scoring",
+          "support_app": true
         }
       ]
     },
@@ -23690,13 +23800,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2506518070",
-          "note": "Antaris N.I.A. Database",
-          "online": true,
-          "support_app": true
-        },
-        {
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/detective-a-modern-crime-board-game",
           "note": "Detective: A Modern Crime",
@@ -23713,6 +23816,15 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2349434489",
           "note": "Detective Boardgame - Case Suburbia",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2506518070",
+          "note": "Antaris N.I.A. Database",
+          "online": true,
+          "support_app": true
         }
       ]
     },
@@ -23745,15 +23857,17 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889317779",
-          "note": "Sentient",
-          "online": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2737384439",
           "note": "Sentient Bones  (Lvl. 1) Alpha 0.2",
+          "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889317779",
+          "note": "Sentient",
           "online": true
         }
       ]
@@ -23930,7 +24044,7 @@
           "url": "https://www.backerkit.com/backer_accounts/profile/login_account"
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/ku1uHJq8SiC1zRTNSf7bUA/unbroken",
@@ -24912,16 +25026,18 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://christianliljeberg.se/obsession-score-sheet/",
-          "note": "Score Sheet",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=valeofeternity",
           "note": "BGA Free",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://christianliljeberg.se/obsession-score-sheet/",
+          "note": "Score Sheet",
+          "support_app": true
         }
       ]
     },
@@ -25037,12 +25153,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://falloutbgcompanion.onrender.com/",
-          "note": "Companion",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1597714163",
           "note": "Fallout: All Expansions [Scripted]",
@@ -25077,6 +25187,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2997759825",
           "note": "Fallout Miniatures",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://falloutbgcompanion.onrender.com/",
+          "note": "Companion",
+          "support_app": true
         }
       ]
     },
@@ -25203,7 +25321,9 @@
           "url": "https://en.boardgamearena.com/gamepanel?game=twilightimperium",
           "note": "BGA Premium",
           "online": true
-        },
+        }
+      ],
+      "support": [
         {
           "store": "Web",
           "url": "https://randomboardgame.com/game/twilight-imperium-4",
@@ -25433,17 +25553,19 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/bGstJcbJQ0qwkwyace-GBg/welcome-to",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=welcometo",
           "note": "BGA Premium",
           "online": true,
           "monthly_subscription": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/bGstJcbJQ0qwkwyace-GBg/welcome-to",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -25895,12 +26017,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/root",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2848150683",
           "note": "Root Beavers Homebrew",
@@ -26103,6 +26219,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/comments/3848123004",
           "note": "Root: Unscripted ALL FACTIONS AND MAPS",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/root",
+          "note": "Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -26365,12 +26489,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/4wP-jWdFTZGsN1HYeKejww/dual-powers-revolution-1917",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/dual-powers",
           "note": "Dual Powers: Revolution 1917",
@@ -26381,6 +26499,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1730208051",
           "note": "Dual Powers: Revolution 1917",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/4wP-jWdFTZGsN1HYeKejww/dual-powers-revolution-1917",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -26474,16 +26600,18 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/tlbH4t2_TQ-6YcbsZjp7gA/reavers-of-midgard",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/reavers-of-midgard",
           "note": "Reavers of Midgard",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/tlbH4t2_TQ-6YcbsZjp7gA/reavers-of-midgard",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -26773,16 +26901,18 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://www.schmidtspiele.de/static/onlinespiele/ganz-schoen-clever/",
-          "note": "Ganz Schön Clever",
-          "owned": true
-        },
-        {
           "store": "BrettspielWelt",
           "url": "https://www.brettspielwelt.de/Spiele/GanzSchoenClever/",
           "note": "Ganz Schön Clever",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://www.schmidtspiele.de/static/onlinespiele/ganz-schoen-clever/",
+          "note": "Ganz Schön Clever",
+          "owned": true
         }
       ]
     },
@@ -26808,12 +26938,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/dSe51maIQbm7JsNoCUZGFw/newton",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=newton",
           "note": "BGA Premium",
@@ -26837,6 +26961,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1610611303",
           "note": "Newton [Scripted]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/dSe51maIQbm7JsNoCUZGFw/newton",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -27184,12 +27316,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/dS7ANw3JR-O-HIg-7k5qVA/eclipse-second-dawn-for-the-galaxy",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/3290350/Eclipse__2nd_Dawn_for_the_Galaxy/",
           "note": "Eclipse",
@@ -27218,6 +27344,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2711344683",
           "note": "Eclipse: Second Dawn for the Galaxy",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/dS7ANw3JR-O-HIg-7k5qVA/eclipse-second-dawn-for-the-galaxy",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -27962,12 +28096,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/kp6yXekcT6agDFGangIB1Q/cthulhu-death-may-die",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3748843948",
           "note": "Cthulhu: Death May Die",
@@ -27992,12 +28120,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/cthulhu-death-may-die",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3414037633",
           "note": "CTHULHU DEATH MAY DIE SEASON 1 CHARACTERS",
@@ -28014,6 +28136,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2879549348",
           "note": "Cthulhu: Death May Die - Fear of the Unknown",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/kp6yXekcT6agDFGangIB1Q/cthulhu-death-may-die",
+          "note": "Dized Tutorial",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/cthulhu-death-may-die",
+          "note": "Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -28135,7 +28271,9 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2073469403",
           "note": "18Chesapeake",
           "online": true
-        },
+        }
+      ],
+      "support": [
         {
           "store": "Web",
           "url": "https://18xx.games/?title=18Chesapeake",
@@ -28522,12 +28660,6 @@
       ],
       "pc": [
         {
-          "store": "Rulepop",
-          "url": "https://sleeping-gods.rulepop.com",
-          "note": "Official rules reference",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2414404713",
           "note": "Sleeping Gods",
@@ -28550,6 +28682,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2416998963",
           "note": "Sleeping Gods (with Scripting)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Rulepop",
+          "url": "https://sleeping-gods.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
         }
       ]
     },
@@ -28657,16 +28797,18 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/ReturnToDarkTower/Default.aspx",
-          "note": "Balancer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2855439450",
           "note": "Dark Tower (Hi-Res)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/ReturnToDarkTower/Default.aspx",
+          "note": "Balancer",
+          "support_app": true
         }
       ]
     },
@@ -29357,12 +29499,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/wZDAsR8KQNKOu2HOO0wn2A/cartographers",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/2977360/Cartographers/",
           "note": "Cartographers",
@@ -29392,6 +29528,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2728179922",
           "note": "Cartographers + Heroes",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/wZDAsR8KQNKOu2HOO0wn2A/cartographers",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -29711,12 +29855,6 @@
           "monthly_subscription": true
         },
         {
-          "store": "Web",
-          "url": "https://app.boardandgamer.com/tiny-towns/",
-          "note": "Tiny Towns Helper",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3001232619",
           "note": "Tiny Towns Complete",
@@ -29739,6 +29877,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2987442035",
           "note": "Railroad Ink (Tokenized like Tiny Towns)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://app.boardandgamer.com/tiny-towns/",
+          "note": "Tiny Towns Helper",
+          "support_app": true
         }
       ]
     },
@@ -29851,12 +29997,6 @@
       ],
       "pc": [
         {
-          "store": "Rulepop",
-          "url": "https://wingspan.rulepop.com",
-          "note": "Official rules reference",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1054490/Wingspan/",
           "note": "Wingspan",
@@ -29904,6 +30044,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2215785417",
           "note": "Wingspan Fan Made Chicks & Habitat Tracks",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Rulepop",
+          "url": "https://wingspan.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
         }
       ]
     },
@@ -30439,12 +30587,6 @@
       ],
       "pc": [
         {
-          "store": "Steam",
-          "url": "https://store.steampowered.com/app/1003400/The_Lord_of_the_Rings_Journeys_in_Middleearth/",
-          "note": "3 additional missions available",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2166579047",
           "note": "Lord of the Rings: Journeys in Middle Earth (ALL CURRENT EXPANSIONS)",
@@ -30461,6 +30603,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1888847095",
           "note": "Lord of the Rings: Journeys in Middle-Earth - Basic",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Steam",
+          "url": "https://store.steampowered.com/app/1003400/The_Lord_of_the_Rings_Journeys_in_Middleearth/",
+          "note": "3 additional missions available",
+          "support_app": true
         }
       ]
     },
@@ -30907,16 +31057,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Rulepop",
-          "url": "https://deliverance.rulepop.com",
-          "note": "Official rules reference",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2244236921",
           "note": "Deliverance",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Rulepop",
+          "url": "https://deliverance.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
         }
       ]
     },
@@ -31652,12 +31804,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/BBSfMWNGTjSD-W_Wmt_ZpQ/on-the-underground-londonberlin",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Yucata",
           "url": "https://www.yucata.de/en/GameInfo/OnTheUnderground",
           "note": "On the Underground: London / Berlin",
@@ -31674,6 +31820,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2940731201",
           "note": "On the Underground: London / Berlin",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/BBSfMWNGTjSD-W_Wmt_ZpQ/on-the-underground-londonberlin",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -32716,16 +32870,18 @@
       ],
       "pc": [
         {
-          "store": "Steam",
-          "url": "https://store.steampowered.com/app/1593930/Destinies/",
-          "note": "Destinies",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3659952946",
           "note": "Destinies",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Steam",
+          "url": "https://store.steampowered.com/app/1593930/Destinies/",
+          "note": "Destinies",
+          "support_app": true
         }
       ]
     },
@@ -32741,18 +32897,6 @@
       ],
       "crowdfunding_links": [],
       "pc": [
-        {
-          "store": "Web",
-          "url": "https://play.marvelsimulator.com/",
-          "note": "Marvel Champions Simulator",
-          "online": true
-        },
-        {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/marvel-champions",
-          "note": "Randomizer",
-          "support_app": true
-        },
         {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3612734779",
@@ -33047,6 +33191,20 @@
           "note": "Shadowland Scenario Pack",
           "online": true
         }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://play.marvelsimulator.com/",
+          "note": "Marvel Champions Simulator",
+          "online": true
+        },
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/marvel-champions",
+          "note": "Randomizer",
+          "support_app": true
+        }
       ]
     },
     "285826": {
@@ -33084,12 +33242,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/ankh-gods-of-egypt",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2856578801",
           "note": "Ankh Scripted, all Gods and Guardians, Pharaoh Content",
@@ -33112,6 +33264,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2065417457",
           "note": "Ankh: Gods of Egypt (scripted setup)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/ankh-gods-of-egypt",
+          "note": "Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -33234,7 +33394,7 @@
           "url": "https://www.kickstarter.com/projects/fowers/burgle-bros-2-the-casino-capers"
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Web",
           "url": "https://randomboardgame.com/game/burgle-bros",
@@ -33512,12 +33672,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Forteller Narratives",
-          "url": "https://fortellergames.com/products/jaws-of-the-lion?variant=35271531528354",
-          "note": "Jaws of the Lion Narration",
-          "monthly_subscription": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1809490/Gloomhaven__Jaws_of_the_Lion/",
           "note": "Need the base game first",
@@ -33552,6 +33706,14 @@
           "note": "Jaws of the Lion Classes for Gloomhaven Fantasy Setup (Fully Compatible)",
           "online": true
         }
+      ],
+      "support": [
+        {
+          "store": "Forteller Narratives",
+          "url": "https://fortellergames.com/products/jaws-of-the-lion?variant=35271531528354",
+          "note": "Jaws of the Lion Narration",
+          "monthly_subscription": true
+        }
       ]
     },
     "291508": {
@@ -33573,12 +33735,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/jN_KFVKsR_uUodmQ8O8FVg/tiny-epic-dinosaurs",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://store.steampowered.com/app/1621113/",
           "note": "Official DLC: Tiny Epic Dinosaurs",
@@ -33589,6 +33745,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2020527940",
           "note": "Tiny Epic Dinosaurs",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/jN_KFVKsR_uUodmQ8O8FVg/tiny-epic-dinosaurs",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -34386,12 +34550,6 @@
       ],
       "pc": [
         {
-          "store": "Forteller Narratives",
-          "url": "https://fortellergames.com/products/frosthaven",
-          "note": "Frosthaven",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/2347080/Frosthaven/",
           "note": "Frosthaven",
@@ -34426,6 +34584,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3386529090",
           "note": "Frosthaven - Savvas Rekindled Custom Class",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Forteller Narratives",
+          "url": "https://fortellergames.com/products/frosthaven",
+          "note": "Frosthaven",
+          "support_app": true
         }
       ]
     },
@@ -34874,36 +35040,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://sergiogransol.github.io/marvel-united-randomizer/",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://united.nors-jensen.dk/",
-          "note": "United Generator",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://united-randomizer.netlify.app/",
-          "note": "Marvel United Randomizer",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/marvel-united",
-          "note": "Marvel United Randomizer",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://perchance.org/vt9rn1kniq",
-          "note": "Random Game Generator",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3775902693",
           "note": "Marvel United - Full (Scripted) - Season 1, 2 & 3",
@@ -34938,6 +35074,38 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2213354489",
           "note": "Marvel United - Custom Heroes",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://sergiogransol.github.io/marvel-united-randomizer/",
+          "note": "Randomizer",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://united.nors-jensen.dk/",
+          "note": "United Generator",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://united-randomizer.netlify.app/",
+          "note": "Marvel United Randomizer",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/marvel-united",
+          "note": "Marvel United Randomizer",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://perchance.org/vt9rn1kniq",
+          "note": "Random Game Generator",
+          "support_app": true
         }
       ]
     },
@@ -35129,7 +35297,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/0bcCflQISE2gZiogYuYLZA/dragomino",
@@ -35239,12 +35407,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/84_jr2lYTVS8NR97-mcraQ/paleo",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3735473506",
           "note": "Paleo + All Expansions",
@@ -35279,6 +35441,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3231084543",
           "note": "Paleo [ENG]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/84_jr2lYTVS8NR97-mcraQ/paleo",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -36706,12 +36876,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/massive-darkness-2",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2188369839",
           "note": "Massive Darkness 2: Hellscape",
@@ -36748,12 +36912,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://www.kesiev.com/massive-randomness-2/",
-          "note": "Massive Randomness 2",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2093826753",
           "note": "Massive Darkness - Complete",
@@ -36770,6 +36928,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1120590342",
           "note": "Massive Darkness - Ultimate Set Up",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/massive-darkness-2",
+          "note": "Randomizer",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://www.kesiev.com/massive-randomness-2/",
+          "note": "Massive Randomness 2",
+          "support_app": true
         }
       ]
     },
@@ -36928,12 +37100,6 @@
           "owned": true
         },
         {
-          "store": "Steam",
-          "url": "https://store.steampowered.com/app/1406720/Dire_Wolf_Game_Room/",
-          "note": "Dire Wolf Game Room",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2354919205",
           "note": "Dune Imperium + Rise of IX + Immortality (scripted)",
@@ -36986,6 +37152,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522149839",
           "note": "Dune Uprising Bloodlines scripted",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Steam",
+          "url": "https://store.steampowered.com/app/1406720/Dire_Wolf_Game_Room/",
+          "note": "Dire Wolf Game Room",
+          "support_app": true
         }
       ]
     },
@@ -38272,12 +38446,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/0xYSUb72SESqod-MlFoVPQ/terraforming-mars-ares-expedition",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2931011437",
           "note": "Terraforming Mars – Ares Expedition (New Script)",
@@ -38324,6 +38492,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2675874322",
           "note": "Ares Expedition Terraforming Mars [ORGANIZE TABLE] Counter Resources",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/0xYSUb72SESqod-MlFoVPQ/terraforming-mars-ares-expedition",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -38410,12 +38586,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Rulepop",
-          "url": "https://red-rising.rulepop.com",
-          "note": "Official rules reference",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/4653530/Red_Rising/",
           "note": "Red Rising",
@@ -38426,6 +38596,14 @@
           "url": "https://tabletopia.com/games/red_rising",
           "note": "Red Rising",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Rulepop",
+          "url": "https://red-rising.rulepop.com",
+          "note": "Official rules reference",
+          "support_app": true
         },
         {
           "store": "Web",
@@ -38510,12 +38688,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/RussianRailroads/",
-          "note": "Setup Helper",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=ultimaterailroads",
           "note": "BGA Free",
@@ -38532,6 +38704,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3337403525",
           "note": "Ultimate Railroads",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/RussianRailroads/",
+          "note": "Setup Helper",
+          "support_app": true
         }
       ]
     },
@@ -39015,12 +39195,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://summonerwars.plaidhatgames.com/",
-          "note": "Summoner Wars",
-          "owned": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3004950832",
           "note": "Summoner Wars 2nd Edition (Complete)",
@@ -39067,6 +39241,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2609681170",
           "note": "Summoner Wars (1st Edition) Starting Factions",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://summonerwars.plaidhatgames.com/",
+          "note": "Summoner Wars",
+          "owned": true
         }
       ]
     },
@@ -39336,12 +39518,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/t5Aef3TwTXuA8DkV7q5UEQ/sentinels-of-the-multiverse-definitive-edition",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/337150/Sentinels_of_the_Multiverse/",
           "note": "with Shattered Timelines",
@@ -39407,6 +39583,14 @@
           "note": "Sentinels Of The Multiverse: Definitive Edition",
           "online": true
         }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/t5Aef3TwTXuA8DkV7q5UEQ/sentinels-of-the-multiverse-definitive-edition",
+          "note": "Dized Tutorial",
+          "support_app": true
+        }
       ]
     },
     "335427": {
@@ -39463,7 +39647,7 @@
           "url": "https://www.kickstarter.com/projects/cmon/marvel-united-x-men"
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Web",
           "url": "https://united-randomizer.netlify.app/",
@@ -40589,12 +40773,6 @@
           "owned": true
         },
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/ArkNova/Default.aspx",
-          "note": "Map Randomizer",
-          "owned": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=arknova",
           "note": "BGA Premium",
@@ -40672,6 +40850,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3812420704",
           "note": "Ark Nova - Complete Scripted",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/ArkNova/Default.aspx",
+          "note": "Map Randomizer",
+          "owned": true
         }
       ]
     },
@@ -41669,12 +41855,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/marvel-zombies",
-          "note": "Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2913275289",
           "note": "Marvel Zombies: A Zombicide Game",
@@ -41697,6 +41877,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3390521007",
           "note": "Alzuran's Marvel Zombies Custom Content",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/marvel-zombies",
+          "note": "Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -42140,12 +42328,6 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/3_U-I3tNQyW4X0aaWER7YA/boop",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=boop",
           "note": "BGA Free",
@@ -42163,6 +42345,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2906937827",
           "note": "BOOP THE GAME",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/3_U-I3tNQyW4X0aaWER7YA/boop",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -42213,6 +42403,14 @@
       "crowdfunding_links": [],
       "pc": [
         {
+          "store": "Tabletopia",
+          "url": "https://tabletopia.com/games/libertalia-winds-of-galecrest",
+          "note": "Libertalia: Winds of Galecrest",
+          "online": true
+        }
+      ],
+      "support": [
+        {
           "store": "Dized",
           "url": "https://app.dized.com/game/r1P2AHDDRhG1nwlosHZMQg/libertalia-winds-of-galecrest",
           "note": "Dized Tutorial",
@@ -42223,12 +42421,6 @@
           "url": "http://tabi.org/helpers/libertalia.html",
           "note": "Randomizer",
           "support_app": true
-        },
-        {
-          "store": "Tabletopia",
-          "url": "https://tabletopia.com/games/libertalia-winds-of-galecrest",
-          "note": "Libertalia: Winds of Galecrest",
-          "online": true
         }
       ]
     },
@@ -42384,16 +42576,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/_1ZD1vKwSSOMSXmHbfRsLA/mists-over-carcassonne",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2884567595",
           "note": "Mists over Carcassonne",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/_1ZD1vKwSSOMSXmHbfRsLA/mists-over-carcassonne",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -42424,7 +42618,7 @@
           "url": "https://gamefound.com/projects/red-raven-games/sleeping-gods-distant-skies"
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Rulepop",
           "url": "https://distant-skies.rulepop.com",
@@ -42804,7 +42998,7 @@
           "url": "https://www.kickstarter.com/projects/tinyepic/tiny-epic-vikings"
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/oqvoYhkfQMCqXv8Tc9DlDQ/tiny-epic-vikings",
@@ -43009,12 +43203,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/ZtmqbYu5SIiPeQqUtMuogQ/war-of-the-ring-the-card-game",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2891122054",
           "note": "War of the Ring: The Card Game (Scripted and Complete)",
@@ -43037,6 +43225,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2934409851",
           "note": "War of the Ring - The Card Game - (Scripted Extras)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/ZtmqbYu5SIiPeQqUtMuogQ/war-of-the-ring-the-card-game",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -43120,12 +43316,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://fantasy-realms.github.io/index.html",
-          "note": "Scoring",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3655525026",
           "note": "Fantasy Realms - Deluxe Edition",
@@ -43148,6 +43338,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2473395971",
           "note": "Fantasy Realms + expansion",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://fantasy-realms.github.io/index.html",
+          "note": "Scoring",
+          "support_app": true
         }
       ]
     },
@@ -43249,12 +43447,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/W-CkaRFlR36L6fiDQiWcHQ/splendor-duel",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=splendorduel",
           "note": "BGA Premium",
@@ -43296,6 +43488,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3427473639",
           "note": "Splendor Duel - Fully Scripted",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/W-CkaRFlR36L6fiDQiWcHQ/splendor-duel",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -43764,7 +43964,7 @@
           "url": "https://gamefound.com/en/projects/chip-theory-games/dragons-of-etchinstone"
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/CskMrsIiT4S_UgD5seCOUQ/dragons-of-etchinstone",
@@ -43932,16 +44132,18 @@
       ],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/_7rPptSyRn6_unBi4-2eVg/horizons-of-spirit-island",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/2419041/Spirit_Island__Jagged_Earth/",
           "note": "Horizons of Spirit Island",
           "wishlisted": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/_7rPptSyRn6_unBi4-2eVg/horizons-of-spirit-island",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -44414,12 +44616,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://www.inktable.net/lor",
-          "note": "Ink Table",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3058076605",
           "note": "Lorcana TCG - Scripted 4P Table GER/DEU",
@@ -44430,6 +44626,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3602327597",
           "note": "Lorcana Starter Decks",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://www.inktable.net/lor",
+          "note": "Ink Table",
+          "support_app": true
         }
       ]
     },
@@ -44517,12 +44721,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/0sEd918JQ4yLCoo_geXDbw/dorfromantik-the-board-game",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1455840/Dorfromantik/",
           "note": "Dorfromantik",
@@ -44551,6 +44749,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3453933795",
           "note": "Dorfromantik: Sakura (Scripted)",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/0sEd918JQ4yLCoo_geXDbw/dorfromantik-the-board-game",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -44894,12 +45100,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/HPLDQm89RB-4e9yi2MQQGw/sky-team",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=skyteam",
           "note": "BGA Premium",
@@ -44935,6 +45135,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3062940201",
           "note": "Sky Team + Turbulence expansion",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/HPLDQm89RB-4e9yi2MQQGw/sky-team",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -45094,7 +45302,7 @@
           "url": "https://gamefound.com/en/projects/eagle-gryphon-games/speakeasy"
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Web",
           "url": "https://boardgamehelpers.com/Speakeasy/Default.aspx",
@@ -45293,16 +45501,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/L0LaTS1FQ-ueNLxjRCRKWA/restart",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3345231105",
           "note": "Restart [Scripted]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/L0LaTS1FQ-ueNLxjRCRKWA/restart",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -45552,16 +45762,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/RyPq2dqnSx2uRfuGaMg26A/expeditions",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/expeditions-2023",
           "note": "Expeditions",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/RyPq2dqnSx2uRfuGaMg26A/expeditions",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -45730,15 +45942,17 @@
           "monthly_subscription": true
         },
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/nemesis-retaliation",
-          "note": "Randomizer",
-          "online": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3245600308",
           "note": "Nemesis: Retaliation",
+          "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/nemesis-retaliation",
+          "note": "Randomizer",
           "online": true
         }
       ]
@@ -45791,12 +46005,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/-35QGfadQpKOT0xvvgNZnQ/robo-rally",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2796516761",
           "note": "RoboRally 2nd Ed",
@@ -45819,6 +46027,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=638569473",
           "note": "Roborally 2nd Edition COMPLETE",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/-35QGfadQpKOT0xvvgNZnQ/robo-rally",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -46026,7 +46242,7 @@
           "support_app": true
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1406720/Dire_Wolf_Game_Room/",
@@ -46822,12 +47038,6 @@
       ],
       "pc": [
         {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/GalacticCruise/Default.aspx",
-          "note": "Setup Helper",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=galacticcruise",
           "note": "BGA Premium",
@@ -46857,6 +47067,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3170300574",
           "note": "Galactic Cruise - Intro Game",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/GalacticCruise/Default.aspx",
+          "note": "Setup Helper",
+          "support_app": true
         }
       ]
     },
@@ -46994,12 +47212,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/3QDi3moESnu17Q9zBHATAg/captain-flip",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3291207828",
           "note": "Captain Flip",
@@ -47016,6 +47228,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3462845083",
           "note": "Captain Flip [Scripted]",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/3QDi3moESnu17Q9zBHATAg/captain-flip",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -47053,7 +47273,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/7Z7N2AiST76DD2AE8iouqA/gloomhaven-buttons-and-bugs",
@@ -47203,7 +47423,7 @@
           "support_app": true
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/1406720/Dire_Wolf_Game_Room/",
@@ -47638,12 +47858,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/GszjhAHQTl63eg_a23sTZQ/apiary",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "BGA",
           "url": "https://boardgamearena.com/gamepanel?game=apiary",
           "note": "BGA Premium",
@@ -47655,6 +47869,14 @@
           "url": "https://tabletopia.com/games/apiary",
           "note": "Apiary",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/GszjhAHQTl63eg_a23sTZQ/apiary",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -48504,7 +48726,7 @@
           "url": "https://www.kickstarter.com/projects/coe/tiny-epic-game-of-thrones"
         }
       ],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/OUIp5uiJRsO5JWp1zF_rFg/tiny-epic-game-of-thrones",
@@ -48528,12 +48750,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/cYAioTZqRWi-jFCZSJmAdw/wyrmspan",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Steam",
           "url": "https://store.steampowered.com/app/3339080/Wyrmspan/",
           "wishlisted": true
@@ -48543,6 +48759,14 @@
           "url": "https://tabletopia.com/games/wyrmspan",
           "note": "Wyrmspan",
           "monthly_subscription": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/cYAioTZqRWi-jFCZSJmAdw/wyrmspan",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -48920,12 +49144,6 @@
           "online": true
         },
         {
-          "store": "Web",
-          "url": "https://randomboardgame.com/game/talisman",
-          "note": "4th Edition Randomizer",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2402529353",
           "note": "Talisman Revised 4th Edition + All 16 Expansions + All PDF Rulebooks",
@@ -48966,6 +49184,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2516877401",
           "note": "Talisman Unofficial Expansion - Atlantis",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Web",
+          "url": "https://randomboardgame.com/game/talisman",
+          "note": "4th Edition Randomizer",
+          "support_app": true
         }
       ]
     },
@@ -49275,7 +49501,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Rulepop",
           "url": "https://vantage.rulepop.com",
@@ -49298,18 +49524,6 @@
       "supplemental_files": [],
       "crowdfunding_links": [],
       "pc": [
-        {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/dPDRM857TU-BFRF7LzGE0g/flip-7",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
-          "store": "Web",
-          "url": "https://boardgamehelpers.com/Flip7/Default.aspx",
-          "note": "Score Calc",
-          "support_app": true
-        },
         {
           "store": "BGA",
           "url": "https://en.boardgamearena.com/gamepanel?game=flipseven",
@@ -49363,6 +49577,20 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=652859530",
           "note": "Flip by Cheapass Games",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/dPDRM857TU-BFRF7LzGE0g/flip-7",
+          "note": "Dized Tutorial",
+          "support_app": true
+        },
+        {
+          "store": "Web",
+          "url": "https://boardgamehelpers.com/Flip7/Default.aspx",
+          "note": "Score Calc",
+          "support_app": true
         }
       ]
     },
@@ -49989,7 +50217,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Web",
           "url": "https://mcb.games.dev/",
@@ -50119,12 +50347,6 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/MElll5C1S3Sj_RY1TfEcdg/revenant",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2867110095",
           "note": "Revenant",
@@ -50147,6 +50369,14 @@
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776322867",
           "note": "Revenant VF",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/MElll5C1S3Sj_RY1TfEcdg/revenant",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -50792,16 +51022,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/Gsh82VYHTjGN0sQazNGGjg/finspan",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/finspan",
           "note": "Finspan",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/Gsh82VYHTjGN0sQazNGGjg/finspan",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -50811,7 +51043,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/n_Xpa3X3RXyu2mjz_Nx4HA/koi",
@@ -51038,7 +51270,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/RJWMvp-RRrqUFyhXNitz-g/animal-rescue-team",
@@ -51221,16 +51453,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/5EMxuEwgQBKwtt2Y09C3Ig/sanctuary",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletop Simulator",
           "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836645896",
           "note": "Sanctuary",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/5EMxuEwgQBKwtt2Y09C3Ig/sanctuary",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },
@@ -51240,7 +51474,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/C2h0xUIMRlGW7kJ88N71rw/class-of-89",
@@ -52292,6 +52526,14 @@
       "crowdfunding_links": [],
       "pc": [
         {
+          "store": "Tabletopia",
+          "url": "https://tabletopia.com/games/origin-story-2025",
+          "note": "Origin Story",
+          "online": true
+        }
+      ],
+      "support": [
+        {
           "store": "Dized",
           "url": "https://app.dized.com/game/ChE2s1u3TeG_fuQcrpe-xQ/origin-story",
           "note": "Dized Tutorial",
@@ -52302,12 +52544,6 @@
           "url": "https://origin-story.rulepop.com",
           "note": "Official rules reference",
           "support_app": true
-        },
-        {
-          "store": "Tabletopia",
-          "url": "https://tabletopia.com/games/origin-story-2025",
-          "note": "Origin Story",
-          "online": true
         }
       ]
     },
@@ -52896,7 +53132,7 @@
       "rulebooks": [],
       "supplemental_files": [],
       "crowdfunding_links": [],
-      "pc": [
+      "support": [
         {
           "store": "Dized",
           "url": "https://app.dized.com/game/xRwqr5oITkuzxWHWWZ4ieg/hell-of-a-deal",
@@ -53502,16 +53738,18 @@
       "crowdfunding_links": [],
       "pc": [
         {
-          "store": "Dized",
-          "url": "https://app.dized.com/game/U6mOOywpTeWcj0yw9AqcZw/braided-skies",
-          "note": "Dized Tutorial",
-          "support_app": true
-        },
-        {
           "store": "Tabletopia",
           "url": "https://tabletopia.com/games/braided-skies-2026",
           "note": "Tabletopia Free",
           "online": true
+        }
+      ],
+      "support": [
+        {
+          "store": "Dized",
+          "url": "https://app.dized.com/game/U6mOOywpTeWcj0yw9AqcZw/braided-skies",
+          "note": "Dized Tutorial",
+          "support_app": true
         }
       ]
     },

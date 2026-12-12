@@ -3348,7 +3348,7 @@ def enrich_boardspace_links(
 
 
 def _find_existing_forteller_link(entry: Dict[str, Any]) -> Optional[str]:
-    for platform in ("android", "ios", "pc"):
+    for platform in ("android", "ios", "pc", "support"):
         platform_items = entry.get(platform)
         if isinstance(platform_items, dict):
             platform_items = [platform_items]
@@ -3413,8 +3413,8 @@ def enrich_forteller_narratives_links(
         if not payload.get("note"):
             payload.pop("note", None)
 
-        pc_entries = _ensure_platform_list(entry, "pc")
-        pc_entries.append(payload)
+        support_entries = _ensure_platform_list(entry, "support")
+        support_entries.append(payload)
         added_links += 1
 
     return added_links, unmatched
