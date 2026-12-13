@@ -377,8 +377,7 @@ body.game-details-modal-open {
     max-height: calc(100vh - 32px);
     z-index: 101;
     padding: 0;
-    overflow-x: hidden;
-    overflow-y: auto;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
     font-size: 12px
@@ -398,6 +397,7 @@ body.game-details-modal-open {
     padding: 10px 15px;
     border-bottom: 1px solid #e0e0e0;
     position: relative;
+    flex-shrink: 0;
 }
 
 .cover-image {
@@ -443,6 +443,13 @@ body.game-details-modal-open {
     background: #f8f9fa;
     border-bottom: 1px solid #e0e0e0;
     flex-wrap: wrap;
+    flex-shrink: 0;
+}
+
+.game-details-body {
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
 .stat-item {

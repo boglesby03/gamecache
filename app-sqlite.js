@@ -4618,18 +4618,8 @@ function getTextColorForBg(rgbColor) {
 }
 
 function positionPopupInViewport(popup) {
-  const viewportHeight = window.innerHeight;
-  const margin = 16;
-
   popup.style.height = '';
-  popup.style.overflowY = '';
-  const availableViewportHeight = viewportHeight - 2 * margin;
-  if (popup.scrollHeight > availableViewportHeight) {
-    popup.style.height = availableViewportHeight + 'px';
-    popup.style.overflowY = 'auto';
-  } else {
-    popup.style.overflowY = 'auto';
-  }
+  popup.style.overflowY = 'hidden';
 }
 
 function on_render() {
