@@ -829,19 +829,23 @@ function ftsSearch(query) {
 
 function loadAllGames() {
   let hasDigitalVersionsColumn = false;
+  let hasShortDescriptionColumn = false;
   const schemaStmt = db.prepare(`PRAGMA table_info(games)`);
   while (schemaStmt.step()) {
     const col = schemaStmt.getAsObject();
     if (col.name === 'digital_versions') {
       hasDigitalVersionsColumn = true;
-      break;
     }
+    if (col.name === 'short_description') hasShortDescriptionColumn = true;
   }
   schemaStmt.free();
 
   const digitalColumnSelect = hasDigitalVersionsColumn
     ? 'digital_versions'
     : "'{}' as digital_versions";
+  const shortDescriptionColumnSelect = hasShortDescriptionColumn
+    ? 'short_description'
+    : "'' as short_description";
 
   const stmt = db.prepare(`
     SELECT id, name, description, categories, mechanics, players, weight,
@@ -850,7 +854,7 @@ function loadAllGames() {
            publishers, designers, artists, year, wishlist_priority, accessories, po_exp, po_acc, wl_exp, wl_acc,
            alternate_names, comment, wishlist_comment, families, reimplements, reimplementedby, integrates, contained,
            weightRating, other_ranks, average, suggested_age, first_played, last_played, version_name, version_year,
-           rulebook_urls, ${digitalColumnSelect}
+           rulebook_urls, ${digitalColumnSelect}, ${shortDescriptionColumnSelect}
     FROM games
     ORDER BY name
   `);
@@ -3783,10 +3787,10 @@ function createHoverTooltip(hoverElement, htmlContent, offset = 8) {
   hoverPopup.style.border = "1px solid #ddd";
   hoverPopup.style.borderRadius = "5px";
   hoverPopup.style.boxShadow = "0 4px 12px rgba(0, 0, 0, 0.1)";
-  hoverPopup.style.padding = "0.5em";
-  hoverPopup.style.fontSize = "0.85em";
+  hoverPopup.style.padding = "0.65em 0.75em";
+  hoverPopup.style.fontSize = "0.95em";
   hoverPopup.style.display = "none"; // Initially hidden
-  hoverPopup.style.zIndex = "100";
+  hoverPopup.style.zIndex = "1000";
   hoverPopup.style.borderRadius = "5px";
 
   // Append tooltip to the document body for correct positioning
@@ -3802,8 +3806,11 @@ function createHoverTooltip(hoverElement, htmlContent, offset = 8) {
     const popupHeight = hoverPopup.offsetHeight || 50; // Default height
 
     // Position tooltip above and centered relative to the hover element
-    hoverPopup.style.top = `${rect.top + window.scrollY - popupHeight - offset}px`;
-    hoverPopup.style.left = `${rect.left + window.scrollX + rect.width / 2 - popupWidth / 2}px`;
+    const viewportWidth = document.documentElement.clientWidth;
+    const desiredLeft = rect.left + window.scrollX + rect.width / 2 - popupWidth / 2;
+    const maxLeft = window.scrollX + viewportWidth - popupWidth - 8;
+    hoverPopup.style.top = `${Math.max(window.scrollY + 8, rect.top + window.scrollY - popupHeight - offset)}px`;
+    hoverPopup.style.left = `${Math.max(window.scrollX + 8, Math.min(desiredLeft, maxLeft))}px`;
   });
 
   hoverElement.addEventListener("mouseleave", () => {
@@ -3885,6 +3892,12 @@ function renderGameCard(game) {
   summaryImg.alt = game.name;
   coverImg.src = game.thumbnail ? game.thumbnail : NO_IMAGE_AVAILABLE;
   coverImg.alt = game.name;
+
+  const shortDescription = String(game.short_description || '').trim()
+    || readDigitalEntry(game).short_description;
+  if (shortDescription) {
+    createHoverTooltip(summaryImg, escapeHtmlChars(shortDescription), 8);
+  }
 
   coverImg.addEventListener("mouseenter", () => {
     const hoverImg = document.createElement("img");
@@ -4058,6 +4071,12 @@ function renderGameCard(game) {
   }
 
   // Set description
+  const shortDescriptionSection = clone.querySelector('.short-description-section');
+  if (shortDescriptionSection) {
+    shortDescriptionSection.textContent = shortDescription;
+    shortDescriptionSection.style.display = shortDescription ? 'block' : 'none';
+  }
+
   const teaserText = clone.querySelector('.teaser-text');
   teaserText.setAttribute('data-full-text', escapeHtml(game.description || ''));
   teaserText.innerHTML = game.description ? getTeaserText(game.description, true) : 'No description available.';

@@ -109,7 +109,8 @@ class SqliteIndexer:
                 first_played TEXT,
                 last_played TEXT,
                 rulebook_urls TEXT DEFAULT '[]',
-                digital_versions TEXT DEFAULT '{}'
+                digital_versions TEXT DEFAULT '{}',
+                short_description TEXT DEFAULT ''
             )
         ''')
 
@@ -175,6 +176,8 @@ class SqliteIndexer:
             cursor.execute("ALTER TABLE games ADD COLUMN rulebook_urls TEXT DEFAULT '[]'")
         if 'digital_versions' not in existing_columns:
             cursor.execute("ALTER TABLE games ADD COLUMN digital_versions TEXT DEFAULT '{}'")
+        if 'short_description' not in existing_columns:
+            cursor.execute("ALTER TABLE games ADD COLUMN short_description TEXT DEFAULT ''")
 
     def _create_indexes(self, cursor):
         """Create secondary indexes after bulk loading rows."""
@@ -499,12 +502,12 @@ class SqliteIndexer:
             other_ranks_json = json.dumps(game.get('other_ranks', []))
 
             color_str = self._extract_dominant_color(game, cursor)
-            digital_versions_json = json.dumps(
-                self._normalize_digital_entry(
-                    self.digital_versions.get(str(game.get('id')), {}),
-                    str(game.get('name', '') or '').strip(),
-                )
+            normalized_digital_entry = self._normalize_digital_entry(
+                self.digital_versions.get(str(game.get('id')), {}),
+                str(game.get('name', '') or '').strip(),
             )
+            digital_versions_json = json.dumps(normalized_digital_entry)
+            short_description = normalized_digital_entry.get('short_description', '')
 
             game_rows.append((
                 game.get('id'), game.get('name'), game.get('description'), categories_json, mechanics_json,
@@ -536,6 +539,7 @@ class SqliteIndexer:
                 int(game.get('collection_id')) if game.get('collection_id') is not None else None,
                 game.get('first_played'), game.get('last_played'),
                 digital_versions_json,
+                short_description,
             ))
 
             fts_rows.append((
@@ -567,8 +571,8 @@ class SqliteIndexer:
                     artists, designers, publishers, year, accessories, families, reimplements, reimplementedby,
                     integrates, wl_exp, wl_acc, po_exp, po_acc, contained, weightRating, other_ranks,
                     average, suggested_age, last_modified, version_name, version_year, collection_id, first_played, last_played,
-                    digital_versions
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    digital_versions, short_description
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 ON CONFLICT(collection_id) DO UPDATE SET
                     id = excluded.id,
                     name = excluded.name,
@@ -617,7 +621,8 @@ class SqliteIndexer:
                     version_year = excluded.version_year,
                     first_played = excluded.first_played,
                     last_played = excluded.last_played,
-                    digital_versions = excluded.digital_versions
+                    digital_versions = excluded.digital_versions,
+                    short_description = excluded.short_description
             ''', game_rows)
 
         active_collection_ids = [

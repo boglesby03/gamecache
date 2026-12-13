@@ -483,6 +483,15 @@ body.game-details-modal-open {
     border-bottom: 1px solid #e0e0e0;
 }
 
+.short-description-section {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+    color: #555;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
 .tags-section {
     padding: 10px 15px;
     border-bottom: 1px solid #e0e0e0;
@@ -1021,11 +1030,11 @@ a.accessory-tile.wl-accessory-chip {
     border: 1px solid var(--border-light);
     border-radius: var(--radius-sm);
     box-shadow: var(--shadow-popup);
-    padding: 8px;
-    font-size: 0.85em;
-    z-index: 100;
+    padding: 10px 12px;
+    font-size: 0.95em;
+    z-index: 1000;
     display: none;
-    max-width: 300px;
+    max-width: 360px;
     text-align: left;
 }
 
