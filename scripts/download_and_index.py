@@ -18,7 +18,7 @@ from gamecache.sqlite_indexer import SqliteIndexer  # noqa: E402
 from gamecache.github_integration import setup_github_integration  # noqa: E402
 from gamecache.config import parse_config_file, create_nested_config  # noqa: E402
 from gamecache.http_client import open_url  # noqa: E402
-from gamecache.models import BoardGame  # noqa: E402
+from gamecache.models import BoardGame, CUSTOM_OVERRIDES  # noqa: E402
 from setup_logging import setup_logging  # noqa: E402
 
 
@@ -48,6 +48,13 @@ def _load_sidecar_game_ids(sidecar_path):
         if key_str.isdigit():
             ids.add(int(key_str))
     return ids
+
+def _get_merged_details_source_ids():
+    return {
+        int(rule["baseId"])
+        for rule in CUSTOM_OVERRIDES.get("merged_games", [])
+        if str(rule.get("baseId", "")).isdigit()
+    }
 
 
 def _create_unowned_collection_stub(game_id, game_name):
@@ -85,7 +92,15 @@ def _append_sidecar_missing_games(collection, downloader, sidecar_path):
         return 0
 
     existing_ids = {int(getattr(game, "id", 0)) for game in collection}
-    missing_ids = sorted(game_id for game_id in sidecar_ids if game_id not in existing_ids)
+    hidden_merged_ids = _get_merged_details_source_ids()
+    missing_ids = sorted(
+        game_id
+        for game_id in sidecar_ids
+        if game_id not in existing_ids and game_id not in hidden_merged_ids
+    )
+    skipped_merged_ids = sorted((sidecar_ids - existing_ids) & hidden_merged_ids)
+    if skipped_merged_ids:
+        print(f"Skipped merged detail-source IDs: {', '.join(map(str, skipped_merged_ids))}")
     print(f"Sidecar IDs: {len(sidecar_ids)} • Collection IDs: {len(existing_ids)} • Missing from collection: {len(missing_ids)}")
     if not missing_ids:
         return 0

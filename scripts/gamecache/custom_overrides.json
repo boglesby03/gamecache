@@ -277,6 +277,12 @@
       "name": "Valley of the Kings: Ultimate Edition",
       "baseId": 274466,
       "baseName": "Valley of the Kings: Premium Edition"
+    },
+    {
+      "id": 174610,
+      "name": "Alien Frontiers: Big Box",
+      "baseId": 48726,
+      "baseName": "Alien Frontiers"
     }
   ],
   "base_game_ids": [
