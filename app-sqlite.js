@@ -936,10 +936,7 @@ function initializeUI() {
   window.addEventListener('resize', function () {
     const openDetails = document.querySelector('details[open] .game-details');
     if (openDetails) {
-      const trigger = openDetails.closest('details').querySelector('summary');
-      if (trigger) {
-        positionPopupInViewport(openDetails, trigger);
-      }
+      positionPopupInViewport(openDetails);
     }
   });
 }
@@ -4601,51 +4598,19 @@ function getTextColorForBg(rgbColor) {
   return luminance > 0.5 ? '#000000' : '#FFFFFF';
 }
 
-function positionPopupInViewport(popup, trigger, clickEvent = null) {
-  const triggerRect = trigger.getBoundingClientRect();
-  const viewportWidth = document.documentElement.clientWidth;
+function positionPopupInViewport(popup) {
   const viewportHeight = window.innerHeight;
-  const margin = 8;
+  const margin = 16;
 
   popup.style.height = '';
   popup.style.overflowY = '';
-  // Measure from a known baseline: left/top offset the popup from its offset
-  // parent (the card), not from the trigger, so zero them before measuring and
-  // apply the viewport-space delta afterwards.
-  popup.style.left = '0px';
-  popup.style.top = '0px';
-  const popupRect = popup.getBoundingClientRect();
-
-  let currentAbsoluteLeft = triggerRect.left + (triggerRect.width - popupRect.width) / 2;
-  let currentAbsoluteTop = triggerRect.top + (triggerRect.height - popupRect.height) / 2;
-
-  if (currentAbsoluteLeft < margin) {
-    currentAbsoluteLeft = margin;
-  } else if (currentAbsoluteLeft + popupRect.width > viewportWidth - margin) {
-    currentAbsoluteLeft = viewportWidth - margin - popupRect.width;
-    if (currentAbsoluteLeft < margin) {
-      currentAbsoluteLeft = margin;
-    }
-  }
-
-  if (currentAbsoluteTop < margin) {
-    currentAbsoluteTop = margin;
-  } else if (currentAbsoluteTop + popupRect.height > viewportHeight - margin) {
-    currentAbsoluteTop = viewportHeight - margin - popupRect.height;
-    if (currentAbsoluteTop < margin) {
-      currentAbsoluteTop = margin;
-    }
-  }
-
   const availableViewportHeight = viewportHeight - 2 * margin;
-  if (popupRect.height > availableViewportHeight) {
+  if (popup.scrollHeight > availableViewportHeight) {
     popup.style.height = availableViewportHeight + 'px';
     popup.style.overflowY = 'auto';
-    currentAbsoluteTop = margin;
+  } else {
+    popup.style.overflowY = 'auto';
   }
-
-  popup.style.left = (currentAbsoluteLeft - popupRect.left) + 'px';
-  popup.style.top = (currentAbsoluteTop - popupRect.top) + 'px';
 }
 
 function on_render() {
@@ -4693,16 +4658,19 @@ function on_render() {
 }
 
 function setupGameDetails() {
-  const summaries = document.querySelectorAll("summary");
+  const summaries = document.querySelectorAll(".game-summary");
   summaries.forEach(function (elem) {
     function conditionalClose(event) {
+      const wasOpen = elem.parentElement.hasAttribute("open");
       closeAllDetails();
-      if (!elem.parentElement.hasAttribute("open")) {
-        const gameDetails = elem.parentElement.querySelector(".game-details");
+      if (!wasOpen) {
+        const card = elem.parentElement;
+        const gameDetails = card.querySelector(".game-details");
         if (gameDetails) {
-          gameDetails.focus();
           requestAnimationFrame(() => {
-            positionPopupInViewport(gameDetails, elem, event);
+            document.body.classList.add("game-details-modal-open");
+            positionPopupInViewport(gameDetails);
+            gameDetails.focus();
           });
         }
       }
@@ -4716,6 +4684,7 @@ function setupGameDetails() {
 
     function closeDetails(event) {
       elem.parentElement.removeAttribute("open");
+      document.body.classList.remove("game-details-modal-open");
       event.stopPropagation();
     }
 
@@ -4732,10 +4701,11 @@ function setupGameDetails() {
 }
 
 function closeAllDetails() {
-  const openDetails = document.querySelectorAll("details[open]");
+  const openDetails = document.querySelectorAll("details.game-card[open]");
   openDetails.forEach(function (elem) {
     elem.removeAttribute("open");
   });
+  document.body.classList.remove("game-details-modal-open");
 }
 
 function closeAll(event) {
@@ -4743,6 +4713,11 @@ function closeAll(event) {
 }
 
 document.addEventListener("click", closeAll);
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeAllDetails();
+  }
+});
 
 function init(settings) {
   console.log('Initializing GameCache SQLite app...');

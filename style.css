@@ -85,6 +85,10 @@ body {
     position: relative;
 }
 
+body.game-details-modal-open {
+    overflow: hidden;
+}
+
 .search {
     background: #F1F5F8;
     display: flex;
@@ -363,18 +367,29 @@ body {
 }
 
 .game-details {
-    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.3);
-    border-radius: 5px;
-    left: 8px;
-    position: absolute;
-    top: 8px;
-    width: min(550px, calc(100vw - 16px));
-    z-index: 100;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+    border-radius: 8px;
+    left: 50%;
+    position: fixed;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(900px, calc(100vw - 32px));
+    max-height: calc(100vh - 32px);
+    z-index: 101;
     padding: 0;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
     display: flex;
     flex-direction: column;
-    font-size: 11px
+    font-size: 12px
+}
+
+.game-card[open]::before {
+    background: rgba(0, 0, 0, 0.55);
+    content: "";
+    inset: 0;
+    position: fixed;
+    z-index: 100;
 }
 
 .card-header {
@@ -406,11 +421,13 @@ body {
 
 .game-title {
     margin: 0 0 5px 0;
-    font-size: 20px;
+    font-size: 22px;
     line-height: 1.2;
     color: white;
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
-    line-height: 1.2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .title-section .tag-chip {
