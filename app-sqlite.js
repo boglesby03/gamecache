@@ -3762,17 +3762,17 @@ function positionHoverPreview(preview, trigger, offset = 6) {
   if (!preview || !trigger) return;
   const rect = trigger.getBoundingClientRect();
   const margin = 12;
-  const width = preview.offsetWidth;
-  const height = preview.offsetHeight;
-  const left = Math.min(
-    Math.max(rect.left, margin),
-    window.innerWidth - width - margin
-  );
-  const top = rect.top - height - offset >= margin
+  const width = Math.min(preview.offsetWidth, window.innerWidth - (margin * 2));
+  const height = Math.min(preview.offsetHeight, window.innerHeight - (margin * 2));
+  const maxLeft = Math.max(margin, window.innerWidth - width - margin);
+  const maxTop = Math.max(margin, window.innerHeight - height - margin);
+  const preferredTop = rect.top - height - offset >= margin
     ? rect.top - height - offset
-    : Math.min(rect.bottom + offset, window.innerHeight - height - margin);
-  preview.style.left = `${Math.max(margin, left)}px`;
-  preview.style.top = `${Math.max(margin, top)}px`;
+    : rect.bottom + offset;
+  preview.style.maxWidth = `${window.innerWidth - (margin * 2)}px`;
+  preview.style.maxHeight = `${window.innerHeight - (margin * 2)}px`;
+  preview.style.left = `${Math.min(Math.max(rect.left, margin), maxLeft)}px`;
+  preview.style.top = `${Math.min(Math.max(preferredTop, margin), maxTop)}px`;
 }
 
 /**
@@ -3795,8 +3795,8 @@ function createCoverHover(trigger, imageUrl, altText, description = "") {
   trigger.addEventListener("mouseenter", () => {
     hoverWrapper = document.createElement("div");
     hoverWrapper.style.position = "fixed";
-    hoverWrapper.style.maxWidth = "min(400px, calc(100vw - 24px))";
-    hoverWrapper.style.maxHeight = "calc(100vh - 24px)";
+    hoverWrapper.style.maxWidth = "min(280px, calc(100vw - 24px))";
+    hoverWrapper.style.maxHeight = "min(420px, calc(100vh - 24px))";
     hoverWrapper.style.zIndex = "2000";
     hoverWrapper.style.borderRadius = "15px";
     hoverWrapper.style.overflow = "hidden";
@@ -3809,7 +3809,7 @@ function createCoverHover(trigger, imageUrl, altText, description = "") {
     hoverImg.alt = altText || "Larger Cover Image";
     hoverImg.style.display = "block";
     hoverImg.style.maxWidth = "100%";
-    hoverImg.style.maxHeight = "calc(100vh - 24px)";
+    hoverImg.style.maxHeight = "min(420px, calc(100vh - 24px))";
     hoverImg.style.objectFit = "contain";
     hoverWrapper.appendChild(hoverImg);
 
@@ -3824,19 +3824,7 @@ function createCoverHover(trigger, imageUrl, altText, description = "") {
 
     const position = () => {
       if (!hoverWrapper) return;
-      const rect = trigger.getBoundingClientRect();
-      const margin = 12;
-      const width = hoverWrapper.offsetWidth;
-      const height = hoverWrapper.offsetHeight;
-      const left = Math.min(
-        Math.max(rect.left, margin),
-        window.innerWidth - width - margin
-      );
-      const top = rect.bottom + height + 10 <= window.innerHeight
-        ? rect.bottom + 10
-        : Math.max(margin, rect.top - height - 10);
-      hoverWrapper.style.left = `${left}px`;
-      hoverWrapper.style.top = `${top}px`;
+      positionHoverPreview(hoverWrapper, trigger, 10);
       hoverWrapper.style.visibility = "visible";
     };
 
