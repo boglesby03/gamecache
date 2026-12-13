@@ -3392,9 +3392,11 @@ function renderChips(items, sectionHeading, container, template, hover = false, 
           chip.addEventListener("mouseenter", () => {
               if (!hoverWrapper) {
                   hoverWrapper = document.createElement("div");
-                  hoverWrapper.style.position = "absolute";
+                  hoverWrapper.style.position = "fixed";
                   hoverWrapper.style.zIndex = "1000";
                   hoverWrapper.style.pointerEvents = "none";
+                  hoverWrapper.style.maxWidth = "calc(100vw - 24px)";
+                  hoverWrapper.style.maxHeight = "calc(100vh - 24px)";
 
                   imgPopup = document.createElement("img");
                   imgPopup.src = item.image;
@@ -3402,8 +3404,8 @@ function renderChips(items, sectionHeading, container, template, hover = false, 
 
                   imgPopup.style.width = "auto"; // Maintain width based on aspect ratio
                   imgPopup.style.height = "auto"; // Maintain height based on aspect ratio
-                  imgPopup.style.maxWidth = "400px"; // Maximum width relative to viewport
-                  imgPopup.style.maxHeight = "500px"; // Maximum height relative to viewport
+                  imgPopup.style.maxWidth = "min(400px, calc(100vw - 24px))";
+                  imgPopup.style.maxHeight = "calc(100vh - 24px)";
                   imgPopup.style.borderRadius = "15px"; // Round the corners
                   imgPopup.style.boxShadow = "0 4px 12px rgba(0, 0, 0, 0.3)";
 
@@ -3440,33 +3442,7 @@ function renderChips(items, sectionHeading, container, template, hover = false, 
               if (imgPopup) {
                 // Wait for the image to load to get its height and position
                 imgPopup.onload = () => {
-                  const chipOffset = 5;
-
-                  // Calculate the position directly above the chip
-                  const rect = chip.getBoundingClientRect();
-                  const imgHeight = imgPopup.offsetHeight; // Get the height of the hover image
-                  let topPosition =
-                    window.scrollY + rect.top - imgHeight - chipOffset; // Default position above the chip
-                  let leftPosition = window.scrollX + rect.left; // Align with the left of the chip
-
-                  // Check if the calculated position is off the right side of the viewport
-                  const rightEdge = leftPosition + imgPopup.offsetWidth; // Right edge of the image
-                  const viewportWidth = window.innerWidth; // Get viewport width
-
-                  if (rightEdge > viewportWidth) {
-                    // Shift to the left if it goes off the right edge
-                    leftPosition =
-                      viewportWidth - imgPopup.offsetWidth - chipOffset; // Position it to fit within the viewport
-                  }
-
-                  // Check if the position is above the viewport
-                  if (topPosition < 0) {
-                    topPosition = window.scrollY + rect.bottom + chipOffset; // Adjust position below the chip
-                  }
-
-                  // Set final hover wrapper position
-                  hoverWrapper.style.top = `${topPosition}px`; // Set position above or below based on the check
-                  hoverWrapper.style.left = `${leftPosition}px`; // Set final left position
+                  positionHoverPreview(hoverWrapper, chip);
                 };
 
                 // If the image has already loaded before, we manually call onload to set position
@@ -3607,7 +3583,7 @@ function renderTiles(items, sectionHeading, container, tileTemplate, chipTemplat
         link.addEventListener("mouseenter", () => {
           if (!hoverWrapper) {
             hoverWrapper = document.createElement("div");
-            hoverWrapper.style.position = "absolute";
+            hoverWrapper.style.position = "fixed";
             hoverWrapper.style.zIndex = "1000";
             hoverWrapper.style.pointerEvents = "none";
 
@@ -3617,8 +3593,8 @@ function renderTiles(items, sectionHeading, container, tileTemplate, chipTemplat
 
             imgPopup.style.width = "auto";
             imgPopup.style.height = "auto";
-            imgPopup.style.maxWidth = "400px";
-            imgPopup.style.maxHeight = "500px";
+            imgPopup.style.maxWidth = "min(400px, calc(100vw - 24px))";
+            imgPopup.style.maxHeight = "calc(100vh - 24px)";
             imgPopup.style.borderRadius = "15px";
             imgPopup.style.boxShadow = "0 4px 12px rgba(0, 0, 0, 0.3)";
 
@@ -3655,25 +3631,7 @@ function renderTiles(items, sectionHeading, container, tileTemplate, chipTemplat
           if (imgPopup) {
             imgPopup.onload = () => {
               if (!imgPopup || !hoverWrapper) return; // Guard against null references
-              const chipOffset = 5;
-              const rect = link.getBoundingClientRect();
-              const imgHeight = imgPopup.offsetHeight;
-              let topPosition = window.scrollY + rect.top - imgHeight - chipOffset;
-              let leftPosition = window.scrollX + rect.left;
-
-              const rightEdge = leftPosition + imgPopup.offsetWidth;
-              const viewportWidth = window.innerWidth;
-
-              if (rightEdge > viewportWidth) {
-                leftPosition = viewportWidth - imgPopup.offsetWidth - chipOffset;
-              }
-
-              if (topPosition < 0) {
-                topPosition = window.scrollY + rect.bottom + chipOffset;
-              }
-
-              hoverWrapper.style.top = `${topPosition}px`;
-              hoverWrapper.style.left = `${leftPosition}px`;
+              positionHoverPreview(hoverWrapper, link);
             };
 
             if (imgPopup.complete) {
@@ -3694,7 +3652,7 @@ function renderTiles(items, sectionHeading, container, tileTemplate, chipTemplat
         link.addEventListener("mouseenter", () => {
           if (!hoverWrapper) {
             hoverWrapper = document.createElement("div");
-            hoverWrapper.style.position = "absolute";
+            hoverWrapper.style.position = "fixed";
             hoverWrapper.style.zIndex = "1000";
             hoverWrapper.style.pointerEvents = "none";
 
@@ -3724,25 +3682,7 @@ function renderTiles(items, sectionHeading, container, tileTemplate, chipTemplat
             hoverWrapper.appendChild(textBox);
             document.body.appendChild(hoverWrapper);
 
-            // Position the text box near the chip
-            const chipOffset = 5;
-            const rect = link.getBoundingClientRect();
-            let topPosition = window.scrollY + rect.top - textBox.offsetHeight - chipOffset;
-            let leftPosition = window.scrollX + rect.left;
-
-            const rightEdge = leftPosition + textBox.offsetWidth;
-            const viewportWidth = window.innerWidth;
-
-            if (rightEdge > viewportWidth) {
-              leftPosition = viewportWidth - textBox.offsetWidth - chipOffset;
-            }
-
-            if (topPosition < 0) {
-              topPosition = window.scrollY + rect.bottom + chipOffset;
-            }
-
-            hoverWrapper.style.top = `${topPosition}px`;
-            hoverWrapper.style.left = `${leftPosition}px`;
+            positionHoverPreview(hoverWrapper, link);
           }
         });
 
@@ -3818,6 +3758,23 @@ function createHoverTooltip(hoverElement, htmlContent, offset = 8) {
   });
 }
 
+function positionHoverPreview(preview, trigger, offset = 6) {
+  if (!preview || !trigger) return;
+  const rect = trigger.getBoundingClientRect();
+  const margin = 12;
+  const width = preview.offsetWidth;
+  const height = preview.offsetHeight;
+  const left = Math.min(
+    Math.max(rect.left, margin),
+    window.innerWidth - width - margin
+  );
+  const top = rect.top - height - offset >= margin
+    ? rect.top - height - offset
+    : Math.min(rect.bottom + offset, window.innerHeight - height - margin);
+  preview.style.left = `${Math.max(margin, left)}px`;
+  preview.style.top = `${Math.max(margin, top)}px`;
+}
+
 /**
  * Escapes HTML to prevent injection attacks.
  * @param {String} unsafe - Unescaped string.
@@ -3830,6 +3787,69 @@ function escapeHtmlChars(unsafe) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
+}
+
+function createCoverHover(trigger, imageUrl, altText, description = "") {
+  let hoverWrapper = null;
+
+  trigger.addEventListener("mouseenter", () => {
+    hoverWrapper = document.createElement("div");
+    hoverWrapper.style.position = "fixed";
+    hoverWrapper.style.maxWidth = "min(400px, calc(100vw - 24px))";
+    hoverWrapper.style.maxHeight = "calc(100vh - 24px)";
+    hoverWrapper.style.zIndex = "2000";
+    hoverWrapper.style.borderRadius = "15px";
+    hoverWrapper.style.overflow = "hidden";
+    hoverWrapper.style.boxShadow = "0 4px 12px rgba(0, 0, 0, 0.3)";
+    hoverWrapper.style.pointerEvents = "none";
+    hoverWrapper.style.visibility = "hidden";
+
+    const hoverImg = document.createElement("img");
+    hoverImg.src = imageUrl || NO_IMAGE_AVAILABLE;
+    hoverImg.alt = altText || "Larger Cover Image";
+    hoverImg.style.display = "block";
+    hoverImg.style.maxWidth = "100%";
+    hoverImg.style.maxHeight = "calc(100vh - 24px)";
+    hoverImg.style.objectFit = "contain";
+    hoverWrapper.appendChild(hoverImg);
+
+    if (description) {
+      const descriptionOverlay = document.createElement("div");
+      descriptionOverlay.textContent = description;
+      descriptionOverlay.className = "cover-hover-description";
+      hoverWrapper.appendChild(descriptionOverlay);
+    }
+
+    document.body.appendChild(hoverWrapper);
+
+    const position = () => {
+      if (!hoverWrapper) return;
+      const rect = trigger.getBoundingClientRect();
+      const margin = 12;
+      const width = hoverWrapper.offsetWidth;
+      const height = hoverWrapper.offsetHeight;
+      const left = Math.min(
+        Math.max(rect.left, margin),
+        window.innerWidth - width - margin
+      );
+      const top = rect.bottom + height + 10 <= window.innerHeight
+        ? rect.bottom + 10
+        : Math.max(margin, rect.top - height - 10);
+      hoverWrapper.style.left = `${left}px`;
+      hoverWrapper.style.top = `${top}px`;
+      hoverWrapper.style.visibility = "visible";
+    };
+
+    hoverImg.addEventListener("load", position);
+    if (hoverImg.complete) position();
+  });
+
+  trigger.addEventListener("mouseleave", () => {
+    if (hoverWrapper) {
+      hoverWrapper.remove();
+      hoverWrapper = null;
+    }
+  });
 }
 
 function linkifyCommentText(text) {
@@ -3895,57 +3915,8 @@ function renderGameCard(game) {
 
   const shortDescription = String(game.short_description || '').trim()
     || readDigitalEntry(game).short_description;
-  if (shortDescription) {
-    createHoverTooltip(summaryImg, escapeHtmlChars(shortDescription), 8);
-  }
-
-  coverImg.addEventListener("mouseenter", () => {
-    const hoverImg = document.createElement("img");
-    hoverImg.src = game.image ? game.image : NO_IMAGE_AVAILABLE;
-    hoverImg.alt = "Larger Cover Image";
-    hoverImg.style.position = "absolute";
-    hoverImg.style.width = "400px"; // Adjust width as needed
-    hoverImg.style.height = "auto"; // Maintain aspect ratio
-    hoverImg.style.zIndex = "1000";
-    hoverImg.style.borderRadius = "15px";
-    hoverImg.style.boxShadow = "0 4px 12px rgba(0, 0, 0, 0.3)";
-
-    // Append immediately to the DOM to allow measurement
-    document.body.appendChild(hoverImg);
-
-    // Use the load event to ensure the image has rendered
-    hoverImg.onload = () => {
-      const rect = coverImg.getBoundingClientRect();
-      let topPosition = rect.bottom + 10; // Default below the image
-      let leftPosition = rect.left; // Align with the left of the image
-
-      const hoverImgHeight = hoverImg.offsetHeight; // Dynamic height
-
-      // Check for bottom overflow
-      const viewportHeight = window.innerHeight;
-      if (topPosition + hoverImgHeight > viewportHeight) {
-        // Position above the cover image if it goes off the bottom
-        topPosition = rect.top - hoverImgHeight - 10; // 10px space
-      }
-
-      // Check for right overflow
-      const rightEdge = leftPosition + hoverImg.offsetWidth;
-      const viewportWidth = window.innerWidth;
-      if (rightEdge > viewportWidth) {
-        // Shift to left if it goes off the right edge
-        leftPosition = viewportWidth - hoverImg.offsetWidth - 10;
-      }
-
-      // Set final positions
-      hoverImg.style.top = `${topPosition}px`;
-      hoverImg.style.left = `${leftPosition}px`;
-    };
-
-    // Ensure hover image is removed properly
-    coverImg.addEventListener("mouseleave", () => {
-      if (hoverImg) hoverImg.remove(); // Remove the larger image
-    });
-  });
+  createCoverHover(summaryImg, game.image, `${game.name} cover art`, shortDescription);
+  createCoverHover(coverImg, game.image, `${game.name} cover art`, shortDescription);
 
   // Set title
   const title = clone.querySelector('.game-title');
