@@ -200,6 +200,7 @@ class Downloader():
         games = filter_games_by_collection_id(games)
 
         games = apply_integrates_copy_rules(games)
+        games = apply_merged_game_rules(games)
 
         # Cleanup the game
         for game in games:
@@ -367,6 +368,137 @@ def _json_safe_value(value):
     if isinstance(value, Decimal):
         return float(value)
     return value
+
+def _item_id(item):
+    if isinstance(item, dict):
+        return item.get("id")
+    return getattr(item, "id", None)
+
+def _merge_unique_items(primary, secondary, excluded_ids=None):
+    excluded_ids = excluded_ids or set()
+    merged = {}
+    for item in list(primary or []) + list(secondary or []):
+        item_id = _item_id(item)
+        if item_id in excluded_ids:
+            continue
+        key = item_id if item_id is not None else id(item)
+        if key not in merged:
+            merged[key] = item
+    return list(merged.values())
+
+def apply_merged_game_rules(games):
+    """Merge base-edition detail data into a displayed edition and hide the base record."""
+    rules = CUSTOM_OVERRIDES.get("merged_games", [])
+    if not rules:
+        return games
+
+    games_by_id = {}
+    for game in games:
+        games_by_id.setdefault(game.id, []).append(game)
+
+    merged_ids_to_remove = set()
+    detail_fields = (
+        "description",
+        "categories",
+        "mechanics",
+        "families",
+        "artists",
+        "designers",
+        "publishers",
+        "players",
+        "weight",
+        "weightRating",
+        "year",
+        "playing_time",
+        "min_age",
+        "rank",
+        "other_ranks",
+        "usersrated",
+        "numowned",
+        "average",
+        "rating",
+        "suggested_age",
+    )
+    relationship_fields = (
+        "contained",
+        "reimplements",
+        "reimplementedby",
+        "integrates",
+    )
+    expansion_fields = (
+        "expansions",
+        "po_exp",
+        "wl_exp",
+        "accessories",
+        "po_acc",
+        "wl_acc",
+    )
+
+    for rule in rules:
+        display_id = rule.get("id")
+        details_id = rule.get("baseId")
+        display_games = games_by_id.get(display_id, [])
+        detail_games = games_by_id.get(details_id, [])
+        if not display_games or not detail_games:
+            continue
+
+        details = detail_games[0]
+        for display in display_games:
+            for field in detail_fields:
+                if hasattr(details, field):
+                    setattr(display, field, getattr(details, field))
+
+            for field in relationship_fields:
+                display_items = getattr(display, field, [])
+                detail_items = getattr(details, field, [])
+                setattr(
+                    display,
+                    field,
+                    _merge_unique_items(display_items, detail_items),
+                )
+
+            contained_ids = {
+                _item_id(item)
+                for item in getattr(display, "contained", [])
+                if _item_id(item) is not None and (
+                    not isinstance(item, dict) or item.get("inbound") is True
+                )
+            }
+            for field in expansion_fields:
+                setattr(
+                    display,
+                    field,
+                    _merge_unique_items(
+                        getattr(display, field, []),
+                        getattr(details, field, []),
+                        contained_ids,
+                    ),
+                )
+
+            for owned_field, preordered_field, wishlist_field in (
+                ("expansions", "po_exp", "wl_exp"),
+                ("accessories", "po_acc", "wl_acc"),
+            ):
+                seen_ids = set(contained_ids)
+                for field in (owned_field, preordered_field, wishlist_field):
+                    unique_items = []
+                    for item in getattr(display, field, []):
+                        item_id = _item_id(item)
+                        if item_id in seen_ids:
+                            continue
+                        seen_ids.add(item_id)
+                        unique_items.append(item)
+                    setattr(display, field, unique_items)
+
+            display.tags = list(dict.fromkeys(
+                list(getattr(display, "tags", [])) + list(getattr(details, "tags", []))
+            ))
+
+        merged_ids_to_remove.add(details_id)
+
+    if not merged_ids_to_remove:
+        return games
+    return [game for game in games if game.id not in merged_ids_to_remove]
 
 def apply_integrates_copy_rules(games):
     """

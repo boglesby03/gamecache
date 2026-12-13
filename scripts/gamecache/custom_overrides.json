@@ -127,6 +127,158 @@
       "inbound": false
     }
   ],
+  "merged_games": [
+    {
+      "id": 308388,
+      "name": "Egizia: Shifting Sands – Kickstarter Edition",
+      "baseId": 267271,
+      "baseName": "Egizia: Shifting Sands"
+    },
+    {
+      "id": 171908,
+      "name": "El Grande Big Box",
+      "baseId": 93,
+      "baseName": "El Grande"
+    },
+    {
+      "id": 371486,
+      "name": "Tainted Grail: Kings of Ruin (Gamefound Edition)",
+      "baseId": 360366,
+      "baseName": "Tainted Grail: Kings of Ruin"
+    },
+    {
+      "id": 171905,
+      "name": "Orleans: Deluxe",
+      "baseId": 164928,
+      "baseName": "Orleans"
+    },
+    {
+      "id": 203219,
+      "name": "Rivals for Catan: Deluxe",
+      "baseId": 66056,
+      "baseName": "Rivals for Catan"
+    },
+    {
+      "id": 386166,
+      "name": "Santorini: Pantheon Edition",
+      "baseId": 439107,
+      "baseName": "Santorini: Second Edition"
+    },
+    {
+      "id": 176103,
+      "name": "Shogun Big Box",
+      "baseId": 20551,
+      "baseName": "Shogun"
+    },
+    {
+      "id": 361284,
+      "name": "Sleeping Gods: Distant Skies (Gamefound Edition)",
+      "baseId": 358320,
+      "baseName": "Sleeping Gods: Distant Skies"
+    },
+    {
+      "id": 442217,
+      "name": "Valley of the Kings: Ultimate Edition",
+      "baseId": 274466,
+      "baseName": "Valley of the Kings: Premium Edition"
+    },
+    {
+      "id": 164127,
+      "name": "Carcassonne Big Box 5",
+      "baseId": 822,
+      "baseName": "Carcassonne"
+    },
+    {
+      "id": 444291,
+      "name": "Corps of Discovery: Ultimate Edition",
+      "baseId": 396895,
+      "baseName": "Corps of Discovery: A Game Set in the World of Manifest Destiny"
+    },
+    {
+      "id": 418470,
+      "name": "Endeavor: Deep Sea Deluxe Edition",
+      "baseId": 367966,
+      "baseName": "Endeavor: Deep Sea"
+    },
+    {
+      "id": 332398,
+      "name": "Everdell: The Complete Collection",
+      "baseId": 199792,
+      "baseName": "Everdell: Collector's Edition"
+    },
+    {
+      "id": 319196,
+      "name": "Gùgōng: Deluxe Big Box",
+      "baseId": 250458,
+      "baseName": "Gùgōng: Deluxe"
+    },
+    {
+      "id": 286749,
+      "name": "Hansa Teutonica: Big Box",
+      "baseId": 43015,
+      "baseName": "Hansa Teutonica"
+    },
+    {
+      "id": 428031,
+      "name": "Let's Go! To Japan: Matsuri Edition",
+      "baseId": 368173,
+      "baseName": "Let's Go! To Japan"
+    },
+    {
+      "id": 175239,
+      "name": "Machi Koro: Deluxe Edition",
+      "baseId": 143884,
+      "baseName": "Machi Koro"
+    },
+    {
+      "id": 302189,
+      "name": "Merlin: Big Box",
+      "baseId": 230933,
+      "baseName": "Merlin"
+    },
+    {
+      "id": 374359,
+      "name": "Namiji: Designer Edition",
+      "baseId": 275215,
+      "baseName": "Namiji"
+    },
+    {
+      "id": 378979,
+      "name": "Nusfjord: Big Box",
+      "baseId": 234277,
+      "baseName": "Nusfjord"
+    },
+    {
+      "id": 331265,
+      "name": "Port Royal: Big Box",
+      "baseId": 156009,
+      "baseName": "Port Royal"
+    },
+    {
+      "id": 334931,
+      "name": "Robinson Crusoe: Adventures on the Cursed Island – Collector's Edition (Gamefound Edition)",
+      "baseId": 121921,
+      "baseName": "Robinson Crusoe: Adventures on the Cursed Island"
+    },
+    {
+      "id": 326355,
+      "name": "Alhambra: Premium Big Box",
+      "baseId": 6249,
+      "baseName": "Alhambra"
+    },
+    {
+      "id": 429653,
+      "name": "Andromeda's Edge: Deluxe Edition",
+      "baseId": 358661,
+      "baseName": "Andromeda's Edge"
+    },
+    {
+      "id": 142131,
+      "name": "Dominion: Big Box",
+      "baseId": 36218,
+      "baseName": "Dominion"
+    }
+  ],
   "base_game_ids": [
     {
       "id": 155192,
@@ -213,6 +365,13 @@
       "baseName": "Carcassonne"
     },
     {
+      "id": 476485,
+      "name": "Fallen Tower Tile",
+      "baseId": 355997,
+      "baseName": "Thunder Road: Vendetta – Maximum Chrome",
+      "comment": "Have requested this added in BGG"
+    },
+    {
       "id": 70704,
       "name": "Hive: The Ladybug",
       "baseId": 154597,
@@ -297,6 +456,13 @@
       "baseName": "Rebel Princess: Deluxe Edition"
     },
     {
+      "id": 476484,
+      "name": "Sinkhole Swerve tile",
+      "baseId": 355997,
+      "baseName": "Thunder Road: Vendetta – Maximum Chrome",
+      "comment": "Have requested this added in BGG"
+    },
+    {
       "id": 131188,
       "name": "TTR: Africa",
       "baseId": 14996,
@@ -349,20 +515,6 @@
       "name": "Viticulture Promo Cards",
       "baseId": 183394,
       "baseName": "Viticulture Essential Edition"
-    },
-    {
-      "id": 476484,
-      "name": "Sinkhole Swerve tile",
-      "baseId": 355997,
-      "baseName": "Thunder Road: Vendetta – Maximum Chrome",
-      "comment": "Have requested this added in BGG"
-    },
-    {
-      "id": 476485,
-      "name": "Fallen Tower Tile",
-      "baseId": 355997,
-      "baseName": "Thunder Road: Vendetta – Maximum Chrome",
-      "comment": "Have requested this added in BGG"
     }
   ],
   "unpublished_collection_ids": [

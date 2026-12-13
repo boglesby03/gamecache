@@ -4,7 +4,7 @@ import logging
 import re
 from pathlib import Path
 from typing import List, Dict, Any
-from .models import BoardGame
+from .models import BoardGame, CUSTOM_OVERRIDES
 import io
 import time  # Added for fetch_image retry
 from .vendor import colorgram
@@ -44,6 +44,48 @@ class SqliteIndexer:
             if not isinstance(payload, dict):
                 logger.warning(f"Digital versions file {digital_versions_path} must be a JSON object keyed by BGG id")
                 return {}
+
+            for mapping in CUSTOM_OVERRIDES.get("merged_games", []):
+                display_id = str(mapping.get("id", ""))
+                details_id = str(mapping.get("baseId", ""))
+                display = payload.get(display_id)
+                details = payload.get(details_id)
+                if not isinstance(display, dict) or not isinstance(details, dict):
+                    continue
+
+                merged = dict(details)
+                merged.update(display)
+                for field in (
+                    "rulebooks",
+                    "supplemental_files",
+                    "crowdfunding_links",
+                    "android",
+                    "ios",
+                    "pc",
+                    "support",
+                ):
+                    display_items = display.get(field)
+                    details_items = details.get(field)
+                    if not isinstance(display_items, list):
+                        display_items = [display_items] if isinstance(display_items, dict) else []
+                    if not isinstance(details_items, list):
+                        details_items = [details_items] if isinstance(details_items, dict) else []
+                    combined = []
+                    seen = set()
+                    for item in display_items + details_items:
+                        key = (
+                            item.get("url"),
+                            item.get("store"),
+                            item.get("state"),
+                            item.get("note"),
+                        ) if isinstance(item, dict) else repr(item)
+                        if key in seen:
+                            continue
+                        seen.add(key)
+                        combined.append(item)
+                    if combined:
+                        merged[field] = combined
+                payload[display_id] = merged
 
             return payload
         except Exception as e:

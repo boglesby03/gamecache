@@ -282,8 +282,12 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    `custom_integrates` and `custom_integrates_copy`. Expansion and accessory
    remappings belong in `expansion_mappings` and `accessory_mappings`; special
    base-game and unpublished-copy rules use `base_game_ids` and
-   `unpublished_collection_ids`. The overrides are applied by the indexer on
-   the next database update.
+   `unpublished_collection_ids`. Use `merged_games` to show one owned edition
+   while importing description, rankings, and relationships from another BGG
+   entry; the displayed edition uses `id` and the details source uses `baseId`.
+   Merged relationships are deduplicated, with contained items taking priority
+   over expansions. The overrides are applied by the indexer on the next
+   database update.
 
 8. **(Optional) Discover rulebook URLs**:
    ```bash
