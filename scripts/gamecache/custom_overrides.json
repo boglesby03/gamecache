@@ -129,58 +129,16 @@
   ],
   "merged_games": [
     {
-      "id": 308388,
-      "name": "Egizia: Shifting Sands – Kickstarter Edition",
-      "baseId": 267271,
-      "baseName": "Egizia: Shifting Sands"
+      "id": 326355,
+      "name": "Alhambra: Premium Big Box",
+      "baseId": 6249,
+      "baseName": "Alhambra"
     },
     {
-      "id": 171908,
-      "name": "El Grande Big Box",
-      "baseId": 93,
-      "baseName": "El Grande"
-    },
-    {
-      "id": 371486,
-      "name": "Tainted Grail: Kings of Ruin (Gamefound Edition)",
-      "baseId": 360366,
-      "baseName": "Tainted Grail: Kings of Ruin"
-    },
-    {
-      "id": 171905,
-      "name": "Orleans: Deluxe",
-      "baseId": 164928,
-      "baseName": "Orleans"
-    },
-    {
-      "id": 203219,
-      "name": "Rivals for Catan: Deluxe",
-      "baseId": 66056,
-      "baseName": "Rivals for Catan"
-    },
-    {
-      "id": 386166,
-      "name": "Santorini: Pantheon Edition",
-      "baseId": 439107,
-      "baseName": "Santorini: Second Edition"
-    },
-    {
-      "id": 176103,
-      "name": "Shogun Big Box",
-      "baseId": 20551,
-      "baseName": "Shogun"
-    },
-    {
-      "id": 361284,
-      "name": "Sleeping Gods: Distant Skies (Gamefound Edition)",
-      "baseId": 358320,
-      "baseName": "Sleeping Gods: Distant Skies"
-    },
-    {
-      "id": 442217,
-      "name": "Valley of the Kings: Ultimate Edition",
-      "baseId": 274466,
-      "baseName": "Valley of the Kings: Premium Edition"
+      "id": 429653,
+      "name": "Andromeda's Edge: Deluxe Edition",
+      "baseId": 358661,
+      "baseName": "Andromeda's Edge"
     },
     {
       "id": 164127,
@@ -193,6 +151,24 @@
       "name": "Corps of Discovery: Ultimate Edition",
       "baseId": 396895,
       "baseName": "Corps of Discovery: A Game Set in the World of Manifest Destiny"
+    },
+    {
+      "id": 142131,
+      "name": "Dominion: Big Box",
+      "baseId": 36218,
+      "baseName": "Dominion"
+    },
+    {
+      "id": 308388,
+      "name": "Egizia: Shifting Sands – Kickstarter Edition",
+      "baseId": 267271,
+      "baseName": "Egizia: Shifting Sands"
+    },
+    {
+      "id": 171908,
+      "name": "El Grande Big Box",
+      "baseId": 93,
+      "baseName": "El Grande"
     },
     {
       "id": 418470,
@@ -249,10 +225,22 @@
       "baseName": "Nusfjord"
     },
     {
+      "id": 171905,
+      "name": "Orleans: Deluxe",
+      "baseId": 164928,
+      "baseName": "Orleans"
+    },
+    {
       "id": 331265,
       "name": "Port Royal: Big Box",
       "baseId": 156009,
       "baseName": "Port Royal"
+    },
+    {
+      "id": 203219,
+      "name": "Rivals for Catan: Deluxe",
+      "baseId": 66056,
+      "baseName": "Rivals for Catan"
     },
     {
       "id": 334931,
@@ -261,22 +249,34 @@
       "baseName": "Robinson Crusoe: Adventures on the Cursed Island"
     },
     {
-      "id": 326355,
-      "name": "Alhambra: Premium Big Box",
-      "baseId": 6249,
-      "baseName": "Alhambra"
+      "id": 386166,
+      "name": "Santorini: Pantheon Edition",
+      "baseId": 439107,
+      "baseName": "Santorini: Second Edition"
     },
     {
-      "id": 429653,
-      "name": "Andromeda's Edge: Deluxe Edition",
-      "baseId": 358661,
-      "baseName": "Andromeda's Edge"
+      "id": 176103,
+      "name": "Shogun Big Box",
+      "baseId": 20551,
+      "baseName": "Shogun"
     },
     {
-      "id": 142131,
-      "name": "Dominion: Big Box",
-      "baseId": 36218,
-      "baseName": "Dominion"
+      "id": 361284,
+      "name": "Sleeping Gods: Distant Skies (Gamefound Edition)",
+      "baseId": 358320,
+      "baseName": "Sleeping Gods: Distant Skies"
+    },
+    {
+      "id": 371486,
+      "name": "Tainted Grail: Kings of Ruin (Gamefound Edition)",
+      "baseId": 360366,
+      "baseName": "Tainted Grail: Kings of Ruin"
+    },
+    {
+      "id": 442217,
+      "name": "Valley of the Kings: Ultimate Edition",
+      "baseId": 274466,
+      "baseName": "Valley of the Kings: Premium Edition"
     }
   ],
   "base_game_ids": [
@@ -515,6 +515,12 @@
       "name": "Viticulture Promo Cards",
       "baseId": 183394,
       "baseName": "Viticulture Essential Edition"
+    },
+    {
+      "id": 475292,
+      "name": "Dice Tower 2026 White Scorpion",
+      "baseId": 127023,
+      "baseName": "Kemet"
     }
   ],
   "unpublished_collection_ids": [

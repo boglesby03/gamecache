@@ -81,6 +81,7 @@
     downloadOverrides: document.getElementById("download-overrides"),
     overridesStatus: document.getElementById("overrides-status"),
     overridesEditor: document.getElementById("overrides-editor"),
+    overridesNavigation: document.getElementById("overrides-navigation"),
   };
 
   const PLATFORM_KEYS = ["android", "ios", "pc", "support"];
@@ -1601,10 +1602,29 @@
   }
 
   function renderOverridesEditor() {
+    els.overridesNavigation.innerHTML = "";
+    for (const section of OVERRIDE_SECTIONS) {
+      const link = document.createElement("a");
+      link.className = "override-nav-link";
+      link.href = `#override-${section.key}`;
+      link.textContent = section.title;
+      link.addEventListener("click", (event) => {
+        event.preventDefault();
+        document.getElementById(`override-${section.key}`)?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+        els.overridesNavigation.querySelectorAll(".active").forEach((item) => item.classList.remove("active"));
+        link.classList.add("active");
+      });
+      els.overridesNavigation.appendChild(link);
+    }
+
     els.overridesEditor.innerHTML = "";
     for (const section of OVERRIDE_SECTIONS) {
       const wrapper = document.createElement("section");
       wrapper.className = "override-section";
+      wrapper.id = `override-${section.key}`;
       wrapper.dataset.overrideKey = section.key;
       const head = document.createElement("div");
       head.className = "override-section-head";
