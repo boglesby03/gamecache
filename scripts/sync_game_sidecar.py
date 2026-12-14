@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync game metadata stubs into game_metadata_overrides.json from SQLite.
+"""Sync game metadata stubs into data/game_metadata_overrides.json from SQLite.
 
 This script ensures every game id present in the SQLite `games` table has an
 entry in the sidecar file under `games` with at least:

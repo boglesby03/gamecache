@@ -410,6 +410,12 @@
       "name": "Vindication: Archive of the Ancients",
       "baseId": 224783,
       "baseName": "Vindication"
+    },
+    {
+      "id": 257601,
+      "name": "Duke: Lord's Legacy, The",
+      "baseId": 36235,
+      "baseName": "Duke, The"
     }
   ],
   "base_game_ids": [

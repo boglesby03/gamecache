@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Interactive editor for game sidecar metadata.
 
-This tool helps update game metadata in game_metadata_overrides.json before
+This tool helps update game metadata in data/game_metadata_overrides.json before
 running the indexer. It supports:
 - base metadata (name, short_description)
 - multiple rulebooks

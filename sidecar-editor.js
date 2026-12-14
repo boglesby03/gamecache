@@ -1597,7 +1597,7 @@
       state.overridesHandle = null;
       setOverridesDirty(false);
     } catch (error) {
-      setOverridesStatus(`Could not load custom_overrides.json: ${error.message}`, "error");
+      setOverridesStatus(`Could not load data/custom_overrides.json: ${error.message}`, "error");
     }
   }
 

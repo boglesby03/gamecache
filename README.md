@@ -186,7 +186,7 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    2. Open `http://localhost:8000/sidecar-editor.html`
    3. Click **Load game_metadata_overrides.json** (or **Import JSON**)
    4. Edit entries and use **Download JSON** or **Save to File**
-   5. Place the updated file at `game_metadata_overrides.json`
+   5. Place the updated file at `data/game_metadata_overrides.json`
 
    To use the in-editor **Force Digital Search (All Sources)** button (single-game lookup across Yucata/Tabletopia/VASSAL/TTS/BrettspielWelt/Boardspace, ignoring candidate-family gates), start the editor with the API-enabled server instead:
    ```bash
@@ -198,7 +198,7 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    python scripts/edit_game_sidecar.py
    ```
 
-   You can also edit `game_metadata_overrides.json` directly and add entries keyed by BGG game ID.
+   You can also edit `data/game_metadata_overrides.json` directly and add entries keyed by BGG game ID.
    `name` and `short_description` describe the **base game**.
    `rulebooks` and `supplemental_files` support multiple document links.
    Each OS entry (`android`, `ios`, `pc`) is a list of store/service rows.
@@ -275,7 +275,7 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    ```
 
    **Custom promo classification**:
-   Edit `scripts/gamecache/custom_overrides.json` when BGG has classified an
+   Edit `data/custom_overrides.json` when BGG has classified an
    item incorrectly. Add records to `promos` to force promo status, or
    to `not_promos` to force normal-item status. Each entry includes a readable
    `name` next to its BGG `id`. Custom integration rules can be added to
