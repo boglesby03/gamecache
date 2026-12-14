@@ -12,7 +12,7 @@ articles = ['A', 'An', 'The']
 # Allow special characters - add any additional ones as they come available
 latin_pattern = re.compile(r'^[a-zA-Zà-ÿÀ-ßĀ-ž0-9\:\-\%\&—–\,\'\`\"\$\(\)\.\!\/\\\s\₂]+$')
 
-CUSTOM_OVERRIDES_PATH = Path(__file__).with_name("custom_overrides.json")
+CUSTOM_OVERRIDES_PATH = Path(__file__).resolve().parents[2] / "data" / "custom_overrides.json"
 
 
 def _load_custom_overrides():

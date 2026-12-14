@@ -20,7 +20,7 @@ logger = logging.getLogger(__name__)
 class SqliteIndexer:
     """SQLite-based indexer to replace Algolia indexer."""
 
-    def __init__(self, db_path: str = "gamecache.sqlite", extract_colors: bool = True, digital_versions_path: str = "game_metadata_overrides.json"):
+    def __init__(self, db_path: str = "gamecache.sqlite", extract_colors: bool = True, digital_versions_path: str = "data/game_metadata_overrides.json"):
         self.db_path = db_path
         self.db_path_gz = f"{db_path}.gz"
         self.extract_colors = extract_colors

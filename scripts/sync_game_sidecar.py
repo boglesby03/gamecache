@@ -28,7 +28,7 @@ from pathlib import Path
 from typing import Dict, Tuple, List, Any, Optional, Set
 
 
-DEFAULT_SIDECAR = "game_metadata_overrides.json"
+DEFAULT_SIDECAR = "data/game_metadata_overrides.json"
 DEFAULT_DB = "gamecache.sqlite"
 YUCATA_CATALOG_API = "https://www.yucata.de/Services/YucataService.svc/GetGamesWithTags"
 TABLETOPIA_CATALOG_API = "https://api.tabletopia.com/games"
@@ -3488,7 +3488,7 @@ def sync_sidecar(data: Dict, rows: List[Tuple[int, str]]) -> Tuple[Dict, int, in
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Populate missing game metadata stubs in game_metadata_overrides.json from SQLite."
+        description="Populate missing game metadata stubs in data/game_metadata_overrides.json from SQLite."
     )
     parser.add_argument(
         "--db",

@@ -379,7 +379,7 @@ if __name__ == '__main__':
         '--digital_versions_file',
         type=str,
         required=False,
-        default='game_metadata_overrides.json',
+        default='data/game_metadata_overrides.json',
         help='Path to JSON file containing per-game digital ownership metadata keyed by BGG id.'
     )
 

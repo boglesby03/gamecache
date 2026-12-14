@@ -1523,7 +1523,7 @@
   async function loadFromDefaultFile(options = {}) {
     const silent = !!options.silent;
     try {
-      const resp = await fetch("game_metadata_overrides.json", { cache: "no-store" });
+      const resp = await fetch("data/game_metadata_overrides.json", { cache: "no-store" });
       if (!resp.ok) {
         throw new Error(`HTTP ${resp.status}`);
       }
@@ -1539,7 +1539,7 @@
       renderGameList();
     } catch (err) {
       if (!silent) {
-        alert("Could not load game_metadata_overrides.json. Use Import JSON instead.");
+        alert("Could not load data/game_metadata_overrides.json. Use Import JSON instead.");
       }
       console.error(err);
     }
@@ -1589,7 +1589,7 @@
 
   async function loadOverrides() {
     try {
-      const response = await fetch("scripts/gamecache/custom_overrides.json", { cache: "no-store" });
+      const response = await fetch("data/custom_overrides.json", { cache: "no-store" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       state.overrideData = data && typeof data === "object" ? data : {};

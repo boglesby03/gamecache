@@ -42,7 +42,7 @@ from scripts.sync_game_sidecar import (
     normalize_tabletop_simulator_official_dlc_entries,
     normalize_tabletop_simulator_official_dlc_urls,
 )
-DEFAULT_SIDECAR = ROOT_DIR / "game_metadata_overrides.json"
+DEFAULT_SIDECAR = ROOT_DIR / "data" / "game_metadata_overrides.json"
 DEFAULT_DB = ROOT_DIR / "gamecache.sqlite"
 
 

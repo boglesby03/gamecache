@@ -17,7 +17,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 
-DEFAULT_SIDECAR = "game_metadata_overrides.json"
+DEFAULT_SIDECAR = "data/game_metadata_overrides.json"
 
 
 def load_sidecar(path: Path) -> Dict[str, Any]:
