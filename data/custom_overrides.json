@@ -129,10 +129,34 @@
   ],
   "merged_games": [
     {
+      "id": 255262,
+      "name": "Agricola: Special Edition",
+      "baseId": 31260,
+      "baseName": "Agricola"
+    },
+    {
       "id": 326355,
       "name": "Alhambra: Premium Big Box",
       "baseId": 6249,
       "baseName": "Alhambra"
+    },
+    {
+      "id": 174610,
+      "name": "Alien Frontiers: Big Box",
+      "baseId": 48726,
+      "baseName": "Alien Frontiers"
+    },
+    {
+      "id": 174610,
+      "name": "Alien Frontiers: Big Box",
+      "baseId": 48726,
+      "baseName": "Alien Frontiers"
+    },
+    {
+      "id": 354568,
+      "name": "Amun-Re: 20th Anniversary Edition",
+      "baseId": 5404,
+      "baseName": "Amun-Re"
     },
     {
       "id": 429653,
@@ -141,10 +165,28 @@
       "baseName": "Andromeda's Edge"
     },
     {
+      "id": 468000,
+      "name": "At the Gates of Loyang: Second Edition",
+      "baseId": 39683,
+      "baseName": "At the Gates of Loyang"
+    },
+    {
+      "id": 426945,
+      "name": "Baseball Highlights: 2045 – Bases Loaded Edition",
+      "baseId": 151022,
+      "baseName": "Baseball Highlights: 2045"
+    },
+    {
       "id": 164127,
       "name": "Carcassonne Big Box 5",
       "baseId": 822,
       "baseName": "Carcassonne"
+    },
+    {
+      "id": 447850,
+      "name": "Colosseum: The Grand Spectacle",
+      "baseId": 27746,
+      "baseName": "Colosseum"
     },
     {
       "id": 444291,
@@ -157,6 +199,12 @@
       "name": "Dominion: Big Box",
       "baseId": 36218,
       "baseName": "Dominion"
+    },
+    {
+      "id": 257601,
+      "name": "Duke: Lord's Legacy, The",
+      "baseId": 36235,
+      "baseName": "Duke, The"
     },
     {
       "id": 308388,
@@ -177,6 +225,12 @@
       "baseName": "Endeavor: Deep Sea"
     },
     {
+      "id": 157820,
+      "name": "Escape: The Curse of the Temple – Big Box",
+      "baseId": 113294,
+      "baseName": "Escape: The Curse of the Temple"
+    },
+    {
       "id": 332398,
       "name": "Everdell: The Complete Collection",
       "baseId": 199792,
@@ -195,10 +249,40 @@
       "baseName": "Hansa Teutonica"
     },
     {
+      "id": 388367,
+      "name": "Innovation Ultimate",
+      "baseId": 63888,
+      "baseName": "Innovation"
+    },
+    {
+      "id": 251219,
+      "name": "Istanbul: Big Box",
+      "baseId": 148949,
+      "baseName": "Istanbul"
+    },
+    {
+      "id": 425064,
+      "name": "Kingsburg (Third Edition)",
+      "baseId": 199966,
+      "baseName": "Kingsburg (Second Edition)"
+    },
+    {
+      "id": 341945,
+      "name": "La Granja: Deluxe Master Set",
+      "baseId": 146886,
+      "baseName": "La Granja"
+    },
+    {
       "id": 428031,
       "name": "Let's Go! To Japan: Matsuri Edition",
       "baseId": 368173,
       "baseName": "Let's Go! To Japan"
+    },
+    {
+      "id": 20437,
+      "name": "Lords of Vegas",
+      "baseId": 375769,
+      "baseName": "Lords of Vegas"
     },
     {
       "id": 175239,
@@ -231,11 +315,23 @@
       "baseName": "Orleans"
     },
     {
+      "id": 383300,
+      "name": "Paint the Roses: Deluxe Edition",
+      "baseId": 253759,
+      "baseName": "Paint the Roses"
+    },
+    {
       "id": 331265,
       "name": "Port Royal: Big Box",
       "baseId": 156009,
       "baseName": "Port Royal",
       "comment": "May want to fold Port Royal: Unterwegs in as well."
+    },
+    {
+      "id": 316287,
+      "name": "Quest: Avalon Big Box Edition",
+      "baseId": 316287,
+      "baseName": "Quest"
     },
     {
       "id": 203219,
@@ -250,10 +346,22 @@
       "baseName": "Robinson Crusoe: Adventures on the Cursed Island"
     },
     {
+      "id": 294508,
+      "name": "Saboteur: The Mother Lode Bonus Pack",
+      "baseId": 9220,
+      "baseName": "Saboteur"
+    },
+    {
       "id": 386166,
       "name": "Santorini: Pantheon Edition",
       "baseId": 439107,
       "baseName": "Santorini: Second Edition"
+    },
+    {
+      "id": 176103,
+      "name": "Shogun Big Box",
+      "baseId": 20551,
+      "baseName": "Shogun"
     },
     {
       "id": 176103,
@@ -268,130 +376,16 @@
       "baseName": "Sleeping Gods: Distant Skies"
     },
     {
-      "id": 371486,
-      "name": "Tainted Grail: Kings of Ruin (Gamefound Edition)",
-      "baseId": 360366,
-      "baseName": "Tainted Grail: Kings of Ruin"
-    },
-    {
-      "id": 442217,
-      "name": "Valley of the Kings: Ultimate Edition",
-      "baseId": 274466,
-      "baseName": "Valley of the Kings: Premium Edition"
-    },
-    {
-      "id": 174610,
-      "name": "Alien Frontiers: Big Box",
-      "baseId": 48726,
-      "baseName": "Alien Frontiers"
-    },
-    {
-      "id": 255262,
-      "name": "Agricola: Special Edition",
-      "baseId": 31260,
-      "baseName": "Agricola"
-    },
-    {
-      "id": 174610,
-      "name": "Alien Frontiers: Big Box",
-      "baseId": 48726,
-      "baseName": "Alien Frontiers"
-    },
-    {
-      "id": 354568,
-      "name": "Amun-Re: 20th Anniversary Edition",
-      "baseId": 5404,
-      "baseName": "Amun-Re"
-    },
-    {
-      "id": 468000,
-      "name": "At the Gates of Loyang: Second Edition",
-      "baseId": 39683,
-      "baseName": "At the Gates of Loyang"
-    },
-    {
-      "id": 426945,
-      "name": "Baseball Highlights: 2045 – Bases Loaded Edition",
-      "baseId": 151022,
-      "baseName": "Baseball Highlights: 2045"
-    },
-    {
-      "id": 447850,
-      "name": "Colosseum: The Grand Spectacle",
-      "baseId": 27746,
-      "baseName": "Colosseum"
-    },
-    {
-      "id": 157820,
-      "name": "Escape: The Curse of the Temple – Big Box",
-      "baseId": 113294,
-      "baseName": "Escape: The Curse of the Temple"
-    },
-    {
-      "id": 176103,
-      "name": "Shogun Big Box",
-      "baseId": 20551,
-      "baseName": "Shogun"
-    },
-    {
-      "id": 388367,
-      "name": "Innovation Ultimate",
-      "baseId": 63888,
-      "baseName": "Innovation"
-    },
-    {
-      "id": 251219,
-      "name": "Istanbul: Big Box",
-      "baseId": 148949,
-      "baseName": "Istanbul"
-    },
-    {
-      "id": 425064,
-      "name": "Kingsburg (Third Edition)",
-      "baseId": 199966,
-      "baseName": "Kingsburg (Second Edition)"
-    },
-    {
-      "id": 341945,
-      "name": "La Granja: Deluxe Master Set",
-      "baseId": 146886,
-      "baseName": "La Granja"
-    },
-    {
       "id": 255924,
       "name": "Snowdonia: Deluxe Master Set",
       "baseId": 119432,
       "baseName": "Snowdonia"
     },
     {
-      "id": 20437,
-      "name": "Lords of Vegas",
-      "baseId": 375769,
-      "baseName": "Lords of Vegas"
-    },
-    {
-      "id": 383300,
-      "name": "Paint the Roses: Deluxe Edition",
-      "baseId": 253759,
-      "baseName": "Paint the Roses"
-    },
-    {
-      "id": 316287,
-      "name": "Quest: Avalon Big Box Edition",
-      "baseId": 316287,
-      "baseName": "Quest"
-    },
-    {
-      "id": 329591,
-      "name": "Ultimate Railroads",
-      "baseId": 144733,
-      "baseName": "Russian Railroads"
-    },
-    {
-      "id": 294508,
-      "name": "Saboteur: The Mother Lode Bonus Pack",
-      "baseId": 9220,
-      "baseName": "Saboteur"
+      "id": 371486,
+      "name": "Tainted Grail: Kings of Ruin (Gamefound Edition)",
+      "baseId": 360366,
+      "baseName": "Tainted Grail: Kings of Ruin"
     },
     {
       "id": 153016,
@@ -406,16 +400,22 @@
       "baseName": "Thunder Road: Vendetta"
     },
     {
+      "id": 329591,
+      "name": "Ultimate Railroads",
+      "baseId": 144733,
+      "baseName": "Russian Railroads"
+    },
+    {
+      "id": 442217,
+      "name": "Valley of the Kings: Ultimate Edition",
+      "baseId": 274466,
+      "baseName": "Valley of the Kings: Premium Edition"
+    },
+    {
       "id": 380707,
       "name": "Vindication: Archive of the Ancients",
       "baseId": 224783,
       "baseName": "Vindication"
-    },
-    {
-      "id": 257601,
-      "name": "Duke: Lord's Legacy, The",
-      "baseId": 36235,
-      "baseName": "Duke, The"
     }
   ],
   "base_game_ids": [
