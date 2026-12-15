@@ -123,8 +123,7 @@
       "id": 268620,
       "name": "Similo",
       "baseId": 268620,
-      "baseName": "Similo",
-      "inbound": false
+      "baseName": "Similo"
     }
   ],
   "merged_games": [
@@ -140,12 +139,6 @@
       "baseId": 6249,
       "baseName": "Alhambra",
       "containsOriginal": true
-    },
-    {
-      "id": 174610,
-      "name": "Alien Frontiers: Big Box",
-      "baseId": 48726,
-      "baseName": "Alien Frontiers"
     },
     {
       "id": 174610,
@@ -238,6 +231,12 @@
       "baseName": "Everdell: Collector's Edition"
     },
     {
+      "id": 249703,
+      "name": "Gentes: Deluxified Edition",
+      "baseId": 217780,
+      "baseName": "Gentes"
+    },
+    {
       "id": 319196,
       "name": "Gùgōng: Deluxe Big Box",
       "baseId": 250458,
@@ -322,6 +321,12 @@
       "baseName": "Paint the Roses"
     },
     {
+      "id": 365128,
+      "name": "Paper Tales : Édition intégrale",
+      "baseId": 217861,
+      "baseName": "Paper Tales"
+    },
+    {
       "id": 331265,
       "name": "Port Royal: Big Box",
       "baseId": 156009,
@@ -329,10 +334,16 @@
       "comment": "May want to fold Port Royal: Unterwegs in as well."
     },
     {
-      "id": 316287,
+      "id": 317030,
       "name": "Quest: Avalon Big Box Edition",
       "baseId": 316287,
       "baseName": "Quest"
+    },
+    {
+      "id": 418556,
+      "name": "Rebel Princess: Deluxe Edition",
+      "baseId": 420017,
+      "baseName": "Rebel Princess: 2nd Edition"
     },
     {
       "id": 203219,
@@ -347,6 +358,12 @@
       "baseName": "Robinson Crusoe: Adventures on the Cursed Island"
     },
     {
+      "id": 167828,
+      "name": "Roll Through the Ages: The Iron Age with Mediterranean Expansion",
+      "baseId": 150926,
+      "baseName": "Roll Through the Ages: The Iron Age"
+    },
+    {
       "id": 294508,
       "name": "Saboteur: The Mother Lode Bonus Pack",
       "baseId": 9220,
@@ -357,12 +374,6 @@
       "name": "Santorini: Pantheon Edition",
       "baseId": 439107,
       "baseName": "Santorini: Second Edition"
-    },
-    {
-      "id": 176103,
-      "name": "Shogun Big Box",
-      "baseId": 20551,
-      "baseName": "Shogun"
     },
     {
       "id": 176103,
@@ -503,6 +514,12 @@
       "name": "Carcassonne Map Chips",
       "baseId": 822,
       "baseName": "Carcassonne"
+    },
+    {
+      "id": 475292,
+      "name": "Dice Tower 2026 White Scorpion",
+      "baseId": 127023,
+      "baseName": "Kemet"
     },
     {
       "id": 476485,
@@ -655,12 +672,6 @@
       "name": "Viticulture Promo Cards",
       "baseId": 183394,
       "baseName": "Viticulture Essential Edition"
-    },
-    {
-      "id": 475292,
-      "name": "Dice Tower 2026 White Scorpion",
-      "baseId": 127023,
-      "baseName": "Kemet"
     }
   ],
   "unpublished_collection_ids": [

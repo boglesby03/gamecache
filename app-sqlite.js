@@ -4284,6 +4284,16 @@ function renderGameCard(game) {
   if (bggLink && game.id) {
     bggLink.href = `https://boardgamegeek.com/boardgame/${game.id}`;
   }
+  const baseEdition = mergedEditions.find((edition) =>
+    edition.role === 'Details source' && edition.id && String(edition.id) !== String(game.id)
+  );
+  const baseBggSection = clone.querySelector('.base-game-bgg-link-section');
+  const baseBggLink = clone.querySelector('.base-game-bgg-link');
+  if (baseEdition && baseBggSection && baseBggLink) {
+    baseBggLink.href = `https://boardgamegeek.com/boardgame/${baseEdition.id}`;
+    baseBggLink.textContent = `${baseEdition.name || 'Base game'} on BGG`;
+    baseBggSection.style.display = 'flex';
+  }
 
 // Check for overall game data
 if (game.accessories.length > 0 || game.po_acc.length > 0 || game.wl_acc.length > 0) {

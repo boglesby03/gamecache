@@ -1198,6 +1198,10 @@ a.accessory-tile.wl-accessory-chip {
     flex-shrink: 0;
 }
 
+.base-game-bgg-link-section a {
+    white-space: nowrap;
+}
+
 .loading {
     text-align: center;
     padding: 2em;

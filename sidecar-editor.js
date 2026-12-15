@@ -1923,7 +1923,9 @@
         const value = {};
         for (const [key, _label, type] of section.fields) {
           const input = row.querySelector(`[data-field="${key}"]`);
-          if (type === "checkbox") value[key] = input.checked;
+          if (type === "checkbox") {
+            if (input.checked) value[key] = true;
+          }
           else if (type === "number") value[key] = Number(input.value);
           else if (input.value.trim()) value[key] = input.value.trim();
         }
