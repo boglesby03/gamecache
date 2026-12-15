@@ -402,7 +402,7 @@
     {
       "id": 153016,
       "name": "Telestrations: 12 Player Party Pack",
-      "baseId": 307386,
+      "baseId": 46213,
       "baseName": "Telestrations"
     },
     {
@@ -428,6 +428,2156 @@
       "name": "Vindication: Archive of the Ancients",
       "baseId": 224783,
       "baseName": "Vindication"
+    }
+  ],
+  "application_groups": [
+    {
+      "id": 338692,
+      "collectionId": 97117472,
+      "name": "AdvanceQuest: Among I, The Fungi",
+      "group": "AdvanceQuest",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 365873,
+      "collectionId": 109587707,
+      "name": "AdvanceQuest: An Abduction in Darkhill",
+      "group": "AdvanceQuest",
+      "relationship": "system"
+    },
+    {
+      "id": 352586,
+      "collectionId": 116904427,
+      "name": "AdvanceQuest: Chaos in the Chasm",
+      "group": "AdvanceQuest",
+      "relationship": "system"
+    },
+    {
+      "id": 355913,
+      "collectionId": 97117477,
+      "name": "AdvanceQuest: The New Hill",
+      "group": "AdvanceQuest",
+      "relationship": "system"
+    },
+    {
+      "id": 247367,
+      "collectionId": 70379378,
+      "name": "Air, Land, & Sea",
+      "group": "Air, Land, & Sea",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 358981,
+      "collectionId": 92133296,
+      "name": "Air, Land, & Sea: Spies, Lies, & Supplies",
+      "group": "Air, Land, & Sea",
+      "relationship": "family"
+    },
+    {
+      "id": 388459,
+      "name": "Apropos of Board Games",
+      "group": "Apropos",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 434871,
+      "name": "Apropos of Board Games: Table Talk",
+      "group": "Apropos",
+      "relationship": "system"
+    },
+    {
+      "id": 403257,
+      "name": "Apropos of Movies",
+      "group": "Apropos",
+      "relationship": "system"
+    },
+    {
+      "id": 434872,
+      "name": "Apropos of Movies: Movie Magic",
+      "group": "Apropos",
+      "relationship": "system"
+    },
+    {
+      "id": 188181,
+      "name": "Avignon: A Clash of Popes",
+      "group": "Avignon",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 209741,
+      "name": "Avignon: Pilgrimage",
+      "group": "Avignon",
+      "relationship": "family"
+    },
+    {
+      "id": 434430,
+      "name": "Battle Monsters: Godzilla vs. King Ghidorah",
+      "group": "Battle Monsters",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 434546,
+      "name": "Battle Monsters: Kong vs Mechagodzilla",
+      "group": "Battle Monsters",
+      "relationship": "family"
+    },
+    {
+      "id": 408838,
+      "name": "Battlecrest: Deadrock Base Game",
+      "group": "Battlecrest",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 339532,
+      "name": "Battlecrest: Fellwoods Base Game",
+      "group": "Battlecrest",
+      "relationship": "system"
+    },
+    {
+      "id": 377224,
+      "name": "Battlecrest: Metronn Base Game",
+      "group": "Battlecrest",
+      "relationship": "system"
+    },
+    {
+      "id": 165950,
+      "name": "Beasty Bar",
+      "group": "Beasty Bar",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 286657,
+      "name": "Beasty Bar 3: Born to Be Wild",
+      "group": "Beasty Bar",
+      "relationship": "system"
+    },
+    {
+      "id": 428579,
+      "name": "Beasty Bar: Down Under",
+      "group": "Beasty Bar",
+      "relationship": "system"
+    },
+    {
+      "id": 181617,
+      "name": "Beasty Bar: New Beasts in Town",
+      "group": "Beasty Bar",
+      "relationship": "system"
+    },
+    {
+      "id": 170216,
+      "name": "Blood Rage",
+      "group": "Blood Rage",
+      "relationship": "sequel"
+    },
+    {
+      "id": 449472,
+      "name": "Blood Rage: Valhalla",
+      "group": "Blood Rage",
+      "relationship": "sequel"
+    },
+    {
+      "id": 323255,
+      "collectionId": 87348477,
+      "name": "Box One",
+      "group": "Box One / Box Two",
+      "relationship": "series",
+      "representative": true
+    },
+    {
+      "id": 431292,
+      "collectionId": 134079173,
+      "name": "Box Two",
+      "group": "Box One / Box Two",
+      "relationship": "series"
+    },
+    {
+      "id": 204573,
+      "collectionId": 60841687,
+      "name": "Brettspiel Adventskalender 2016",
+      "group": "Brettspiel Adventskalender",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 231506,
+      "collectionId": 45055452,
+      "name": "Brettspiel Adventskalender 2017",
+      "group": "Brettspiel Adventskalender",
+      "relationship": "family"
+    },
+    {
+      "id": 256951,
+      "collectionId": 60644211,
+      "name": "Brettspiel Adventskalender 2018",
+      "group": "Brettspiel Adventskalender",
+      "relationship": "family"
+    },
+    {
+      "id": 164127,
+      "collectionId": 29565697,
+      "name": "Carcassonne Big Box 5",
+      "group": "Carcassonne Big Boxes",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 230914,
+      "collectionId": 73678582,
+      "name": "Carcassonne Big Box 6",
+      "group": "Carcassonne Big Boxes",
+      "relationship": "family"
+    },
+    {
+      "id": 45748,
+      "collectionId": 30344985,
+      "name": "Carcassonne: Wheel of Fortune",
+      "group": "Carcassonne Big Boxes",
+      "relationship": "family"
+    },
+    {
+      "id": 258036,
+      "collectionId": 56938569,
+      "name": "Between Two Castles of Mad King Ludwig",
+      "group": "Castles of Mad King Ludwig",
+      "relationship": "family"
+    },
+    {
+      "id": 155426,
+      "collectionId": 29565741,
+      "name": "Castles of Mad King Ludwig",
+      "group": "Castles of Mad King Ludwig",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 326945,
+      "collectionId": 77669741,
+      "name": "Castles of Mad King Ludwig: Collector's Edition",
+      "group": "Castles of Mad King Ludwig",
+      "relationship": "family"
+    },
+    {
+      "id": 270970,
+      "name": "Century: A New World",
+      "group": "Century",
+      "relationship": "system"
+    },
+    {
+      "id": 242574,
+      "name": "Century: Eastern Wonders",
+      "group": "Century",
+      "relationship": "system"
+    },
+    {
+      "id": 209685,
+      "name": "Century: Spice Road",
+      "group": "Century",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 385966,
+      "name": "Championland: Track & Field",
+      "group": "Championland",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 406316,
+      "name": "Championland: Wrestling",
+      "group": "Championland",
+      "relationship": "system"
+    },
+    {
+      "id": 239188,
+      "name": "Chronicles of Crime",
+      "group": "Chronicles of Crime",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 300300,
+      "name": "Chronicles of Crime: 1400",
+      "group": "Chronicles of Crime",
+      "relationship": "system"
+    },
+    {
+      "id": 302098,
+      "name": "Chronicles of Crime: 1900",
+      "group": "Chronicles of Crime",
+      "relationship": "system"
+    },
+    {
+      "id": 302312,
+      "name": "Chronicles of Crime: 2400",
+      "group": "Chronicles of Crime",
+      "relationship": "system"
+    },
+    {
+      "id": 454698,
+      "name": "Chronicles of Crime: Courtroom Justice",
+      "group": "Chronicles of Crime",
+      "relationship": "system"
+    },
+    {
+      "id": 454131,
+      "name": "Chronicles of Crime: Cryptid Cases",
+      "group": "Chronicles of Crime",
+      "relationship": "system"
+    },
+    {
+      "id": 454695,
+      "name": "Chronicles of Crime: Eldritch Secrets",
+      "group": "Chronicles of Crime",
+      "relationship": "system"
+    },
+    {
+      "id": 213266,
+      "collectionId": 64650174,
+      "name": "Circle the Wagons",
+      "group": "Circle the Wagons",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 408834,
+      "collectionId": 113645854,
+      "name": "Circle the Wagons: Second Shot",
+      "group": "Circle the Wagons",
+      "relationship": "family"
+    },
+    {
+      "id": 36932,
+      "collectionId": 29859311,
+      "name": "Claustrophobia",
+      "group": "Claustrophobia",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 257518,
+      "collectionId": 54958713,
+      "name": "Claustrophobia 1643",
+      "group": "Claustrophobia",
+      "relationship": "family"
+    },
+    {
+      "id": 456364,
+      "collectionId": 142526777,
+      "name": "Claustrophobia 1692",
+      "group": "Claustrophobia",
+      "relationship": "family"
+    },
+    {
+      "id": 178900,
+      "name": "Codenames",
+      "group": "Codenames",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 465849,
+      "name": "Codenames: Critical Role Adventures",
+      "group": "Codenames",
+      "relationship": "family"
+    },
+    {
+      "id": 205158,
+      "name": "Codenames: Deep Undercover",
+      "group": "Codenames",
+      "relationship": "family"
+    },
+    {
+      "id": 220775,
+      "name": "Codenames: Disney – Family Edition",
+      "group": "Codenames",
+      "relationship": "family"
+    },
+    {
+      "id": 224037,
+      "name": "Codenames: Duet",
+      "group": "Codenames",
+      "relationship": "family"
+    },
+    {
+      "id": 198773,
+      "name": "Codenames: Pictures",
+      "group": "Codenames",
+      "relationship": "family"
+    },
+    {
+      "id": 434852,
+      "name": "Converge: Bastions of Tradition",
+      "group": "Converge",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 385975,
+      "name": "Converge: Catalysts of Change",
+      "group": "Converge",
+      "relationship": "system"
+    },
+    {
+      "id": 434858,
+      "name": "Converge: Champions of Nature",
+      "group": "Converge",
+      "relationship": "system"
+    },
+    {
+      "id": 434857,
+      "name": "Converge: Emissaries of Tomorrow",
+      "group": "Converge",
+      "relationship": "system"
+    },
+    {
+      "id": 393199,
+      "name": "Converge: Engines of Progress",
+      "group": "Converge",
+      "relationship": "system"
+    },
+    {
+      "id": 393200,
+      "name": "Converge: Sparks of Hope",
+      "group": "Converge",
+      "relationship": "system"
+    },
+    {
+      "id": 253344,
+      "name": "Cthulhu: Death May Die",
+      "group": "Cthulhu: Death May Die",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 373600,
+      "name": "Cthulhu: Death May Die – Fear of the Unknown",
+      "group": "Cthulhu: Death May Die",
+      "relationship": "system"
+    },
+    {
+      "id": 433640,
+      "name": "Cthulhu: Death May Die – Forbidden Reaches",
+      "group": "Cthulhu: Death May Die",
+      "relationship": "system"
+    },
+    {
+      "id": 457816,
+      "name": "Cuckoo Shuffle: Reindeer & Snowmen",
+      "group": "Cuckoo Shuffle",
+      "relationship": "family"
+    },
+    {
+      "id": 449073,
+      "name": "Cuckoo Shuffle: Sharks & Frogs",
+      "group": "Cuckoo Shuffle",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 125678,
+      "name": "DC Deck-Building Game",
+      "group": "DC Deck-Building Game",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 428244,
+      "name": "DC Deck-Building Game: Arkham Asylum",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 221368,
+      "name": "DC Deck-Building Game: Confrontations",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 301665,
+      "name": "DC Deck-Building Game: Dark Nights – Metal",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 155463,
+      "name": "DC Deck-Building Game: Forever Evil",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 477957,
+      "name": "DC Deck-Building Game: Green Lantern Corps",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 142852,
+      "name": "DC Deck-Building Game: Heroes Unite",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 360931,
+      "name": "DC Deck-Building Game: Injustice",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 394064,
+      "name": "DC Deck-Building Game: Justice League Dark",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 246535,
+      "name": "DC Deck-Building Game: Rebirth",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 160958,
+      "name": "DC Deck-Building Game: Rivals – Batman vs The Joker",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 252576,
+      "name": "DC Deck-Building Game: Rivals – Green Lantern vs Sinestro",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 393385,
+      "name": "DC Deck-Building Game: Rivals – Shazam! vs Black Adam",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 450088,
+      "name": "DC Deck-Building Game: Rivals – Superman vs. Lex Luthor",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 360932,
+      "name": "DC Deck-Building Game: Rivals – The Flash vs Reverse-Flash",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 167763,
+      "name": "DC Deck-Building Game: Teen Titans",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 475315,
+      "name": "DC Deck-Building Game: The Adventures of Supergirl & Lobo",
+      "group": "DC Deck-Building Game",
+      "relationship": "system"
+    },
+    {
+      "id": 418762,
+      "name": "DC Super Heroes United",
+      "collectionId": 121036586,
+      "group": "DC Super Heroes United",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 436446,
+      "name": "DC Super Heroes United: Batman Hush",
+      "collectionId": 141636260,
+      "group": "DC Super Heroes United",
+      "relationship": "family"
+    },
+    {
+      "id": 401596,
+      "name": "DCeased",
+      "group": "DCeased",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 422898,
+      "name": "DCeased: Gotham City Outbreak",
+      "group": "DCeased",
+      "relationship": "family"
+    },
+    {
+      "id": 150376,
+      "name": "Dead of Winter: A Crossroads Game",
+      "group": "Dead of Winter",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 193037,
+      "name": "Dead of Winter: The Long Night",
+      "group": "Dead of Winter",
+      "relationship": "family"
+    },
+    {
+      "id": 322703,
+      "name": "Death Valley",
+      "group": "Death Valley",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 402453,
+      "name": "Death Valley: Highs & Lows",
+      "group": "Death Valley",
+      "relationship": "family"
+    },
+    {
+      "id": 205611,
+      "name": "Deutscher Spielepreis 2016 Goodie Box",
+      "group": "Deutscher Spielepreis Goodie Boxes",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 232298,
+      "name": "Deutscher Spielepreis 2017 Goodie Box",
+      "group": "Deutscher Spielepreis Goodie Boxes",
+      "relationship": "family"
+    },
+    {
+      "id": 257590,
+      "name": "Deutscher Spielepreis 2018 Goodie Box",
+      "group": "Deutscher Spielepreis Goodie Boxes",
+      "relationship": "family"
+    },
+    {
+      "id": 286086,
+      "name": "Deutscher Spielepreis Classic Goodie Box",
+      "group": "Deutscher Spielepreis Goodie Boxes",
+      "relationship": "family"
+    },
+    {
+      "id": 366310,
+      "name": "Dice Throne: Santa v. Krampus",
+      "group": "Dice Throne",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 348406,
+      "name": "Marvel Dice Throne: Battle Chest",
+      "group": "Dice Throne",
+      "relationship": "system"
+    },
+    {
+      "id": 403494,
+      "name": "Marvel Dice Throne: X-Men",
+      "group": "Dice Throne",
+      "relationship": "system"
+    },
+    {
+      "id": 369646,
+      "name": "Disney Lorcana",
+      "group": "Disney Lorcana",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 423689,
+      "name": "Disney Lorcana: Gateway",
+      "group": "Disney Lorcana",
+      "relationship": "system"
+    },
+    {
+      "id": 421547,
+      "name": "Disney Lorcana: Illumineer's Quest – Deep Trouble",
+      "group": "Disney Lorcana",
+      "relationship": "system"
+    },
+    {
+      "id": 254683,
+      "name": "Dodos Riding Dinos",
+      "group": "Dodos Riding Dinos",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 363278,
+      "name": "Dodos Riding Dinos: Dodo Dash",
+      "group": "Dodos Riding Dinos",
+      "relationship": "family"
+    },
+    {
+      "id": 223040,
+      "name": "Fantasy Realms",
+      "group": "Fantasy Realms",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 363289,
+      "name": "Fantasy Realms: Deluxe Edition",
+      "group": "Fantasy Realms",
+      "relationship": "system"
+    },
+    {
+      "id": 479039,
+      "name": "Fantasy Realms: Egyptian Legends",
+      "group": "Fantasy Realms",
+      "relationship": "system"
+    },
+    {
+      "id": 428664,
+      "name": "Fantasy Realms: Greek Legends",
+      "group": "Fantasy Realms",
+      "relationship": "system"
+    },
+    {
+      "id": 420087,
+      "name": "Flip 7",
+      "group": "Flip 7",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 481281,
+      "name": "Flip 7: The 12 Days of Flipmas",
+      "group": "Flip 7",
+      "relationship": "family"
+    },
+    {
+      "id": 463441,
+      "name": "Flip 7: With A Vengeance",
+      "group": "Flip 7",
+      "relationship": "family"
+    },
+    {
+      "id": 449185,
+      "name": "FlipToons",
+      "group": "FlipToons",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 473739,
+      "name": "FlipToons: Season 2",
+      "group": "FlipToons",
+      "relationship": "family"
+    },
+    {
+      "id": 391163,
+      "name": "Forest Shuffle",
+      "group": "Forest Shuffle",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 438402,
+      "name": "Forest Shuffle: Dartmoor",
+      "group": "Forest Shuffle",
+      "relationship": "family"
+    },
+    {
+      "id": 463296,
+      "name": "Forest Shuffle: Smoky Mountains",
+      "group": "Forest Shuffle",
+      "relationship": "family"
+    },
+    {
+      "id": 284775,
+      "name": "Funkoverse",
+      "group": "Funkoverse",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 292034,
+      "name": "Funkoverse: DC Comics 100",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 292033,
+      "name": "Funkoverse: DC Comics 101",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 292032,
+      "name": "Funkoverse: Harry Potter 100",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 292031,
+      "name": "Funkoverse: Harry Potter 101",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 299266,
+      "name": "Funkoverse: Jurassic Park 100",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 337500,
+      "name": "Funkoverse: Marvel 100",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 292030,
+      "name": "Funkoverse: Rick & Morty 100",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 309857,
+      "name": "Funkoverse: Tim Burton's The Nightmare Before Christmas 100",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 355786,
+      "name": "Funkoverse: Universal Monsters 100",
+      "group": "Funkoverse",
+      "relationship": "system"
+    },
+    {
+      "id": 83195,
+      "name": "Ghost Blitz",
+      "group": "Ghost Blitz",
+      "relationship": "family"
+    },
+    {
+      "id": 118705,
+      "name": "Ghost Blitz 2",
+      "group": "Ghost Blitz",
+      "relationship": "family"
+    },
+    {
+      "id": 148532,
+      "name": "Ghost Blitz: 5 to 12",
+      "group": "Ghost Blitz",
+      "relationship": "family"
+    },
+    {
+      "id": 197760,
+      "name": "Ghost Blitz: Spooky Doo",
+      "group": "Ghost Blitz",
+      "relationship": "family"
+    },
+    {
+      "id": 364011,
+      "name": "Great Western Trail: Argentina",
+      "group": "Great Western Trail",
+      "relationship": "series"
+    },
+    {
+      "id": 341169,
+      "name": "Great Western Trail: Second Edition",
+      "group": "Great Western Trail",
+      "relationship": "series",
+      "representative": true
+    },
+    {
+      "id": 116,
+      "name": "Guillotine",
+      "collectionId": 31902758,
+      "group": "Guillotine",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 116,
+      "name": "Guillotine",
+      "collectionId": 145147597,
+      "group": "Guillotine",
+      "relationship": "family"
+    },
+    {
+      "id": 158600,
+      "name": "Hanamikoji",
+      "group": "Hanamikoji",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 322339,
+      "name": "Hanamikoji: Geisha's Road",
+      "group": "Hanamikoji",
+      "relationship": "family"
+    },
+    {
+      "id": 282524,
+      "name": "Horrified",
+      "group": "Horrified",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 343562,
+      "name": "Horrified: American Monsters",
+      "group": "Horrified",
+      "relationship": "system"
+    },
+    {
+      "id": 437705,
+      "name": "Horrified: Dungeons & Dragons",
+      "group": "Horrified",
+      "relationship": "system"
+    },
+    {
+      "id": 468829,
+      "name": "Horrified: Dungeons & Dragons – Ravenloft",
+      "group": "Horrified",
+      "relationship": "system"
+    },
+    {
+      "id": 397897,
+      "name": "Horrified: Greek Monsters",
+      "group": "Horrified",
+      "relationship": "system"
+    },
+    {
+      "id": 423434,
+      "name": "Horrified: World of Monsters",
+      "group": "Horrified",
+      "relationship": "system"
+    },
+    {
+      "id": 171879,
+      "name": "Kraftwagen",
+      "group": "Kraftwagen",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 391124,
+      "name": "Kraftwagen: Age of Engineering",
+      "group": "Kraftwagen",
+      "relationship": "family"
+    },
+    {
+      "id": 127398,
+      "name": "Legends of Andor",
+      "group": "Legends of Andor",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 363086,
+      "name": "Legends of Andor: The Eternal Frost, The",
+      "group": "Legends of Andor",
+      "relationship": "family"
+    },
+    {
+      "id": 198287,
+      "name": "Legends of Andor: The Last Hope",
+      "group": "Legends of Andor",
+      "relationship": "family"
+    },
+    {
+      "id": 429293,
+      "name": "Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game, The",
+      "group": "Lord of the Rings: The Trick-Taking Game",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 482565,
+      "name": "Lord of the Rings: The Return of the King – Trick-Taking Game, The",
+      "group": "Lord of the Rings: The Trick-Taking Game",
+      "relationship": "family"
+    },
+    {
+      "id": 448271,
+      "name": "Lord of the Rings: The Two Towers – Trick-Taking Game, The",
+      "group": "Lord of the Rings: The Trick-Taking Game",
+      "relationship": "family"
+    },
+    {
+      "id": 454103,
+      "name": "Magical Athlete",
+      "group": "Magical Athlete",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 482837,
+      "name": "Magical Athlete: Second Wind",
+      "group": "Magical Athlete",
+      "relationship": "family"
+    },
+    {
+      "id": 359152,
+      "name": "Marvel: Remix",
+      "collectionId": 93545476,
+      "group": "Marvel Remix",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 459101,
+      "name": "Marvel: Remix the Cosmos",
+      "collectionId": 139424716,
+      "group": "Marvel Remix",
+      "relationship": "family"
+    },
+    {
+      "id": 298047,
+      "name": "Marvel United",
+      "group": "Marvel United",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 377969,
+      "name": "Marvel United: Multiverse",
+      "group": "Marvel United",
+      "relationship": "system"
+    },
+    {
+      "id": 379908,
+      "name": "Marvel United: Spider-Geddon",
+      "group": "Marvel United",
+      "relationship": "system"
+    },
+    {
+      "id": 336382,
+      "name": "Marvel United: X-Men",
+      "group": "Marvel United",
+      "relationship": "system"
+    },
+    {
+      "id": 351817,
+      "name": "Marvel Zombies",
+      "group": "Marvel Zombies",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 366023,
+      "name": "Marvel Zombies: Heroes' Resistance",
+      "group": "Marvel Zombies",
+      "relationship": "system"
+    },
+    {
+      "id": 355200,
+      "name": "Marvel Zombies: X-Men Resistance",
+      "group": "Marvel Zombies",
+      "relationship": "system"
+    },
+    {
+      "id": 318977,
+      "name": "MicroMacro: Crime City",
+      "group": "MicroMacro: Crime City",
+      "relationship": "family"
+    },
+    {
+      "id": 364766,
+      "name": "MicroMacro: Crime City – All In",
+      "group": "MicroMacro: Crime City",
+      "relationship": "family"
+    },
+    {
+      "id": 338834,
+      "name": "MicroMacro: Crime City – Full House",
+      "group": "MicroMacro: Crime City",
+      "relationship": "family"
+    },
+    {
+      "id": 398162,
+      "name": "MicroMacro: Crime City – Showdown",
+      "group": "MicroMacro: Crime City",
+      "relationship": "family"
+    },
+    {
+      "id": 420522,
+      "name": "Monumental Duel: Espionage",
+      "group": "Monumental Duel",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 420517,
+      "name": "Monumental Duel: Exploration",
+      "group": "Monumental Duel",
+      "relationship": "system"
+    },
+    {
+      "id": 420523,
+      "name": "Monumental Duel: Trade",
+      "group": "Monumental Duel",
+      "relationship": "system"
+    },
+    {
+      "id": 329669,
+      "name": "Moving Pictures",
+      "group": "Moving Pictures",
+      "relationship": "family"
+    },
+    {
+      "id": 352605,
+      "name": "Moving Pictures: Dinosaur Outbreak!",
+      "group": "Moving Pictures",
+      "relationship": "family"
+    },
+    {
+      "id": 406217,
+      "name": "Moving Pictures: Marked for Mystery",
+      "group": "Moving Pictures",
+      "relationship": "family"
+    },
+    {
+      "id": 415112,
+      "name": "Mythic Battles: Isfet",
+      "group": "Mythic Battles",
+      "relationship": "series"
+    },
+    {
+      "id": 186751,
+      "name": "Mythic Battles: Pantheon",
+      "group": "Mythic Battles",
+      "relationship": "series"
+    },
+    {
+      "id": 331398,
+      "name": "Mythic Battles: Ragnarök",
+      "group": "Mythic Battles",
+      "relationship": "series"
+    },
+    {
+      "id": 342894,
+      "name": "Mythic Mischief",
+      "group": "Mythic Mischief",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 400617,
+      "name": "Mythic Mischief Vol. II",
+      "group": "Mythic Mischief",
+      "relationship": "family"
+    },
+    {
+      "id": 167355,
+      "name": "Nemesis",
+      "group": "Nemesis",
+      "relationship": "series"
+    },
+    {
+      "id": 465821,
+      "name": "Nemesis: Legacy",
+      "group": "Nemesis",
+      "relationship": "series"
+    },
+    {
+      "id": 310100,
+      "name": "Nemesis: Lockdown",
+      "group": "Nemesis",
+      "relationship": "series"
+    },
+    {
+      "id": 381248,
+      "name": "Nemesis: Retaliation",
+      "group": "Nemesis",
+      "relationship": "series"
+    },
+    {
+      "id": 281152,
+      "name": "On the Underground: London / Berlin",
+      "group": "On the Underground",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 322076,
+      "name": "On the Underground: Paris / New York",
+      "group": "On the Underground",
+      "relationship": "family"
+    },
+    {
+      "id": 204431,
+      "name": "One Night Ultimate Alien",
+      "group": "One Night Ultimate",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 180956,
+      "name": "One Night Ultimate Vampire",
+      "group": "One Night Ultimate",
+      "relationship": "system"
+    },
+    {
+      "id": 147949,
+      "name": "One Night Ultimate Werewolf",
+      "group": "One Night Ultimate",
+      "relationship": "system"
+    },
+    {
+      "id": 163166,
+      "name": "One Night Ultimate Werewolf: Daybreak",
+      "group": "One Night Ultimate",
+      "relationship": "system"
+    },
+    {
+      "id": 141572,
+      "name": "Paperback",
+      "group": "Paperback",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 338468,
+      "name": "Paperback Adventures",
+      "group": "Paperback",
+      "relationship": "family"
+    },
+    {
+      "id": 385643,
+      "name": "Paperback: 10th Anniversary Edition",
+      "group": "Paperback",
+      "relationship": "family"
+    },
+    {
+      "id": 352593,
+      "name": "River Mild",
+      "collectionId": 112789034,
+      "group": "River Wild",
+      "relationship": "family"
+    },
+    {
+      "id": 352593,
+      "name": "River Wild",
+      "collectionId": 104336828,
+      "group": "River Wild",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 381327,
+      "name": "Robo Rally",
+      "group": "Robo Rally",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 417203,
+      "name": "Robo Rally: 30th Anniversary",
+      "group": "Robo Rally",
+      "relationship": "family"
+    },
+    {
+      "id": 9217,
+      "name": "Saint Petersburg",
+      "group": "Saint Petersburg",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 156943,
+      "name": "Saint Petersburg (Second Edition)",
+      "group": "Saint Petersburg",
+      "relationship": "family"
+    },
+    {
+      "id": 166669,
+      "name": "San Juan (Second Edition)",
+      "group": "San Juan",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 428908,
+      "name": "San Juan 1897: Special Edition",
+      "group": "San Juan",
+      "relationship": "family"
+    },
+    {
+      "id": 194655,
+      "name": "Santorini",
+      "group": "Santorini",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 315631,
+      "name": "Santorini: New York",
+      "group": "Santorini",
+      "relationship": "family"
+    },
+    {
+      "id": 386166,
+      "name": "Santorini: Pantheon Edition",
+      "group": "Santorini",
+      "relationship": "family"
+    },
+    {
+      "id": 372,
+      "name": "Schotten Totten",
+      "group": "Schotten Totten",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 300930,
+      "name": "Schotten Totten 2",
+      "group": "Schotten Totten",
+      "relationship": "family"
+    },
+    {
+      "id": 2511,
+      "name": "Sherlock Holmes Consulting Detective",
+      "group": "Sherlock Holmes Consulting Detective",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 223931,
+      "name": "Sherlock Holmes Consulting Detective: Carlton House & Queen's Park",
+      "group": "Sherlock Holmes Consulting Detective",
+      "relationship": "system"
+    },
+    {
+      "id": 204305,
+      "name": "Sherlock Holmes Consulting Detective: Jack the Ripper & West End Adventures",
+      "group": "Sherlock Holmes Consulting Detective",
+      "relationship": "system"
+    },
+    {
+      "id": 296345,
+      "name": "Sherlock Holmes Consulting Detective: The Baker Street Irregulars",
+      "group": "Sherlock Holmes Consulting Detective",
+      "relationship": "system"
+    },
+    {
+      "id": 268620,
+      "name": "Similo: Animals",
+      "collectionId": 138814919,
+      "group": "Similo",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 268620,
+      "name": "Similo: Aquatic Animals",
+      "collectionId": 138814926,
+      "group": "Similo",
+      "relationship": "system"
+    },
+    {
+      "id": 268620,
+      "name": "Similo: Fables",
+      "collectionId": 72407185,
+      "group": "Similo",
+      "relationship": "system"
+    },
+    {
+      "id": 268620,
+      "name": "Similo: Fantastic Beasts and Where to Find Them",
+      "collectionId": 146765435,
+      "group": "Similo",
+      "relationship": "system"
+    },
+    {
+      "id": 268620,
+      "name": "Similo: History",
+      "collectionId": 66667687,
+      "group": "Similo",
+      "relationship": "system"
+    },
+    {
+      "id": 268620,
+      "name": "Similo: Jurassic World",
+      "collectionId": 146765428,
+      "group": "Similo",
+      "relationship": "system"
+    },
+    {
+      "id": 268620,
+      "name": "Similo: Myths",
+      "collectionId": 138814890,
+      "group": "Similo",
+      "relationship": "system"
+    },
+    {
+      "id": 268620,
+      "name": "Similo: Spookies",
+      "collectionId": 138814913,
+      "group": "Similo",
+      "relationship": "system"
+    },
+    {
+      "id": 268620,
+      "name": "Similo: Wild Animals",
+      "collectionId": 138814903,
+      "group": "Similo",
+      "relationship": "system"
+    },
+    {
+      "id": 40692,
+      "name": "Small World",
+      "group": "Small World",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 309630,
+      "name": "Small World of Warcraft",
+      "group": "Small World",
+      "relationship": "family"
+    },
+    {
+      "id": 97786,
+      "name": "Small World Underground",
+      "group": "Small World",
+      "relationship": "family"
+    },
+    {
+      "id": 369634,
+      "name": "Smitten",
+      "group": "Smitten",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 453407,
+      "name": "Smitten 2",
+      "group": "Smitten",
+      "relationship": "family"
+    },
+    {
+      "id": 155624,
+      "name": "Specter Ops",
+      "group": "Specter Ops",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 235544,
+      "name": "Specter Ops: Broken Covenant",
+      "group": "Specter Ops",
+      "relationship": "family"
+    },
+    {
+      "id": 422541,
+      "name": "Star Trek: Captain's Chair",
+      "group": "Star Trek: Captain's Chair",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 478643,
+      "name": "Star Trek: Captain's Chair – Resistance is Futile",
+      "group": "Star Trek: Captain's Chair",
+      "relationship": "family"
+    },
+    {
+      "id": 448086,
+      "name": "Star Trek: Captain's Chair – To Boldly Go",
+      "group": "Star Trek: Captain's Chair",
+      "relationship": "family"
+    },
+    {
+      "id": 374173,
+      "name": "Star Wars: The Deckbuilding Game",
+      "group": "Star Wars: The Deckbuilding Game",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 422332,
+      "name": "Star Wars: The Deckbuilding Game – Clone Wars Edition",
+      "group": "Star Wars: The Deckbuilding Game",
+      "relationship": "family"
+    },
+    {
+      "id": 387866,
+      "name": "Star Wars: Unlimited",
+      "collectionId": 132764333,
+      "group": "Star Wars: Unlimited",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 452742,
+      "name": "Star Wars: Unlimited – Intro Battle: Hoth",
+      "collectionId": 149533681,
+      "group": "Star Wars: Unlimited",
+      "relationship": "family"
+    },
+    {
+      "id": 123260,
+      "collectionId": 30465329,
+      "name": "Suburbia",
+      "group": "Suburbia",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 267367,
+      "collectionId": 59154735,
+      "name": "Suburbia: Collector's Edition",
+      "group": "Suburbia",
+      "relationship": "family"
+    },
+    {
+      "id": 332800,
+      "name": "Summoner Wars (Second Edition)",
+      "group": "Summoner Wars",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 339263,
+      "name": "Summoner Wars (Second Edition): Starter Set",
+      "group": "Summoner Wars",
+      "relationship": "family"
+    },
+    {
+      "id": 194517,
+      "name": "Super Fantasy Brawl",
+      "group": "Super Fantasy Brawl",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 432235,
+      "name": "Super Fantasy Brawl: Reborn",
+      "group": "Super Fantasy Brawl",
+      "relationship": "family"
+    },
+    {
+      "id": 192291,
+      "name": "Sushi Go Party!",
+      "group": "Sushi Go!",
+      "relationship": "family"
+    },
+    {
+      "id": 467999,
+      "name": "Sushi Go Party! Chef's Special",
+      "group": "Sushi Go!",
+      "relationship": "family"
+    },
+    {
+      "id": 133473,
+      "name": "Sushi Go!",
+      "group": "Sushi Go!",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 424972,
+      "name": "Sushi Go! 10th Anniversary Edition",
+      "group": "Sushi Go!",
+      "relationship": "family"
+    },
+    {
+      "id": 253664,
+      "name": "Taco Cat Goat Cheese Pizza",
+      "group": "Taco Cat Goat Cheese Pizza",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 341876,
+      "name": "Taco Cat Goat Cheese Pizza: On The Flip Side",
+      "group": "Taco Cat Goat Cheese Pizza",
+      "relationship": "family"
+    },
+    {
+      "id": 345088,
+      "name": "Founders of Teotihuacan",
+      "group": "Teotihuacan",
+      "relationship": "family"
+    },
+    {
+      "id": 229853,
+      "name": "Teotihuacan: City of Gods",
+      "group": "Teotihuacan",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 381715,
+      "name": "Teotihuacan: City of Gods – Deluxe Master Set",
+      "group": "Teotihuacan",
+      "relationship": "family"
+    },
+    {
+      "id": 462192,
+      "name": "Crew: Journey to the Ends of the Earth, The",
+      "group": "The Crew",
+      "relationship": "family"
+    },
+    {
+      "id": 324856,
+      "name": "Crew: Mission Deep Sea, The",
+      "group": "The Crew",
+      "relationship": "family"
+    },
+    {
+      "id": 284083,
+      "name": "Crew: The Quest for Planet Nine, The",
+      "group": "The Crew",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 455906,
+      "name": "Fox in the Forest Deluxe, The",
+      "group": "The Fox in the Forest",
+      "relationship": "family"
+    },
+    {
+      "id": 288169,
+      "name": "Fox in the Forest Duet, The",
+      "group": "The Fox in the Forest",
+      "relationship": "family"
+    },
+    {
+      "id": 221965,
+      "name": "Fox in the Forest, The",
+      "group": "The Fox in the Forest",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 171668,
+      "name": "Grizzled, The",
+      "group": "The Grizzled",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 231327,
+      "name": "Grizzled: Armistice Edition, The",
+      "group": "The Grizzled",
+      "relationship": "family"
+    },
+    {
+      "id": 9209,
+      "name": "Ticket to Ride",
+      "group": "Ticket to Ride",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 258140,
+      "name": "Ticket to Ride Express",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 390092,
+      "name": "Ticket to Ride Legacy: Legends of the West",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 160069,
+      "name": "Ticket to Ride: 10th Anniversary",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 309113,
+      "name": "Ticket to Ride: Amsterdam",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 388036,
+      "name": "Ticket To Ride: Berlin",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 14996,
+      "name": "Ticket to Ride: Europe",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 329841,
+      "name": "Ticket to Ride: Europe – 15th Anniversary",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 205125,
+      "name": "Ticket to Ride: First Journey (U.S.)",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 225244,
+      "name": "Ticket to Ride: Germany",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 276894,
+      "name": "Ticket to Ride: London",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 21348,
+      "name": "Ticket to Ride: Märklin",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 253284,
+      "name": "Ticket to Ride: New York",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 31627,
+      "name": "Ticket to Ride: Nordic Countries",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 371140,
+      "name": "Ticket to Ride: Northern Lights",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 362541,
+      "name": "Ticket to Ride: San Francisco",
+      "group": "Ticket to Ride",
+      "relationship": "system"
+    },
+    {
+      "id": 173156,
+      "name": "Timeline Challenge",
+      "group": "Timeline",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 161546,
+      "name": "Timeline: American History",
+      "group": "Timeline",
+      "relationship": "system"
+    },
+    {
+      "id": 161547,
+      "name": "Timeline: Americana",
+      "group": "Timeline",
+      "relationship": "system"
+    },
+    {
+      "id": 257284,
+      "name": "Timeline: Classic",
+      "group": "Timeline",
+      "relationship": "system"
+    },
+    {
+      "id": 307155,
+      "name": "Timeline: Classic – Print & Play Demo",
+      "group": "Timeline",
+      "relationship": "system"
+    },
+    {
+      "id": 113401,
+      "name": "Timeline: Events",
+      "group": "Timeline",
+      "relationship": "system"
+    },
+    {
+      "id": 85256,
+      "name": "Timeline: Inventions",
+      "group": "Timeline",
+      "relationship": "system"
+    },
+    {
+      "id": 292974,
+      "name": "Tournament at Avalon",
+      "collectionId": 72407230,
+      "group": "Tournament at",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 216632,
+      "name": "Tournament at Camelot",
+      "collectionId": 47254236,
+      "group": "Tournament at",
+      "relationship": "family"
+    },
+    {
+      "id": 231854,
+      "name": "Twin Stars: Adventure Series I",
+      "group": "Twin Stars",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 262770,
+      "name": "Twin Stars: Adventure Series II",
+      "group": "Twin Stars",
+      "relationship": "family"
+    },
+    {
+      "id": 401978,
+      "name": "Undaunted 2200: Callisto",
+      "group": "Undaunted",
+      "relationship": "system"
+    },
+    {
+      "id": 464543,
+      "name": "Undaunted 2200: Revolution",
+      "group": "Undaunted",
+      "relationship": "system"
+    },
+    {
+      "id": 366495,
+      "name": "Undaunted: Battle of Britain",
+      "group": "Undaunted",
+      "relationship": "system"
+    },
+    {
+      "id": 268864,
+      "name": "Undaunted: Normandy",
+      "group": "Undaunted",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 290359,
+      "name": "Undaunted: North Africa",
+      "group": "Undaunted",
+      "relationship": "system"
+    },
+    {
+      "id": 354570,
+      "name": "Undaunted: Stalingrad",
+      "group": "Undaunted",
+      "relationship": "system"
+    },
+    {
+      "id": 229632,
+      "name": "Unlock!: Escape Adventures – 5th Avenue",
+      "group": "Unlock! Escape Adventures",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 229598,
+      "name": "Unlock!: Escape Adventures – Doo-Arann Dungeon",
+      "group": "Unlock! Escape Adventures",
+      "relationship": "system"
+    },
+    {
+      "id": 257707,
+      "name": "Unlock!: Escape Adventures – In Pursuit of Cabrakan",
+      "group": "Unlock! Escape Adventures",
+      "relationship": "system"
+    },
+    {
+      "id": 230430,
+      "name": "Unlock!: Escape Adventures – Temple of Ra",
+      "group": "Unlock! Escape Adventures",
+      "relationship": "system"
+    },
+    {
+      "id": 224316,
+      "name": "Unlock!: Escape Adventures – The Elite",
+      "group": "Unlock! Escape Adventures",
+      "relationship": "system"
+    },
+    {
+      "id": 295564,
+      "name": "Unmatched Game System",
+      "group": "Unmatched",
+      "relationship": "system",
+      "representative": true
+    },
+    {
+      "id": 274637,
+      "name": "Unmatched: Battle of Legends, Volume One",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 439765,
+      "name": "Unmatched: Battle of Legends, Volume Three",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 335764,
+      "name": "Unmatched: Battle of Legends, Volume Two",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 383467,
+      "name": "Unmatched: Brains and Brawn",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 315060,
+      "name": "Unmatched: Buffy the Vampire Slayer",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 294484,
+      "name": "Unmatched: Cobble & Fog",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 326937,
+      "name": "Unmatched: For King and Country",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 326934,
+      "name": "Unmatched: Hell's Kitchen",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 451703,
+      "name": "Unmatched: Hellboy",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 354544,
+      "name": "Unmatched: Houdini vs. The Genie",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 284778,
+      "name": "Unmatched: Jurassic Park – Dr. Sattler vs. T. Rex",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 284777,
+      "name": "Unmatched: Jurassic Park – InGen vs Raptors",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 428308,
+      "name": "Unmatched: Lee vs Ali",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 325635,
+      "name": "Unmatched: Little Red Riding Hood vs. Beowulf",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 326933,
+      "name": "Unmatched: Redemption Row",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 274638,
+      "name": "Unmatched: Robin Hood vs. Bigfoot",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 475972,
+      "name": "Unmatched: Slay the Spire",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 415945,
+      "name": "Unmatched: Slings and Arrows",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 451527,
+      "name": "Unmatched: Stars and Stripes",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 383469,
+      "name": "Unmatched: Sun's Origin",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 326936,
+      "name": "Unmatched: Teen Spirit",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 411861,
+      "name": "Unmatched: The Witcher – Realms Fall",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 411860,
+      "name": "Unmatched: The Witcher – Steel and Silver",
+      "group": "Unmatched",
+      "relationship": "system"
+    },
+    {
+      "id": 150999,
+      "name": "Valley of the Kings",
+      "group": "Valley of the Kings",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 175223,
+      "name": "Valley of the Kings: Afterlife",
+      "group": "Valley of the Kings",
+      "relationship": "family"
+    },
+    {
+      "id": 197065,
+      "name": "Valley of the Kings: Last Rites",
+      "group": "Valley of the Kings",
+      "relationship": "family"
+    },
+    {
+      "id": 442217,
+      "name": "Valley of the Kings: Ultimate Edition",
+      "group": "Valley of the Kings",
+      "relationship": "family"
+    },
+    {
+      "id": 283948,
+      "name": "Marco Polo II: In the Service of the Khan",
+      "group": "Voyages of Marco Polo",
+      "relationship": "family"
+    },
+    {
+      "id": 464685,
+      "name": "Marco Polo: Deluxe Master Set",
+      "group": "Voyages of Marco Polo",
+      "relationship": "family"
+    },
+    {
+      "id": 171623,
+      "name": "Voyages of Marco Polo, The",
+      "group": "Voyages of Marco Polo",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 182694,
+      "name": "Watson & Holmes",
+      "group": "Watson & Holmes",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 346142,
+      "name": "Watson & Holmes: The Lost Diaries",
+      "group": "Watson & Holmes",
+      "relationship": "family"
+    },
+    {
+      "id": 281075,
+      "name": "Welcome to New Las Vegas",
+      "group": "Welcome To...",
+      "relationship": "family"
+    },
+    {
+      "id": 339789,
+      "name": "Welcome to the Moon",
+      "group": "Welcome To...",
+      "relationship": "family"
+    },
+    {
+      "id": 233867,
+      "name": "Welcome To...",
+      "group": "Welcome To...",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 266192,
+      "name": "Wingspan",
+      "group": "Wingspan",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 366161,
+      "name": "Wingspan Asia",
+      "group": "Wingspan",
+      "relationship": "family"
+    },
+    {
+      "id": 473508,
+      "name": "Wingspan Pocket",
+      "group": "Wingspan",
+      "relationship": "family"
+    },
+    {
+      "id": 164265,
+      "name": "Witness",
+      "group": "Witness",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 422120,
+      "name": "Witness: On the Trail of the Chameleon",
+      "group": "Witness",
+      "relationship": "family"
+    },
+    {
+      "id": 422123,
+      "name": "Witness: The Sigma Club",
+      "group": "Witness",
+      "relationship": "family"
+    },
+    {
+      "id": 422121,
+      "name": "Witness: The Treasure of Othesis",
+      "group": "Witness",
+      "relationship": "family"
+    },
+    {
+      "id": 62871,
+      "name": "Zombie Dice",
+      "group": "Zombie Dice",
+      "relationship": "family",
+      "representative": true
+    },
+    {
+      "id": 224035,
+      "name": "Zombie Dice Horde Edition",
+      "group": "Zombie Dice",
+      "relationship": "family"
     }
   ],
   "base_game_ids": [

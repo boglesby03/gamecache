@@ -323,6 +323,7 @@ body.game-details-modal-open {
     gap: 0;
     margin: 0 auto;
     padding: 0;
+    position: relative;
 }
 
 .game-card {
@@ -1196,6 +1197,60 @@ a.accessory-tile.wl-accessory-chip {
     gap: 15px;
     margin-top: auto;
     flex-shrink: 0;
+}
+
+.application-group-toggle {
+    position: absolute;
+    right: 6px;
+    bottom: 8px;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.94);
+    color: #333;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+    z-index: 3;
+}
+
+.application-group-toggle .material-symbols-rounded {
+    font-size: 19px;
+    line-height: 30px;
+}
+
+.application-group-card {
+    box-shadow: inset 0 0 0 2px rgba(0, 123, 135, 0.45);
+}
+
+.application-group-outline {
+    position: absolute;
+    border: 2px solid rgba(0, 123, 135, 0.42);
+    border-radius: 10px;
+    pointer-events: none;
+    z-index: 4;
+}
+
+.application-group-count {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 5px;
+    border: 1px solid #fff;
+    border-radius: 12px;
+    background: #007b87;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 22px;
+    text-align: center;
+    pointer-events: none;
+    z-index: 4;
 }
 
 .base-game-bgg-link-section a {

@@ -592,4 +592,5 @@ class BoardGame:
             "last_played": self.lastplayed,
             "promo": self.promo,
             "merged_editions": getattr(self, "merged_editions", []),
+            "application_groups": getattr(self, "application_groups", []),
         }

@@ -119,6 +119,7 @@
     { key: "custom_integrates", title: "Custom Integrations", description: "Adds or corrects a game's general \"integrates with\" relationship.", fields: [["id", "Source ID", "number"], ["name", "Source Name", "text"], ["baseId", "Target ID", "number"], ["baseName", "Target Name", "text"], ["inbound", "Inbound", "checkbox"]] },
     { key: "custom_integrates_copy", title: "Copy Integration Rules", description: "These are items that should integrate with other versions of the same item", fields: [["id", "Source ID", "number"], ["name", "Source Name", "text"], ["baseId", "Target ID", "number"], ["baseName", "Target Name", "text"], ["inbound", "Inbound", "checkbox"]] },
     { key: "merged_games", title: "Merged Editions", description: "Shows one edition while borrowing descriptive, ranking, and relationship data from another BGG entry. The first ID is the displayed edition.", fields: [["id", "Displayed Edition ID", "number"], ["name", "Displayed Edition Name", "text"], ["baseId", "Details Source ID", "number"], ["baseName", "Details Source Name", "text"], ["containsOriginal", "Contains Original", "checkbox"]] },
+    { key: "application_groups", title: "Application Groups", description: "Add one row per member. BGG copies with the same ID are matched by exact Game Name; use Collection ID when available for an exact copy.", fields: [["id", "BGG ID", "number"], ["name", "Game Name", "text"], ["collectionId", "Collection ID (optional)", "number"], ["group", "Group Name", "text"], ["relationship", "system / family / series / sequel", "text"], ["representative", "Representative", "checkbox"]] },
     { key: "base_game_ids", title: "Base Game IDs", description: "These are expansions that should be treated like base games", fields: [["id", "BGG ID", "number"], ["name", "Name", "text"]] },
     { key: "accessory_mappings", title: "Accessory Mappings", description: "These are custom mappings of accessories to base games", fields: [["id", "Accessory ID", "number"], ["name", "Accessory Name", "text"], ["baseId", "Base Game ID", "number"], ["baseName", "Base Game Name", "text"]] },
     { key: "expansion_mappings", title: "Expansion Mappings", description: "These are custom mappings of expansions to base games", fields: [["id", "Expansion ID", "number"], ["name", "Expansion Name", "text"], ["baseId", "Base Game ID", "number"], ["baseName", "Base Game Name", "text"]] },
@@ -1926,7 +1927,9 @@
           if (type === "checkbox") {
             if (input.checked) value[key] = true;
           }
-          else if (type === "number") value[key] = Number(input.value);
+          else if (type === "number") {
+            if (input.value.trim()) value[key] = Number(input.value);
+          }
           else if (input.value.trim()) value[key] = input.value.trim();
         }
         const comment = row.querySelector(".override-comment-input").value.trim();
@@ -1944,7 +1947,9 @@
         for (const item of data[section.key]) {
           const fields = section.key === "base_game_ids"
             ? [typeof item === "object" ? item.id : item]
-            : section.fields.filter((field) => field[2] === "number").map((field) => item[field[0]]);
+            : section.fields
+              .filter((field) => field[2] === "number" && field[0] !== "collectionId")
+              .map((field) => item[field[0]]);
           if (fields.some((value) => !Number.isInteger(value) || value <= 0)) {
             throw new Error(`Invalid numeric ID in ${section.title}`);
           }
@@ -2018,7 +2023,7 @@
       const summary = payload.summary || {};
       const warningCount = Array.isArray(summary.warnings) ? summary.warnings.length : 0;
       setOverridesStatus(
-        `Custom data synced: ${summary.metadata_updated || 0} metadata records, ${summary.editions_merged || 0} editions merged${warningCount ? ` (${warningCount} already-synced)` : ""}.`,
+        `Custom data synced: ${summary.metadata_updated || 0} metadata records, ${summary.application_group_memberships || 0} group memberships, ${summary.editions_merged || 0} editions merged${warningCount ? ` (${warningCount} already-synced)` : ""}.`,
         "success"
       );
     } catch (error) {

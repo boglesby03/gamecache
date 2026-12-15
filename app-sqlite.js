@@ -38,6 +38,7 @@ let hoverWrapper;
 let imgPopup;
 let lastRunDate = null;
 let overflowGroupCounter = 0;
+const expandedApplicationGroups = new Set();
 
 const DIGITAL_PLATFORMS = ['android', 'ios', 'pc'];
 const STATUS_LABELS = {
@@ -704,19 +705,19 @@ async function initializeDatabase(settings) {
       locateFile: file => `sqljs/${file}`
     });
 
-    const isDev = /^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname);
+    const isDev = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
     // Use existing CORS proxy host
     const dbUrl = isDev ? './gamecache.sqlite.gz' :
       `https://cors-proxy.mybgg.workers.dev/${settings.github.repo}`;
 
     console.log(`Loading database from: ${dbUrl}`);
 
-    let response = await fetch(dbUrl);
+    let response = await fetch(dbUrl, { cache: 'no-store' });
     if (!response.ok && isDev) {
       // In development, fall back to the legacy local artifact name
       const legacyDbUrl = './mybgg.sqlite.gz';
       console.warn(`Primary database URL failed (${dbUrl}), trying legacy local file: ${legacyDbUrl}`);
-      response = await fetch(legacyDbUrl);
+      response = await fetch(legacyDbUrl, { cache: 'no-store' });
     }
     if (!response.ok) {
       throw new Error(`Failed to fetch database: ${response.status} ${response.statusText}`);
@@ -831,6 +832,7 @@ function loadAllGames() {
   let hasDigitalVersionsColumn = false;
   let hasShortDescriptionColumn = false;
   let hasMergedEditionsColumn = false;
+  let hasApplicationGroupsColumn = false;
   const schemaStmt = db.prepare(`PRAGMA table_info(games)`);
   while (schemaStmt.step()) {
     const col = schemaStmt.getAsObject();
@@ -839,6 +841,7 @@ function loadAllGames() {
     }
     if (col.name === 'short_description') hasShortDescriptionColumn = true;
     if (col.name === 'merged_editions') hasMergedEditionsColumn = true;
+    if (col.name === 'application_groups') hasApplicationGroupsColumn = true;
   }
   schemaStmt.free();
 
@@ -851,15 +854,18 @@ function loadAllGames() {
   const mergedEditionsColumnSelect = hasMergedEditionsColumn
     ? 'merged_editions'
     : "'[]' as merged_editions";
+  const applicationGroupsColumnSelect = hasApplicationGroupsColumn
+    ? 'application_groups'
+    : "'[]' as application_groups";
 
   const stmt = db.prepare(`
-    SELECT id, name, description, categories, mechanics, players, weight,
+    SELECT collection_id, id, name, description, categories, mechanics, players, weight,
            playing_time, min_age, rank, usersrated, numowned, rating,
            numplays, image, thumbnail, tags, previous_players, expansions, color, unixepoch(last_modified) as last_modified,
            publishers, designers, artists, year, wishlist_priority, accessories, po_exp, po_acc, wl_exp, wl_acc,
            alternate_names, comment, wishlist_comment, families, reimplements, reimplementedby, integrates, contained,
            weightRating, other_ranks, average, suggested_age, first_played, last_played, version_name, version_year,
-           rulebook_urls, ${digitalColumnSelect}, ${shortDescriptionColumnSelect}, ${mergedEditionsColumnSelect}
+           rulebook_urls, ${digitalColumnSelect}, ${shortDescriptionColumnSelect}, ${mergedEditionsColumnSelect}, ${applicationGroupsColumnSelect}
     FROM games
     ORDER BY name
   `);
@@ -895,6 +901,7 @@ function loadAllGames() {
       row.rulebook_urls = JSON.parse(row.rulebook_urls || '[]');
       row.digital_versions = JSON.parse(row.digital_versions || '{}');
       row.merged_editions = JSON.parse(row.merged_editions || '[]');
+      row.application_groups = JSON.parse(row.application_groups || '[]');
     } catch (e) {
       console.warn('Error parsing JSON for game:', row.id, e);
     }
@@ -3314,9 +3321,10 @@ function setSliderRange(sliderId, minValue, maxValue, triggerFilterChange = true
 
 function updateResults() {
   const container = document.getElementById('hits');
+  const displayGames = collapseApplicationGroupsForDisplay(filteredGames);
   const startIdx = (currentPage - 1) * GAMES_PER_PAGE;
   const endIdx = startIdx + GAMES_PER_PAGE;
-  const pageGames = filteredGames.slice(startIdx, endIdx);
+  const pageGames = displayGames.slice(startIdx, endIdx);
 
   if (pageGames.length === 0) {
     const template = document.getElementById('no-results-template');
@@ -3332,14 +3340,183 @@ function updateResults() {
   const gameGrid = gridClone.querySelector('.game-grid');
 
   pageGames.forEach(game => {
-    gameGrid.appendChild(renderGameCard(game));
+    const systemGroup = getCollapsibleApplicationGroup(game);
+    if (
+      systemGroup
+      && expandedApplicationGroups.has(systemGroup.name)
+      && String(systemGroup.representativeCollectionId || game.collection_id) === String(game.collection_id)
+    ) {
+      const gamesByCollectionId = new Map(allGames.map(item => [String(item.collection_id || item.id), item]));
+      const memberGames = systemGroup.memberIds
+        .map(collectionId => gamesByCollectionId.get(String(collectionId)))
+        .filter(Boolean);
+      memberGames.forEach((member) => {
+        const memberCard = renderGameCardWithGroupControls(member, gameGrid);
+        if (memberCard) {
+          memberCard.dataset.applicationGroup = systemGroup.name;
+          memberCard.classList.add('application-group-member');
+        }
+      });
+      return;
+    }
+
+    renderGameCardWithGroupControls(game, gameGrid);
   });
 
   container.innerHTML = '';
   container.appendChild(gridClone);
 
   on_render();
+  requestAnimationFrame(() => renderApplicationGroupOutlines(gameGrid));
   updatePagination();
+}
+
+function renderApplicationGroupOutlines(gameGrid) {
+  gameGrid.querySelectorAll('.application-group-outline').forEach(node => node.remove());
+  const groupedCards = new Map();
+  gameGrid.querySelectorAll('.application-group-member').forEach((card) => {
+    const groupName = card.dataset.applicationGroup;
+    if (!groupName) return;
+    const cards = groupedCards.get(groupName) || [];
+    cards.push(card);
+    groupedCards.set(groupName, cards);
+  });
+
+  const gridRect = gameGrid.getBoundingClientRect();
+  groupedCards.forEach((cards) => {
+    const rows = new Map();
+    cards.forEach((card) => {
+      const top = Math.round(card.offsetTop);
+      const row = rows.get(top) || [];
+      row.push(card);
+      rows.set(top, row);
+    });
+
+    const sortedRows = Array.from(rows.entries()).sort(([a], [b]) => a - b);
+    sortedRows.forEach(([, rowCards]) => {
+      const rects = rowCards.map((card) => card.getBoundingClientRect());
+      const left = Math.min(...rects.map((rect) => rect.left)) - gridRect.left - 3;
+      const top = Math.min(...rects.map((rect) => rect.top)) - gridRect.top + 2;
+      const right = Math.max(...rects.map((rect) => rect.right)) - gridRect.left + 3;
+      const bottom = Math.max(...rects.map((rect) => rect.bottom)) - gridRect.top - 2;
+      const outline = createElement('div', { className: 'application-group-outline' });
+      Object.assign(outline.style, {
+        left: `${left}px`,
+        top: `${top}px`,
+        width: `${right - left}px`,
+        height: `${bottom - top}px`,
+      });
+      gameGrid.appendChild(outline);
+    });
+  });
+}
+
+function renderGameCardWithGroupControls(game, gameGrid) {
+    const cardFragment = renderGameCard(game);
+    const card = cardFragment.querySelector('.game-card');
+    const systemGroup = getCollapsibleApplicationGroup(game);
+    if (
+      card
+      && systemGroup
+      && (
+        systemGroup.representativeName
+          ? systemGroup.representativeName === String(game.name || '').toLowerCase()
+          : systemGroup.representativeId === String(game.id)
+      )
+      && (
+        !systemGroup.representativeCollectionId
+        || String(systemGroup.representativeCollectionId) === String(game.collection_id)
+      )
+    ) {
+      const isExpanded = expandedApplicationGroups.has(systemGroup.name);
+      const summary = card.querySelector('.game-summary');
+      if (!isExpanded) card.classList.add('application-group-card');
+      const count = createElement(
+        'span',
+        { className: 'application-group-count' },
+        String(systemGroup.memberCount)
+      );
+      summary.appendChild(count);
+      const toggle = createElement('button', {
+        className: 'application-group-toggle',
+        type: 'button',
+        title: isExpanded
+          ? `Collapse ${systemGroup.name}`
+          : `Show all ${systemGroup.memberCount} ${systemGroup.name} games`,
+        'aria-label': `${isExpanded ? 'Collapse' : 'Expand'} ${systemGroup.name} group`,
+      });
+      const arrow = createElement(
+        'span',
+        { className: 'material-symbols-rounded', 'aria-hidden': 'true' },
+        isExpanded ? 'expand_less' : 'expand_more'
+      );
+      toggle.appendChild(arrow);
+      toggle.addEventListener('click', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        if (isExpanded) {
+          expandedApplicationGroups.delete(systemGroup.name);
+        } else {
+          expandedApplicationGroups.add(systemGroup.name);
+        }
+        const scrollTop = window.scrollY;
+        updateResults();
+        requestAnimationFrame(() => window.scrollTo({ top: scrollTop }));
+      });
+      summary.appendChild(toggle);
+    }
+    gameGrid.appendChild(cardFragment);
+    return card;
+}
+
+function getCollapsibleApplicationGroup(game) {
+  const group = (game.application_groups || []).find((item) =>
+    item.relationship === 'system' && Array.isArray(item.members)
+  );
+  if (!group) return null;
+  const members = [game, ...(group.members || [])];
+  const normalizedGroup = group.name.toLowerCase();
+  const representative = members.find((item) => {
+    const name = String(item.name || '').toLowerCase();
+    return name === normalizedGroup || name === `${normalizedGroup} game system`;
+  }) || members[0];
+  return {
+    name: group.name,
+    representativeId: String(group.representativeId || representative.id),
+    representativeName: String(group.representativeName || representative.name || '').toLowerCase(),
+    representativeCollectionId: group.representativeCollectionId,
+    memberIds: members.map((item) => String(item.collection_id || item.id)),
+    memberCount: members.length,
+  };
+}
+
+function collapseApplicationGroupsForDisplay(games) {
+  const collapsed = [];
+  const emittedSystems = new Set();
+  const gameById = new Map(allGames.map((game) => [String(game.id), game]));
+  for (const game of games) {
+    const group = getCollapsibleApplicationGroup(game);
+    if (!group) {
+      collapsed.push(game);
+      continue;
+    }
+    if (emittedSystems.has(group.name)) continue;
+    const representative = (
+      group.representativeCollectionId
+        ? games.find((item) =>
+            String(item.collection_id) === String(group.representativeCollectionId)
+          )
+        : null
+    ) || games.find((item) =>
+      group.representativeName
+        ? String(item.name || '').toLowerCase() === group.representativeName
+        : String(item.id) === group.representativeId
+    );
+    if (!representative) continue;
+    emittedSystems.add(group.name);
+    collapsed.push(representative || gameById.get(group.representativeId) || game);
+  }
+  return collapsed;
 }
 
 /**
@@ -4578,7 +4755,7 @@ function createPaginationEllipsis() {
 
 function updatePagination() {
   const container = document.getElementById('pagination');
-  const totalPages = Math.ceil(filteredGames.length / GAMES_PER_PAGE);
+  const totalPages = Math.ceil(collapseApplicationGroupsForDisplay(filteredGames).length / GAMES_PER_PAGE);
 
   if (totalPages <= 1) {
     container.innerHTML = '';

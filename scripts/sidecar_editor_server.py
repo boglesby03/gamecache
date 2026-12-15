@@ -291,6 +291,8 @@ def resync_custom_data(
             conn.execute("ALTER TABLE games ADD COLUMN short_description TEXT DEFAULT ''")
         if "merged_editions" not in columns:
             conn.execute("ALTER TABLE games ADD COLUMN merged_editions TEXT DEFAULT '[]'")
+        if "application_groups" not in columns:
+            conn.execute("ALTER TABLE games ADD COLUMN application_groups TEXT DEFAULT '[]'")
 
         metadata_updated = 0
         for game_id, entry in games_payload.items():
@@ -472,6 +474,82 @@ def resync_custom_data(
                     f"{rule.get('name', display_id)} source #{details_id} is already absent"
                 )
 
+        conn.execute("UPDATE games SET application_groups = '[]'")
+        merged_aliases = {
+            int(rule.get("baseId")): int(rule.get("id"))
+            for rule in merge_rules
+            if str(rule.get("baseId", "")).isdigit() and str(rule.get("id", "")).isdigit()
+        }
+        all_rows = list(conn.execute("SELECT * FROM games"))
+        rows_by_id: Dict[int, List[sqlite3.Row]] = {}
+        for row in all_rows:
+            rows_by_id.setdefault(row["id"], []).append(row)
+
+        group_members: Dict[Tuple[str, str], List[int]] = {}
+        group_representatives: Dict[Tuple[str, str], str] = {}
+        group_representative_collections: Dict[Tuple[str, str], int] = {}
+        for rule in custom.get("application_groups", []) if isinstance(custom.get("application_groups"), list) else []:
+            game_id = int(rule.get("id", 0) or 0)
+            game_id = merged_aliases.get(game_id, game_id)
+            collection_id = int(rule.get("collectionId", 0) or 0)
+            group_name = str(rule.get("group", "")).strip()
+            relationship = str(rule.get("relationship", "family")).strip().lower()
+            if relationship not in {"system", "family", "sequel", "series"}:
+                relationship = "family"
+            if game_id and group_name:
+                candidates = rows_by_id.get(game_id, [])
+                exact_name = str(rule.get("name", "")).strip().casefold()
+                row = next(
+                    (
+                        candidate for candidate in candidates
+                        if (not collection_id or candidate["collection_id"] == collection_id)
+                        and (not exact_name or str(candidate["name"]).casefold() == exact_name)
+                    ),
+                    candidates[0] if candidates else None,
+                )
+                if not row:
+                    continue
+                member_id = int(row["collection_id"] or row["id"])
+                group_key = (group_name, relationship)
+                group_members.setdefault(group_key, []).append(member_id)
+                if rule.get("representative") is True:
+                    group_representatives[group_key] = str(row["name"]).casefold()
+                    group_representative_collections[group_key] = member_id
+
+        rows_by_collection_id = {
+            int(row["collection_id"] or row["id"]): row
+            for row in all_rows
+        }
+        for member_collection_id, row in rows_by_collection_id.items():
+            groups = []
+            for (group_name, relationship), member_ids in group_members.items():
+                unique_ids = list(dict.fromkeys(member_ids))
+                if member_collection_id not in unique_ids:
+                    continue
+                members = [
+                    _database_relationship_snapshot(rows_by_collection_id[member_id])
+                    for member_id in unique_ids
+                    if member_id != member_collection_id and member_id in rows_by_collection_id
+                ]
+                groups.append({
+                    "name": group_name,
+                    "relationship": relationship,
+                    "representativeName": group_representatives.get(
+                        (group_name, relationship),
+                        str(rows_by_collection_id[unique_ids[0]]["name"]).casefold(),
+                    ),
+                    "representativeCollectionId": group_representative_collections.get(
+                        (group_name, relationship),
+                        unique_ids[0],
+                    ),
+                    "members": members,
+                })
+            conn.execute(
+                "UPDATE games SET application_groups = ? WHERE collection_id = ?",
+                (json.dumps(groups), row["collection_id"]),
+            )
+        application_group_memberships = sum(len(ids) for ids in group_members.values())
+
         conn.execute("DELETE FROM games_fts")
         conn.execute("""
             INSERT INTO games_fts (
@@ -503,6 +581,7 @@ def resync_custom_data(
             "metadata_updated": metadata_updated,
             "editions_merged": merged,
             "source_editions_hidden": hidden,
+            "application_group_memberships": application_group_memberships,
             "warnings": warnings,
         },
     }

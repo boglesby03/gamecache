@@ -290,6 +290,15 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    database update. To apply edits without a full BGG sync, save the JSON files
    and click **Resync Custom Data** in the Custom Overrides page.
 
+   `application_groups` describes related games without merging or hiding any
+   records. Add every member with the same `group` value and choose a
+   `relationship`: `system` for interoperable games, `family` for closely related
+   games, or `sequel`/`series` for historical or lineage relationships. System
+   groups collapse to one representative tile on the main grid and expand
+   in-place with the labeled button on that tile. Each representative is marked
+   **Game Group**, so groups can be expanded independently. Family and
+   historical groups remain individual records.
+
 8. **(Optional) Discover rulebook URLs**:
    ```bash
    python scripts/discover_rulebooks.py --only-missing
