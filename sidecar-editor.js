@@ -77,6 +77,7 @@
     gamesTabPanel: document.getElementById("games-tab-panel"),
     overridesTabPanel: document.getElementById("overrides-tab-panel"),
     reloadOverrides: document.getElementById("reload-overrides"),
+    resyncCustomData: document.getElementById("resync-custom-data"),
     saveOverrides: document.getElementById("save-overrides"),
     downloadOverrides: document.getElementById("download-overrides"),
     overridesStatus: document.getElementById("overrides-status"),
@@ -1977,6 +1978,36 @@
       return;
     }
 
+    async function resyncCustomData() {
+      if (state.dirty || state.overridesDirty) {
+        setOverridesStatus("Save your JSON changes before resyncing custom data.", "error");
+        return;
+      }
+      els.resyncCustomData.disabled = true;
+      setOverridesStatus("Resyncing custom data into gamecache.sqlite...", "success");
+      try {
+        const response = await fetch("/api/resync-custom-data", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: "{}",
+        });
+        const payload = await response.json();
+        if (!response.ok || !payload.ok) {
+          throw new Error(payload.error || `HTTP ${response.status}`);
+        }
+        const summary = payload.summary || {};
+        const warningCount = Array.isArray(summary.warnings) ? summary.warnings.length : 0;
+        setOverridesStatus(
+          `Custom data synced: ${summary.metadata_updated || 0} metadata records, ${summary.editions_merged || 0} editions merged${warningCount ? ` (${warningCount} already-synced)` : ""}.`,
+          "success"
+        );
+      } catch (error) {
+        setOverridesStatus(`Could not resync custom data: ${error.message}`, "error");
+      } finally {
+        els.resyncCustomData.disabled = false;
+      }
+    }
+
     try {
       if (!state.overridesHandle) {
         state.overridesHandle = await window.showSaveFilePicker({
@@ -2823,6 +2854,7 @@ ${entries.join(",\n")}
     els.gamesTab.addEventListener("click", () => setEditorTab("games"));
     els.overridesTab.addEventListener("click", () => setEditorTab("overrides"));
     els.reloadOverrides.addEventListener("click", loadOverrides);
+    els.resyncCustomData.addEventListener("click", resyncCustomData);
     els.saveOverrides.addEventListener("click", saveOverrides);
     els.downloadOverrides.addEventListener("click", downloadOverrides);
     els.overridesEditor.addEventListener("click", onOverridesEditorClick);
