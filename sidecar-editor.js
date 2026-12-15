@@ -1978,36 +1978,6 @@
       return;
     }
 
-    async function resyncCustomData() {
-      if (state.dirty || state.overridesDirty) {
-        setOverridesStatus("Save your JSON changes before resyncing custom data.", "error");
-        return;
-      }
-      els.resyncCustomData.disabled = true;
-      setOverridesStatus("Resyncing custom data into gamecache.sqlite...", "success");
-      try {
-        const response = await fetch("/api/resync-custom-data", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: "{}",
-        });
-        const payload = await response.json();
-        if (!response.ok || !payload.ok) {
-          throw new Error(payload.error || `HTTP ${response.status}`);
-        }
-        const summary = payload.summary || {};
-        const warningCount = Array.isArray(summary.warnings) ? summary.warnings.length : 0;
-        setOverridesStatus(
-          `Custom data synced: ${summary.metadata_updated || 0} metadata records, ${summary.editions_merged || 0} editions merged${warningCount ? ` (${warningCount} already-synced)` : ""}.`,
-          "success"
-        );
-      } catch (error) {
-        setOverridesStatus(`Could not resync custom data: ${error.message}`, "error");
-      } finally {
-        els.resyncCustomData.disabled = false;
-      }
-    }
-
     try {
       if (!state.overridesHandle) {
         state.overridesHandle = await window.showSaveFilePicker({
@@ -2026,12 +1996,45 @@
     }
   }
 
+  async function resyncCustomData() {
+    if (state.dirty || state.overridesDirty) {
+      setOverridesStatus("Save your JSON changes before resyncing custom data.", "error");
+      return;
+    }
+    els.resyncCustomData.disabled = true;
+    setOverridesStatus("Resyncing custom data into gamecache.sqlite...", "success");
+    try {
+      const response = await fetch("/api/resync-custom-data", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: "{}",
+      });
+      const payload = await response.json();
+      if (!response.ok || !payload.ok) {
+        throw new Error(payload.error || `HTTP ${response.status}`);
+      }
+      const summary = payload.summary || {};
+      const warningCount = Array.isArray(summary.warnings) ? summary.warnings.length : 0;
+      setOverridesStatus(
+        `Custom data synced: ${summary.metadata_updated || 0} metadata records, ${summary.editions_merged || 0} editions merged${warningCount ? ` (${warningCount} already-synced)` : ""}.`,
+        "success"
+      );
+    } catch (error) {
+      setOverridesStatus(`Could not resync custom data: ${error.message}`, "error");
+    } finally {
+      els.resyncCustomData.disabled = false;
+    }
+  }
+
   function setEditorTab(tab) {
     const overridesActive = tab === "overrides";
     els.gamesTab.classList.toggle("active", !overridesActive);
     els.overridesTab.classList.toggle("active", overridesActive);
     els.gamesTabPanel.classList.toggle("hidden", overridesActive);
     els.overridesTabPanel.classList.toggle("hidden", !overridesActive);
+    if (overridesActive && Object.keys(state.overrideData).length > 0) {
+      renderOverridesEditor();
+    }
   }
 
   function onOverridesEditorClick(event) {
@@ -2875,11 +2878,12 @@ ${entries.join(",\n")}
     renderGameList();
     setForceSearchBusy(false);
     refreshForceSearchAvailability();
-    await Promise.all([
-      loadFromDefaultFile({ silent: true }),
-      loadOverrides(),
-      loadCoverArtIndexFromSqlite(),
-    ]);
+    await loadFromDefaultFile({ silent: true });
+    await loadOverrides();
+    if (Object.keys(state.overrideData).length > 0) {
+      renderOverridesEditor();
+    }
+    loadCoverArtIndexFromSqlite();
   }
 
   init();
