@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import copy
+import gzip
 import json
 import sqlite3
 import sys
@@ -43,6 +44,7 @@ from scripts.sync_game_sidecar import (
     normalize_tabletop_simulator_official_dlc_urls,
 )
 DEFAULT_SIDECAR = ROOT_DIR / "data" / "game_metadata_overrides.json"
+DEFAULT_CUSTOM_OVERRIDES = ROOT_DIR / "data" / "custom_overrides.json"
 DEFAULT_DB = ROOT_DIR / "gamecache.sqlite"
 
 
@@ -218,6 +220,148 @@ def force_search_game(
         },
     }
 
+def _merge_json_relationships(primary_raw: Any, secondary_raw: Any, excluded_ids: Set[Any] = None) -> str:
+    primary = json.loads(primary_raw or "[]")
+    secondary = json.loads(secondary_raw or "[]")
+    primary = primary if isinstance(primary, list) else []
+    secondary = secondary if isinstance(secondary, list) else []
+    excluded_ids = excluded_ids or set()
+    merged = []
+    seen: Set[Any] = set()
+    for item in primary + secondary:
+        item_id = item.get("id") if isinstance(item, dict) else None
+        key = item_id if item_id is not None else repr(item)
+        if item_id in excluded_ids or key in seen:
+            continue
+        seen.add(key)
+        merged.append(item)
+    return json.dumps(merged)
+
+def resync_custom_data(
+    sidecar_path: Path = DEFAULT_SIDECAR,
+    custom_path: Path = DEFAULT_CUSTOM_OVERRIDES,
+    db_path: Path = DEFAULT_DB,
+) -> Dict[str, Any]:
+    if not db_path.exists():
+        raise ValueError(f"Database not found: {db_path}")
+
+    with sidecar_path.open("r", encoding="utf-8") as source:
+        payload = json.load(source)
+    games_payload = payload.get("games", {}) if isinstance(payload, dict) else {}
+    with custom_path.open("r", encoding="utf-8") as source:
+        custom = json.load(source)
+    merge_rules = custom.get("merged_games", []) if isinstance(custom, dict) else []
+
+    from scripts.gamecache.sqlite_indexer import SqliteIndexer
+    from scripts.gamecache import sqlite_indexer
+
+    indexer = SqliteIndexer.__new__(SqliteIndexer)
+    previous_custom = sqlite_indexer.CUSTOM_OVERRIDES
+    sqlite_indexer.CUSTOM_OVERRIDES = custom
+    try:
+        merged_sidecar = indexer._load_digital_versions(str(sidecar_path))
+    finally:
+        sqlite_indexer.CUSTOM_OVERRIDES = previous_custom
+    conn = sqlite3.connect(str(db_path))
+    conn.row_factory = sqlite3.Row
+    try:
+        columns = {row[1] for row in conn.execute("PRAGMA table_info(games)")}
+        if "short_description" not in columns:
+            conn.execute("ALTER TABLE games ADD COLUMN short_description TEXT DEFAULT ''")
+
+        metadata_updated = 0
+        for game_id, entry in games_payload.items():
+            normalized = indexer._normalize_digital_entry(
+                merged_sidecar.get(str(game_id), entry),
+                str(entry.get("name", "")),
+            )
+            cursor = conn.execute(
+                "UPDATE games SET digital_versions = ?, short_description = ? WHERE id = ?",
+                (
+                    json.dumps(normalized),
+                    normalized.get("short_description", ""),
+                    int(game_id),
+                ),
+            )
+            metadata_updated += cursor.rowcount
+
+        merged = 0
+        hidden = 0
+        warnings: List[str] = []
+        for rule in merge_rules:
+            display_id = int(rule.get("id", 0))
+            details_id = int(rule.get("baseId", 0))
+            display = conn.execute("SELECT * FROM games WHERE id = ?", (display_id,)).fetchone()
+            details = conn.execute("SELECT * FROM games WHERE id = ?", (details_id,)).fetchone()
+            if not display:
+                continue
+            if details:
+                update_fields = (
+                    "description", "categories", "mechanics", "players", "weight",
+                    "playing_time", "min_age", "rank", "weightRating", "other_ranks",
+                    "usersrated", "numowned", "rating", "average", "suggested_age",
+                    "year", "artists", "designers", "publishers", "families",
+                    "reimplements", "reimplementedby", "integrates", "contained",
+                )
+                values = {field: details[field] for field in update_fields}
+                contained = json.loads(details["contained"] or "[]")
+                contained_ids = {
+                    item.get("id")
+                    for item in contained
+                    if isinstance(item, dict) and item.get("inbound") is True
+                }
+                for field in ("expansions", "po_exp", "wl_exp", "accessories", "po_acc", "wl_acc"):
+                    values[field] = _merge_json_relationships(
+                        display[field], details[field], contained_ids
+                    )
+                assignments = ", ".join(f"{field} = ?" for field in values)
+                conn.execute(
+                    f"UPDATE games SET {assignments} WHERE id = ?",
+                    (*values.values(), display_id),
+                )
+                merged += 1
+                conn.execute("DELETE FROM games WHERE id = ?", (details_id,))
+                hidden += 1
+            elif not conn.execute("SELECT 1 FROM games WHERE id = ?", (details_id,)).fetchone():
+                warnings.append(
+                    f"{rule.get('name', display_id)} source #{details_id} is already absent"
+                )
+
+        conn.execute("DELETE FROM games_fts")
+        conn.execute("""
+            INSERT INTO games_fts (
+                collection_id, id, name, description, categories, mechanics, tags, expansions,
+                alternate_names, comment, wishlist_comment, artists, designers, publishers, year,
+                accessories, families, reimplements, reimplementedby, integrates, wl_exp, wl_acc,
+                po_exp, po_acc, contained, other_ranks, version_name
+            )
+            SELECT collection_id, id, name, description, categories, mechanics, tags, expansions,
+                   alternate_names, comment, wishlist_comment, artists, designers, publishers, year,
+                   accessories, families, reimplements, reimplementedby, integrates, wl_exp, wl_acc,
+                   po_exp, po_acc, contained, other_ranks, version_name
+            FROM games
+        """)
+        conn.commit()
+        conn.execute("PRAGMA wal_checkpoint(FULL)")
+    finally:
+        conn.close()
+
+    compressed_path = Path(f"{db_path}.gz")
+    temp_path = compressed_path.with_suffix(f"{compressed_path.suffix}.tmp")
+    with db_path.open("rb") as source, gzip.open(temp_path, "wb") as target:
+        target.write(source.read())
+    temp_path.replace(compressed_path)
+
+    return {
+        "ok": True,
+        "summary": {
+            "metadata_updated": metadata_updated,
+            "editions_merged": merged,
+            "source_editions_hidden": hidden,
+            "warnings": warnings,
+        },
+    }
+
 
 class SidecarEditorHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args: Any, **kwargs: Any) -> None:
@@ -240,6 +384,18 @@ class SidecarEditorHandler(SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_POST(self) -> None:
+        if self.path == "/api/resync-custom-data":
+            try:
+                result = resync_custom_data()
+            except (OSError, json.JSONDecodeError, sqlite3.Error, ValueError) as exc:
+                self._send_json(
+                    {"ok": False, "error": str(exc)},
+                    status=HTTPStatus.INTERNAL_SERVER_ERROR,
+                )
+                return
+            self._send_json(result, status=HTTPStatus.OK)
+            return
+
         if self.path != "/api/force-digital-search":
             self._send_json({"ok": False, "error": "Not found"}, status=HTTPStatus.NOT_FOUND)
             return

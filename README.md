@@ -287,7 +287,8 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    entry; the displayed edition uses `id` and the details source uses `baseId`.
    Merged relationships are deduplicated, with contained items taking priority
    over expansions. The overrides are applied by the indexer on the next
-   database update.
+   database update. To apply edits without a full BGG sync, save the JSON files
+   and click **Resync Custom Data** in the Custom Overrides page.
 
 8. **(Optional) Discover rulebook URLs**:
    ```bash
