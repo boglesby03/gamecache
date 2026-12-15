@@ -499,6 +499,48 @@ body.game-details-modal-open {
     line-height: 1.45;
 }
 
+.merged-editions-list {
+    display: grid;
+    gap: 10px;
+}
+
+.merged-edition-card {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.merged-edition-card h3 {
+    margin: 0;
+    font-size: 12px;
+}
+
+.merged-edition-role {
+    margin: 2px 0 7px;
+    color: #666;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.merged-edition-description {
+    margin: 0 0 7px;
+    color: #555;
+    line-height: 1.45;
+}
+
+.merged-edition-facts,
+.merged-edition-ranks {
+    color: #555;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.merged-edition-ranks {
+    margin-top: 3px;
+}
+
 .tags-section {
     padding: 10px 15px;
     border-bottom: 1px solid #e0e0e0;

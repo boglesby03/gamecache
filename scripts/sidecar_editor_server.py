@@ -268,6 +268,8 @@ def resync_custom_data(
         columns = {row[1] for row in conn.execute("PRAGMA table_info(games)")}
         if "short_description" not in columns:
             conn.execute("ALTER TABLE games ADD COLUMN short_description TEXT DEFAULT ''")
+        if "merged_editions" not in columns:
+            conn.execute("ALTER TABLE games ADD COLUMN merged_editions TEXT DEFAULT '[]'")
 
         metadata_updated = 0
         for game_id, entry in games_payload.items():
@@ -296,6 +298,24 @@ def resync_custom_data(
             if not display:
                 continue
             if details:
+                snapshot_fields = (
+                    "description", "year", "weight", "weightRating",
+                    "rating", "usersrated", "average", "rank", "other_ranks",
+                    "playing_time", "min_age", "players",
+                )
+                snapshots = []
+                for role, row in (("Displayed edition", display), ("Details source", details)):
+                    snapshot = {"role": role, "id": row["id"], "name": row["name"]}
+                    for field in snapshot_fields:
+                        value = row[field]
+                        if field in {"players", "other_ranks"}:
+                            parsed = json.loads(value or "[]")
+                            if parsed:
+                                snapshot[field] = parsed
+                        elif value not in (None, "", 0, -1):
+                            snapshot[field] = value
+                    snapshots.append(snapshot)
+
                 update_fields = (
                     "description", "categories", "mechanics", "players", "weight",
                     "playing_time", "min_age", "rank", "weightRating", "other_ranks",
@@ -314,6 +334,7 @@ def resync_custom_data(
                     values[field] = _merge_json_relationships(
                         display[field], details[field], contained_ids
                     )
+                values["merged_editions"] = json.dumps(snapshots)
                 assignments = ", ".join(f"{field} = ?" for field in values)
                 conn.execute(
                     f"UPDATE games SET {assignments} WHERE id = ?",

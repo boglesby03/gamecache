@@ -444,6 +444,24 @@ def apply_merged_game_rules(games):
 
         details = detail_games[0]
         for display in display_games:
+            snapshots = []
+            for role, edition in (("Displayed edition", display), ("Details source", details)):
+                snapshot = {
+                    "role": role,
+                    "id": edition.id,
+                    "name": edition.name,
+                }
+                for field in (
+                    "description", "year", "weight", "weightRating",
+                    "rating", "usersrated", "average", "rank", "other_ranks",
+                    "playing_time", "min_age", "players",
+                ):
+                    value = getattr(edition, field, None)
+                    if value not in (None, "", [], -1):
+                        snapshot[field] = _json_safe_value(value)
+                snapshots.append(snapshot)
+            display.merged_editions = snapshots
+
             for field in detail_fields:
                 if hasattr(details, field):
                     setattr(display, field, getattr(details, field))

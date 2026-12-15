@@ -830,6 +830,7 @@ function ftsSearch(query) {
 function loadAllGames() {
   let hasDigitalVersionsColumn = false;
   let hasShortDescriptionColumn = false;
+  let hasMergedEditionsColumn = false;
   const schemaStmt = db.prepare(`PRAGMA table_info(games)`);
   while (schemaStmt.step()) {
     const col = schemaStmt.getAsObject();
@@ -837,6 +838,7 @@ function loadAllGames() {
       hasDigitalVersionsColumn = true;
     }
     if (col.name === 'short_description') hasShortDescriptionColumn = true;
+    if (col.name === 'merged_editions') hasMergedEditionsColumn = true;
   }
   schemaStmt.free();
 
@@ -846,6 +848,9 @@ function loadAllGames() {
   const shortDescriptionColumnSelect = hasShortDescriptionColumn
     ? 'short_description'
     : "'' as short_description";
+  const mergedEditionsColumnSelect = hasMergedEditionsColumn
+    ? 'merged_editions'
+    : "'[]' as merged_editions";
 
   const stmt = db.prepare(`
     SELECT id, name, description, categories, mechanics, players, weight,
@@ -854,7 +859,7 @@ function loadAllGames() {
            publishers, designers, artists, year, wishlist_priority, accessories, po_exp, po_acc, wl_exp, wl_acc,
            alternate_names, comment, wishlist_comment, families, reimplements, reimplementedby, integrates, contained,
            weightRating, other_ranks, average, suggested_age, first_played, last_played, version_name, version_year,
-           rulebook_urls, ${digitalColumnSelect}, ${shortDescriptionColumnSelect}
+           rulebook_urls, ${digitalColumnSelect}, ${shortDescriptionColumnSelect}, ${mergedEditionsColumnSelect}
     FROM games
     ORDER BY name
   `);
@@ -889,6 +894,7 @@ function loadAllGames() {
       row.other_ranks = JSON.parse(row.other_ranks, '[]');
       row.rulebook_urls = JSON.parse(row.rulebook_urls || '[]');
       row.digital_versions = JSON.parse(row.digital_versions || '{}');
+      row.merged_editions = JSON.parse(row.merged_editions || '[]');
     } catch (e) {
       console.warn('Error parsing JSON for game:', row.id, e);
     }
@@ -3882,6 +3888,15 @@ function renderGameCard(game) {
   const template = document.getElementById('game-card-template');
   const clone = template.content.cloneNode(true);
   const card = clone.querySelector('.game-card');
+  const mergedEditions = Array.isArray(game.merged_editions) ? game.merged_editions : [];
+
+  function mergedHoverContent(field, formatter = (value) => value) {
+    if (mergedEditions.length < 2) return '';
+    const lines = mergedEditions
+      .filter((edition) => edition[field] !== undefined && edition[field] !== null && edition[field] !== '')
+      .map((edition) => `<strong>${escapeHtmlChars(edition.name || edition.role)}:</strong> ${formatter(edition[field], edition)}`);
+    return lines.join('<br>');
+  }
 
   // Apply background color based on game status
   if (game.tags.includes("preordered")) {
@@ -3949,6 +3964,8 @@ function renderGameCard(game) {
   if (game.playing_time) {
     playingTimeStat.style.display = 'flex';
     clone.querySelector('.playing-time-value').textContent = game.playing_time;
+    const hoverText = mergedHoverContent('playing_time');
+    if (hoverText) createHoverTooltip(playingTimeStat, hoverText, 4);
   }
 
   const playersStat = clone.querySelector('.players-stat');
@@ -3960,7 +3977,10 @@ function renderGameCard(game) {
     playersValue.textContent = formatPlayerCountShort(game.players);
 
     // Add hover tooltip for players stats using helper function
-    createHoverTooltip(playersStat, formatPlayerCount(game.players), 4);
+    const mergedPlayers = mergedHoverContent('players', (players) => (
+      Array.isArray(players) ? escapeHtmlChars(players.map((player) => player[0]).join(', ')) : escapeHtmlChars(players)
+    ));
+    createHoverTooltip(playersStat, mergedPlayers || formatPlayerCount(game.players), 4);
   }
 
   const complexityStat = clone.querySelector('.complexity-stat');
@@ -3969,7 +3989,8 @@ function renderGameCard(game) {
     clone.querySelector('.complexity-gauge-container').innerHTML = renderComplexityGauge(game.weight);
     clone.querySelector('.complexity-name').textContent = getComplexityName(game.weight);
 
-    createHoverTooltip(complexityStat, game.weight.toFixed(2), 4);
+    const mergedWeight = mergedHoverContent('weight', (value) => Number(value).toFixed(2));
+    createHoverTooltip(complexityStat, mergedWeight || game.weight.toFixed(2), 4);
   }
 
   const minAgeStat = clone.querySelector('.min-age-stat');
@@ -3982,7 +4003,10 @@ function renderGameCard(game) {
       hoverText = "No Community Suggested Age";
     }
 
-    createHoverTooltip(minAgeStat, hoverText, 4);
+    const mergedAge = mergedHoverContent('min_age', (value, edition) => (
+      `${value}+${edition.suggested_age ? ` (community ${Math.floor(edition.suggested_age)}+)` : ''}`
+    ));
+    createHoverTooltip(minAgeStat, mergedAge || hoverText, 4);
   }
 
   const publisherStat = clone.querySelector('.publisher-stat');
@@ -4011,8 +4035,11 @@ function renderGameCard(game) {
     yearStat.style.display = 'flex';
     clone.querySelector('.year-value').textContent = game.year;
 
-    if (game.version_year) {
+    if (game.version_year || mergedEditions.length > 1) {
       let hoverText = `<strong>Version:</strong> ${game.version_year}`
+      if (mergedEditions.length > 1) {
+        hoverText = mergedHoverContent('year');
+      }
 
       createHoverTooltip(yearStat, hoverText, 4);
     }
@@ -4039,6 +4066,47 @@ function renderGameCard(game) {
   const teaserText = clone.querySelector('.teaser-text');
   teaserText.setAttribute('data-full-text', escapeHtml(game.description || ''));
   teaserText.innerHTML = game.description ? getTeaserText(game.description, true) : 'No description available.';
+
+  const mergedSection = clone.querySelector('.merged-editions-section');
+  const mergedList = clone.querySelector('.merged-editions-list');
+  if (mergedSection && mergedList && mergedEditions.length > 1) {
+    mergedSection.style.display = 'block';
+    mergedEditions.forEach((edition) => {
+      const card = createElement('section', { className: 'merged-edition-card' });
+      const heading = createElement('h3', {}, edition.name || edition.role || `BGG #${edition.id}`);
+      const role = createElement('div', { className: 'merged-edition-role' }, edition.role || '');
+      card.appendChild(heading);
+      card.appendChild(role);
+
+      if (edition.description) {
+        const description = createElement('p', { className: 'merged-edition-description' }, String(edition.description));
+        card.appendChild(description);
+      }
+
+      const facts = [];
+      if (edition.year) facts.push(`Year: ${edition.year}`);
+      if (edition.playing_time) facts.push(`Playing time: ${edition.playing_time}`);
+      if (edition.min_age) facts.push(`Minimum age: ${edition.min_age}`);
+      if (edition.players && edition.players.length) {
+        facts.push(`Players: ${edition.players.map((player) => player[0]).join(', ')}`);
+      }
+      if (edition.weight) facts.push(`Complexity: ${Number(edition.weight).toFixed(2)}`);
+      if (edition.rating) facts.push(`Rating: ${Number(edition.rating).toFixed(2)}${edition.usersrated ? ` (${edition.usersrated} ratings)` : ''}`);
+      if (edition.average && edition.average !== edition.rating) facts.push(`Average: ${Number(edition.average).toFixed(2)}`);
+      if (edition.rank) facts.push(`Rank: ${edition.rank}`);
+
+      if (facts.length) {
+        card.appendChild(createElement('div', { className: 'merged-edition-facts' }, facts.join(' • ')));
+      }
+      if (Array.isArray(edition.other_ranks) && edition.other_ranks.length) {
+        const ranks = edition.other_ranks
+          .map((rank) => `${rank.friendlyname || rank.name || 'Rank'}: ${rank.value}`)
+          .join(' • ');
+        card.appendChild(createElement('div', { className: 'merged-edition-ranks' }, ranks));
+      }
+      mergedList.appendChild(card);
+    });
+  }
 
   // Set mechanic chips
   const mechanicContainer = clone.querySelector('.mechanic-chips-container');
@@ -4158,10 +4226,14 @@ function renderGameCard(game) {
     ratingSection.style.display = 'flex';
     clone.querySelector('.rating-gauge-container').innerHTML = renderRatingGauge(game.rating);
 
+    const mergedRatings = mergedHoverContent('rating', (value, edition) => (
+      `${Number(value).toFixed(2)}${edition.usersrated ? ` (${edition.usersrated} ratings)` : ''}${edition.average && edition.average !== value ? ` • average ${Number(edition.average).toFixed(2)}` : ''}`
+    ));
     createHoverTooltip(
       ratingSection,
-      `<strong>Total Users Rated:</strong> ${game.usersrated} users`,
-      4);
+      mergedRatings || `<strong>Total Users Rated:</strong> ${game.usersrated} users`,
+      4
+    );
   }
 
   // Set rank
@@ -4170,11 +4242,19 @@ function renderGameCard(game) {
   if (game.rank) {
     clone.querySelector('.rank-value').textContent = game.rank;
 
-    let hoverText = ""
-    if (game.other_ranks && game.other_ranks.length > 0) {
-      let rankList = game.other_ranks.map(p => `<li>${p.friendlyname}: ${p.value}</li>`).join("");
-      hoverText = `<strong>Other Ranks:</strong><ul>${rankList}</ul>`;
-
+    let hoverText = mergedHoverContent('rank');
+    mergedEditions.forEach((edition) => {
+    if (!Array.isArray(edition.other_ranks) || edition.other_ranks.length === 0) return;
+    const rankList = edition.other_ranks
+      .map((rank) => `<li>${escapeHtmlChars(rank.friendlyname || rank.name || 'Rank')}: ${rank.value}</li>`)
+      .join('');
+    hoverText += `${hoverText ? '<br>' : ''}<strong>${escapeHtmlChars(edition.name || edition.role)} Other Ranks:</strong><ul>${rankList}</ul>`;
+    });
+    if (!mergedEditions.length && game.other_ranks && game.other_ranks.length > 0) {
+    let rankList = game.other_ranks.map(p => `<li>${p.friendlyname}: ${p.value}</li>`).join("");
+    hoverText += `<strong>Other Ranks:</strong><ul>${rankList}</ul>`;
+    }
+    if (hoverText) {
       createHoverTooltip(rankSection, hoverText, 4);
     }
   } else {

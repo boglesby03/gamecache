@@ -591,4 +591,5 @@ class BoardGame:
             "first_played": self.firstplayed,
             "last_played": self.lastplayed,
             "promo": self.promo,
+            "merged_editions": getattr(self, "merged_editions", []),
         }
