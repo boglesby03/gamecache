@@ -129,7 +129,7 @@
   ],
   "merged_games": [
     {
-      "id": 255262,
+      "id": 440147,
       "name": "Agricola: Special Edition",
       "baseId": 31260,
       "baseName": "Agricola"
@@ -138,7 +138,8 @@
       "id": 326355,
       "name": "Alhambra: Premium Big Box",
       "baseId": 6249,
-      "baseName": "Alhambra"
+      "baseName": "Alhambra",
+      "containsOriginal": true
     },
     {
       "id": 174610,

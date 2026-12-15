@@ -237,6 +237,27 @@ def _merge_json_relationships(primary_raw: Any, secondary_raw: Any, excluded_ids
         merged.append(item)
     return json.dumps(merged)
 
+def _database_relationship_snapshot(row: sqlite3.Row) -> Dict[str, Any]:
+    snapshot = {
+        "id": row["id"],
+        "name": row["name"],
+        "inbound": True,
+    }
+    for field in (
+        "image", "thumbnail", "rating", "average", "year", "rank",
+        "usersrated", "numowned", "tags", "wishlist_priority",
+        "collection_id", "version_name", "version_year",
+    ):
+        value = row[field]
+        if field == "tags":
+            try:
+                value = json.loads(value or "[]")
+            except json.JSONDecodeError:
+                continue
+        if value not in (None, "", [], -1):
+            snapshot["wishlist" if field == "wishlist_priority" else field] = value
+    return snapshot
+
 def resync_custom_data(
     sidecar_path: Path = DEFAULT_SIDECAR,
     custom_path: Path = DEFAULT_CUSTOM_OVERRIDES,
@@ -298,17 +319,27 @@ def resync_custom_data(
             if not display:
                 continue
             if details:
+                merged_contained = _merge_json_relationships(
+                    display["contained"], details["contained"]
+                )
+                source_is_contained = rule.get("containsOriginal") is True or any(
+                    item.get("id") == details_id
+                    for item in json.loads(merged_contained)
+                    if isinstance(item, dict) and item.get("inbound") is True
+                )
                 snapshot_fields = (
                     "description", "year", "weight", "weightRating",
                     "rating", "usersrated", "average", "rank", "other_ranks",
-                    "playing_time", "min_age", "players",
+                    "playing_time", "min_age", "players", "numowned",
+                    "image", "thumbnail", "tags", "wishlist_priority",
+                    "collection_id", "version_name", "version_year",
                 )
                 snapshots = []
                 for role, row in (("Displayed edition", display), ("Details source", details)):
                     snapshot = {"role": role, "id": row["id"], "name": row["name"]}
                     for field in snapshot_fields:
                         value = row[field]
-                        if field in {"players", "other_ranks"}:
+                        if field in {"players", "other_ranks", "tags"}:
                             parsed = json.loads(value or "[]")
                             if parsed:
                                 snapshot[field] = parsed
@@ -323,7 +354,15 @@ def resync_custom_data(
                     "year", "artists", "designers", "publishers", "families",
                     "reimplements", "reimplementedby", "integrates", "contained",
                 )
-                values = {field: details[field] for field in update_fields}
+                values = {}
+                for field in update_fields:
+                    display_value = display[field]
+                    details_value = details[field]
+                    if field in {"categories", "mechanics", "players", "artists", "designers", "publishers", "families", "reimplements", "reimplementedby", "integrates", "contained", "other_ranks"}:
+                        has_value = bool(json.loads(display_value or "[]"))
+                    else:
+                        has_value = display_value not in (None, "", 0, -1)
+                    values[field] = display_value if has_value else details_value
                 contained = json.loads(details["contained"] or "[]")
                 contained_ids = {
                     item.get("id")
@@ -333,6 +372,22 @@ def resync_custom_data(
                 for field in ("expansions", "po_exp", "wl_exp", "accessories", "po_acc", "wl_acc"):
                     values[field] = _merge_json_relationships(
                         display[field], details[field], contained_ids
+                    )
+                for field in ("reimplements", "reimplementedby", "integrates", "contained"):
+                    values[field] = _merge_json_relationships(
+                        display[field],
+                        details[field],
+                        {display_id} if field == "contained" else {display_id, details_id},
+                    )
+                if not source_is_contained:
+                    values["reimplements"] = _merge_json_relationships(
+                        json.dumps([_database_relationship_snapshot(details)]),
+                        values["reimplements"],
+                    )
+                if rule.get("containsOriginal") is True:
+                    values["contained"] = _merge_json_relationships(
+                        json.dumps([_database_relationship_snapshot(details)]),
+                        values["contained"],
                     )
                 values["merged_editions"] = json.dumps(snapshots)
                 assignments = ", ".join(f"{field} = ?" for field in values)
@@ -344,6 +399,75 @@ def resync_custom_data(
                 conn.execute("DELETE FROM games WHERE id = ?", (details_id,))
                 hidden += 1
             elif not conn.execute("SELECT 1 FROM games WHERE id = ?", (details_id,)).fetchone():
+                merged_values = {}
+                excluded_ids = {display_id, details_id}
+                for field in ("reimplements", "reimplementedby", "integrates", "contained"):
+                    merged_values[field] = _merge_json_relationships(
+                        display[field],
+                        "[]",
+                        {display_id} if field == "contained" else excluded_ids,
+                    )
+                source_snapshots = json.loads(display["merged_editions"] or "[]")
+                source_snapshot = next(
+                    (item for item in source_snapshots if item.get("id") == details_id),
+                    None,
+                )
+                source_is_contained = rule.get("containsOriginal") is True or any(
+                    item.get("id") == details_id
+                    for item in json.loads(merged_values["contained"])
+                    if isinstance(item, dict) and item.get("inbound") is True
+                )
+                if not source_is_contained:
+                    merged_values["reimplements"] = _merge_json_relationships(
+                        json.dumps([{
+                            "id": details_id,
+                            "name": (
+                                source_snapshot.get("name")
+                                if source_snapshot
+                                else rule.get("baseName", "")
+                            ),
+                            "inbound": True,
+                            "rating": source_snapshot.get("rating") if source_snapshot else None,
+                            "average": source_snapshot.get("average") if source_snapshot else None,
+                            "rank": source_snapshot.get("rank") if source_snapshot else None,
+                            "usersrated": source_snapshot.get("usersrated") if source_snapshot else None,
+                            "numowned": source_snapshot.get("numowned") if source_snapshot else None,
+                            "image": source_snapshot.get("image") if source_snapshot else None,
+                            "thumbnail": source_snapshot.get("thumbnail") if source_snapshot else None,
+                            "year": source_snapshot.get("year") if source_snapshot else None,
+                            "tags": source_snapshot.get("tags") if source_snapshot else [],
+                            "wishlist": source_snapshot.get("wishlist") if source_snapshot else "",
+                        }]),
+                        merged_values["reimplements"],
+                    )
+                if rule.get("containsOriginal") is True:
+                    merged_values["contained"] = _merge_json_relationships(
+                        json.dumps([{
+                            "id": details_id,
+                            "name": (
+                                source_snapshot.get("name")
+                                if source_snapshot
+                                else rule.get("baseName", "")
+                            ),
+                            "inbound": True,
+                            "rating": source_snapshot.get("rating") if source_snapshot else None,
+                            "image": source_snapshot.get("image") if source_snapshot else None,
+                            "thumbnail": source_snapshot.get("thumbnail") if source_snapshot else None,
+                            "year": source_snapshot.get("year") if source_snapshot else None,
+                            "tags": source_snapshot.get("tags") if source_snapshot else [],
+                        }]),
+                        merged_values["contained"],
+                    )
+                conn.execute(
+                    "UPDATE games SET reimplements = ?, reimplementedby = ?, integrates = ?, contained = ? WHERE id = ?",
+                    (
+                        merged_values["reimplements"],
+                        merged_values["reimplementedby"],
+                        merged_values["integrates"],
+                        merged_values["contained"],
+                        display_id,
+                    ),
+                )
                 warnings.append(
                     f"{rule.get('name', display_id)} source #{details_id} is already absent"
                 )

@@ -4070,6 +4070,8 @@ function renderGameCard(game) {
   const mergedSection = clone.querySelector('.merged-editions-section');
   const mergedList = clone.querySelector('.merged-editions-list');
   if (mergedSection && mergedList && mergedEditions.length > 1) {
+    const descriptionSection = clone.querySelector('.description-section');
+    if (descriptionSection) descriptionSection.style.display = 'none';
     mergedSection.style.display = 'block';
     mergedEditions.forEach((edition) => {
       const card = createElement('section', { className: 'merged-edition-card' });

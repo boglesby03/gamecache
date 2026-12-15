@@ -386,6 +386,33 @@ def _merge_unique_items(primary, secondary, excluded_ids=None):
             merged[key] = item
     return list(merged.values())
 
+def _relationship_snapshot(game):
+    snapshot = {
+        "id": game.id,
+        "name": game.name,
+        "inbound": True,
+    }
+    for field in (
+        "image", "thumbnail", "rating", "average", "year", "rank",
+        "usersrated", "numowned", "tags", "wishlist_priority",
+        "collection_id", "version_name", "version_year",
+    ):
+        value = getattr(game, field, None)
+        if value not in (None, "", [], -1):
+            snapshot["wishlist" if field == "wishlist_priority" else field] = _json_safe_value(value)
+    return snapshot
+
+def _has_merge_value(value):
+    if value is None:
+        return False
+    if isinstance(value, str):
+        return bool(value.strip())
+    if isinstance(value, (list, dict, tuple, set)):
+        return bool(value)
+    if isinstance(value, (int, float, Decimal)):
+        return value not in (0, -1)
+    return True
+
 def apply_merged_game_rules(games):
     """Merge base-edition detail data into a displayed edition and hide the base record."""
     rules = CUSTOM_OVERRIDES.get("merged_games", [])
@@ -444,6 +471,14 @@ def apply_merged_game_rules(games):
 
         details = detail_games[0]
         for display in display_games:
+            source_is_contained = rule.get("containsOriginal") is True or any(
+                _item_id(item) == details.id
+                for item in (
+                    list(getattr(display, "contained", []) or []) +
+                    list(getattr(details, "contained", []) or [])
+                )
+                if not isinstance(item, dict) or item.get("inbound") is True
+            )
             snapshots = []
             for role, edition in (("Displayed edition", display), ("Details source", details)):
                 snapshot = {
@@ -454,7 +489,9 @@ def apply_merged_game_rules(games):
                 for field in (
                     "description", "year", "weight", "weightRating",
                     "rating", "usersrated", "average", "rank", "other_ranks",
-                    "playing_time", "min_age", "players",
+                    "playing_time", "min_age", "players", "numowned",
+                    "image", "thumbnail", "tags", "wishlist_priority",
+                    "collection_id", "version_name", "version_year",
                 ):
                     value = getattr(edition, field, None)
                     if value not in (None, "", [], -1):
@@ -463,16 +500,31 @@ def apply_merged_game_rules(games):
             display.merged_editions = snapshots
 
             for field in detail_fields:
-                if hasattr(details, field):
+                if (
+                    hasattr(details, field)
+                    and not _has_merge_value(getattr(display, field, None))
+                ):
                     setattr(display, field, getattr(details, field))
 
             for field in relationship_fields:
                 display_items = getattr(display, field, [])
                 detail_items = getattr(details, field, [])
-                setattr(
-                    display,
-                    field,
-                    _merge_unique_items(display_items, detail_items),
+                merged_items = _merge_unique_items(
+                    display_items,
+                    detail_items,
+                    {display.id} if field == "contained" else {display.id, details.id},
+                )
+                if field == "reimplements" and not source_is_contained:
+                    merged_items = _merge_unique_items(
+                        [_relationship_snapshot(details)],
+                        merged_items,
+                    )
+                setattr(display, field, merged_items)
+
+            if rule.get("containsOriginal") is True:
+                display.contained = _merge_unique_items(
+                    [_relationship_snapshot(details)],
+                    display.contained,
                 )
 
             contained_ids = {
