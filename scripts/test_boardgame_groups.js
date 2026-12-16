@@ -31,8 +31,19 @@ async function appFixture(t) {
   vm.runInContext(fs.readFileSync(path.join(__dirname, '../app-sqlite.js'), 'utf8'), context);
   vm.runInContext(`
     db = testDb;
-    allGames = [101, 102, 201, 202, 301, 302].map(collection_id => ({
-      id: 10, collection_id, name: 'Same BGG game, distinct copy'
+    allGames = [101, 102, 201, 202, 301, 302].map((collection_id, index) => ({
+      id: 10,
+      collection_id,
+      name: ({
+        101: 'Zulu Representative',
+        102: 'Alpha Member',
+        201: 'Bravo Representative',
+        202: 'Charlie Member',
+        301: 'Delta Representative',
+        302: 'Echo Member',
+      })[collection_id],
+      tags: collection_id === 102 ? ['preordered'] : [],
+      rank: index + 1,
     }));
     loadBoardgameGroups();
   `, context);
@@ -66,4 +77,34 @@ test('same-name groups stay independent and renaming preserves expanded group id
     otherExpanded: expandedBoardgameGroups.has(getCollapsibleBoardgameGroup(allGames[2]).id),
     visibleCopies: collapseBoardgameGroupsForDisplay(allGames).map(game => game.collection_id)
   })`), { name: 'Renamed', expanded: true, otherExpanded: false, visibleCopies: [101, 201, 301] });
+});
+
+test('a filter matching a group member keeps the representative as the group result', async t => {
+  const app = await appFixture(t);
+  assert.deepEqual(app.run(`{
+    const matching = [allGames[1]];
+    const expanded = expandMatchedBoardgameGroups(matching);
+    ({ ids: expanded.map(game => game.collection_id).sort((a, b) => a - b),
+       display: collapseBoardgameGroupsForDisplay(expanded).map(game => game.collection_id) });
+  }`), { ids: [101, 102], display: [101] });
+});
+
+test('groups sort by representative and expanded non-representatives are alphabetical', async t => {
+  const app = await appFixture(t);
+  app.db.run(`INSERT INTO boardgame_group_members VALUES ('system-one', 103, 2)`);
+  app.run(`allGames.push({ id: 11, collection_id: 103, name: 'Beta Member' }); loadBoardgameGroups(); null`);
+  assert.deepEqual(app.run(`({
+    sorted: [...allGames].sort((a, b) => compareGames(
+      getBoardgameGroupRepresentative(a),
+      getBoardgameGroupRepresentative(b),
+      'name'
+    )).filter((game, index, games) =>
+      !getCollapsibleBoardgameGroup(game) ||
+      String(game.collection_id) === getCollapsibleBoardgameGroup(game).representativeCollectionId
+    ).map(game => game.collection_id),
+    alphabetical: getExpandedBoardgameGroupMembers(
+      getCollapsibleBoardgameGroup(allGames[0]),
+      new Map(allGames.map(game => [String(game.collection_id), game]))
+    ).map(game => game.collection_id)
+  })`), { sorted: [201, 301, 101], alphabetical: [101, 102, 103] });
 });

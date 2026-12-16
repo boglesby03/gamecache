@@ -1856,11 +1856,14 @@
         return;
       }
       const matches = state.collectionGames.filter(game =>
-        normalizeSearchText(`${game.name} ${game.id} ${game.collectionId}`).includes(query)
+        normalizeSearchText(`${game.name} ${game.id} ${game.collectionId}`).includes(query) &&
+        !isMember(game)
       ).sort((left, right) => left.name.localeCompare(right.name) || left.collectionId - right.collectionId);
-      message.textContent = matches.length > 40
-        ? `${matches.length} matches. Showing the first 40; refine your search for more.`
-        : `${matches.length} matching games.`;
+      message.textContent = matches.length === 0
+        ? "No matching games are available to add."
+        : matches.length > 40
+          ? `${matches.length} matches. Showing the first 40; refine your search for more.`
+          : `${matches.length} matching games available to add.`;
       for (const game of matches.slice(0, 40)) {
         const row = document.createElement("div");
         row.className = "boardgame-member-row";
@@ -1873,11 +1876,9 @@
         const add = document.createElement("button");
         add.type = "button";
         add.className = "btn mini";
-        add.disabled = isMember(game);
-        add.textContent = add.disabled ? "Added" : "Add";
-        add.setAttribute("aria-label", `${add.disabled ? "Added" : "Add"} ${game.name} copy ${game.collectionId}`);
+        add.textContent = "Add";
+        add.setAttribute("aria-label", `Add ${game.name} copy ${game.collectionId}`);
         add.addEventListener("click", () => {
-          if (isMember(game)) return;
           group.members.push({ ...game });
           if (!group.representative) group.representative = boardgameMemberReference(game);
           setOverridesDirty(true);

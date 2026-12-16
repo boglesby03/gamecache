@@ -2696,7 +2696,7 @@ function filterGames(gamesToFilter, filters) {
     ftsQueryResults = ftsSearch(query);
   }
 
-  return gamesToFilter.filter(game => {
+  const matchingGames = gamesToFilter.filter(game => {
     if (hideDigitalOnly && game.tags.includes('unowned')) {
       return false;
     }
@@ -2901,6 +2901,23 @@ function filterGames(gamesToFilter, filters) {
 
     return true;
   });
+  return query ? matchingGames : expandMatchedBoardgameGroups(matchingGames, gamesToFilter);
+}
+
+function expandMatchedBoardgameGroups(matchingGames, sourceGames = allGames) {
+  const expanded = new Map(matchingGames.map(game => [String(game.collection_id || game.id), game]));
+  const gamesByCollectionId = new Map(
+    sourceGames.map(game => [String(game.collection_id || game.id), game])
+  );
+  matchingGames.forEach(game => {
+    const group = getCollapsibleBoardgameGroup(game);
+    if (!group) return;
+    group.memberIds.forEach(collectionId => {
+      const member = gamesByCollectionId.get(String(collectionId));
+      if (member) expanded.set(String(collectionId), member);
+    });
+  });
+  return Array.from(expanded.values());
 }
 
 function updateCountsInDOM(facetId, counts, showZero = false) {
@@ -3248,7 +3265,25 @@ function applyFiltersAndSort(filters) {
   filteredGames = filterGames(allGames, filters);
 
   filteredGames.sort((a, b) => {
-    switch (filters.sortBy) {
+    const left = getBoardgameGroupRepresentative(a);
+    const right = getBoardgameGroupRepresentative(b);
+    const groupComparison = compareGames(left, right, filters.sortBy);
+    if (groupComparison !== 0) return groupComparison;
+    return String(a.collection_id || a.id).localeCompare(String(b.collection_id || b.id));
+  });
+}
+
+function getBoardgameGroupRepresentative(game) {
+  const group = getCollapsibleBoardgameGroup(game);
+  if (!group) return game;
+  return allGames.find(item =>
+    String(item.collection_id || item.id) === String(group.representativeCollectionId)
+  ) || game;
+}
+
+function compareGames(a, b, sortBy) {
+  const comparison = (() => {
+    switch (sortBy) {
       case 'name':
         return a.name.localeCompare(b.name);
       case 'rank':
@@ -3264,7 +3299,8 @@ function applyFiltersAndSort(filters) {
       default:
         return 0;
     }
-  });
+  })();
+  return comparison || a.name.localeCompare(b.name);
 }
 
 function getSelectedValues(name) {
@@ -3378,9 +3414,7 @@ function updateResults() {
       && String(boardgameGroup.representativeCollectionId || game.collection_id) === String(game.collection_id)
     ) {
       const gamesByCollectionId = new Map(allGames.map(item => [String(item.collection_id || item.id), item]));
-      const memberGames = boardgameGroup.memberIds
-        .map(collectionId => gamesByCollectionId.get(String(collectionId)))
-        .filter(Boolean);
+      const memberGames = getExpandedBoardgameGroupMembers(boardgameGroup, gamesByCollectionId);
       memberGames.forEach((member) => {
         const memberCard = renderGameCardWithGroupControls(member, gameGrid);
         if (memberCard) {
@@ -3499,6 +3533,18 @@ function renderGameCardWithGroupControls(game, gameGrid) {
 function getCollapsibleBoardgameGroup(game) {
   return (boardgameGroupsByCollection.get(String(game.collection_id)) || [])
     .find(group => group.relationship === 'system' || group.relationship === 'family') || null;
+}
+
+function getExpandedBoardgameGroupMembers(group, gamesByCollectionId) {
+  return group.memberIds
+    .map(collectionId => gamesByCollectionId.get(String(collectionId)))
+    .filter(Boolean)
+    .sort((a, b) => {
+      const aIsRepresentative = String(a.collection_id || a.id) === group.representativeCollectionId;
+      const bIsRepresentative = String(b.collection_id || b.id) === group.representativeCollectionId;
+      if (aIsRepresentative !== bIsRepresentative) return aIsRepresentative ? -1 : 1;
+      return a.name.localeCompare(b.name);
+    });
 }
 
 function collapseBoardgameGroupsForDisplay(games) {
