@@ -2213,7 +2213,6 @@ function updateClearButtonVisibility(filters) {
     (selectedWishlist && selectedWishlist.length > 0) ||
     (selectedDigital && selectedDigital.length > 0) ||
     (selectedCrowdfundingSite && selectedCrowdfundingSite.length > 0) ||
-    hideDigitalOnly ||
     selectedUseCommunityAge ||
     (selectedAgeRange && selectedAgeRange.min > ageSlider.min_init) ||
     (selectedAgeRange && selectedAgeRange.max < ageSlider.max_init);
