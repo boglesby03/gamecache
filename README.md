@@ -319,7 +319,7 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    ```
    Group IDs are stable when names change. `relationship` is `system` for
    interoperable games, `family` for closely related games, or `sequel`/`series`
-   for lineage relationships. Only system groups collapse to a representative
+   for lineage relationships. System and family groups collapse to a representative
    tile and expand in place. A search matching a non-representative member still
    shows that game even when its representative does not match.
 

@@ -42,12 +42,12 @@ async function appFixture(t) {
   };
 }
 
-test('normalized memberships collapse only systems and identify exact copies', async t => {
+test('normalized memberships collapse systems and families and identify exact copies', async t => {
   const app = await appFixture(t);
   assert.deepEqual(app.run('collapseBoardgameGroupsForDisplay(allGames).map(game => game.collection_id)'),
-    [101, 201, 301, 302]);
+    [101, 201, 301]);
   assert.deepEqual(app.run('getCollapsibleBoardgameGroup(allGames[1]).memberIds'), ['101', '102']);
-  assert.equal(app.run('getCollapsibleBoardgameGroup(allGames[4])'), null);
+  assert.deepEqual(app.run('getCollapsibleBoardgameGroup(allGames[4]).memberIds'), ['301', '302']);
 });
 
 test('a search matching only a non-representative member never hides that game', async t => {
@@ -65,5 +65,5 @@ test('same-name groups stay independent and renaming preserves expanded group id
     expanded: expandedBoardgameGroups.has(getCollapsibleBoardgameGroup(allGames[0]).id),
     otherExpanded: expandedBoardgameGroups.has(getCollapsibleBoardgameGroup(allGames[2]).id),
     visibleCopies: collapseBoardgameGroupsForDisplay(allGames).map(game => game.collection_id)
-  })`), { name: 'Renamed', expanded: true, otherExpanded: false, visibleCopies: [101, 201, 301, 302] });
+  })`), { name: 'Renamed', expanded: true, otherExpanded: false, visibleCopies: [101, 201, 301] });
 });

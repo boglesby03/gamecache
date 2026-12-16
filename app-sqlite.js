@@ -3371,20 +3371,20 @@ function updateResults() {
   const gameGrid = gridClone.querySelector('.game-grid');
 
   pageGames.forEach(game => {
-    const systemGroup = getCollapsibleBoardgameGroup(game);
+    const boardgameGroup = getCollapsibleBoardgameGroup(game);
     if (
-      systemGroup
-      && expandedBoardgameGroups.has(systemGroup.id)
-      && String(systemGroup.representativeCollectionId || game.collection_id) === String(game.collection_id)
+      boardgameGroup
+      && expandedBoardgameGroups.has(boardgameGroup.id)
+      && String(boardgameGroup.representativeCollectionId || game.collection_id) === String(game.collection_id)
     ) {
       const gamesByCollectionId = new Map(allGames.map(item => [String(item.collection_id || item.id), item]));
-      const memberGames = systemGroup.memberIds
+      const memberGames = boardgameGroup.memberIds
         .map(collectionId => gamesByCollectionId.get(String(collectionId)))
         .filter(Boolean);
       memberGames.forEach((member) => {
         const memberCard = renderGameCardWithGroupControls(member, gameGrid);
         if (memberCard) {
-          memberCard.dataset.boardgameGroup = systemGroup.id;
+          memberCard.dataset.boardgameGroup = boardgameGroup.id;
           memberCard.classList.add('boardgame-group-member');
         }
       });
@@ -3445,31 +3445,31 @@ function renderBoardgameGroupOutlines(gameGrid) {
 function renderGameCardWithGroupControls(game, gameGrid) {
     const cardFragment = renderGameCard(game);
     const card = cardFragment.querySelector('.game-card');
-    const systemGroup = getCollapsibleBoardgameGroup(game);
+    const boardgameGroup = getCollapsibleBoardgameGroup(game);
     if (
       card
-      && systemGroup
+      && boardgameGroup
       && (
-        !systemGroup.representativeCollectionId
-        || String(systemGroup.representativeCollectionId) === String(game.collection_id)
+        !boardgameGroup.representativeCollectionId
+        || String(boardgameGroup.representativeCollectionId) === String(game.collection_id)
       )
     ) {
-      const isExpanded = expandedBoardgameGroups.has(systemGroup.id);
+      const isExpanded = expandedBoardgameGroups.has(boardgameGroup.id);
       const summary = card.querySelector('.game-summary');
       if (!isExpanded) card.classList.add('boardgame-group-card');
       const count = createElement(
         'span',
         { className: 'boardgame-group-count' },
-        String(systemGroup.memberCount)
+        String(boardgameGroup.memberCount)
       );
       summary.appendChild(count);
       const toggle = createElement('button', {
         className: 'boardgame-group-toggle',
         type: 'button',
         title: isExpanded
-          ? `Collapse ${systemGroup.name}`
-          : `Show all ${systemGroup.memberCount} ${systemGroup.name} games`,
-        'aria-label': `${isExpanded ? 'Collapse' : 'Expand'} ${systemGroup.name} group`,
+          ? `Collapse ${boardgameGroup.name}`
+          : `Show all ${boardgameGroup.memberCount} ${boardgameGroup.name} games`,
+        'aria-label': `${isExpanded ? 'Collapse' : 'Expand'} ${boardgameGroup.name} group`,
         'aria-expanded': String(isExpanded),
       });
       const arrow = createElement(
@@ -3482,9 +3482,9 @@ function renderGameCardWithGroupControls(game, gameGrid) {
         event.preventDefault();
         event.stopPropagation();
         if (isExpanded) {
-          expandedBoardgameGroups.delete(systemGroup.id);
+          expandedBoardgameGroups.delete(boardgameGroup.id);
         } else {
-          expandedBoardgameGroups.add(systemGroup.id);
+          expandedBoardgameGroups.add(boardgameGroup.id);
         }
         const scrollTop = window.scrollY;
         updateResults();
@@ -3498,12 +3498,12 @@ function renderGameCardWithGroupControls(game, gameGrid) {
 
 function getCollapsibleBoardgameGroup(game) {
   return (boardgameGroupsByCollection.get(String(game.collection_id)) || [])
-    .find(group => group.relationship === 'system') || null;
+    .find(group => group.relationship === 'system' || group.relationship === 'family') || null;
 }
 
 function collapseBoardgameGroupsForDisplay(games) {
   const collapsed = [];
-  const emittedSystems = new Set();
+  const emittedGroups = new Set();
   const visibleCollectionIds = new Set(games.map(game => String(game.collection_id)));
   for (const game of games) {
     const group = getCollapsibleBoardgameGroup(game);
@@ -3511,9 +3511,9 @@ function collapseBoardgameGroupsForDisplay(games) {
       collapsed.push(game);
       continue;
     }
-    if (emittedSystems.has(group.id)) continue;
+    if (emittedGroups.has(group.id)) continue;
     const representative = games.find(item => String(item.collection_id) === group.representativeCollectionId);
-    emittedSystems.add(group.id);
+    emittedGroups.add(group.id);
     collapsed.push(representative);
   }
   return collapsed;

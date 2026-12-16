@@ -19,6 +19,8 @@
     overridesHandle: null,
     overrideData: {},
     overrideCatalog: { games: {}, expansions: {}, accessories: {}, collections: {} },
+    collectionGames: [],
+    selectedBoardgameGroupId: null,
   };
 
   const els = {
@@ -83,6 +85,13 @@
     overridesStatus: document.getElementById("overrides-status"),
     overridesEditor: document.getElementById("overrides-editor"),
     overridesNavigation: document.getElementById("overrides-navigation"),
+    boardgameGroupsTab: document.getElementById("boardgame-groups-tab"),
+    boardgameGroupsPanel: document.getElementById("boardgame-groups-panel"),
+    boardgameGroupsStatus: document.getElementById("boardgame-groups-status"),
+    boardgameGroupSearch: document.getElementById("boardgame-group-search"),
+    boardgameGroupList: document.getElementById("boardgame-group-list"),
+    boardgameGroupDetail: document.getElementById("boardgame-group-detail"),
+    resyncBoardgameGroups: document.getElementById("resync-boardgame-groups"),
   };
 
   const PLATFORM_KEYS = ["android", "ios", "pc", "support"];
@@ -119,7 +128,6 @@
     { key: "custom_integrates", title: "Custom Integrations", description: "Adds or corrects a game's general \"integrates with\" relationship.", fields: [["id", "Source ID", "number"], ["name", "Source Name", "text"], ["baseId", "Target ID", "number"], ["baseName", "Target Name", "text"], ["inbound", "Inbound", "checkbox"]] },
     { key: "custom_integrates_copy", title: "Copy Integration Rules", description: "These are items that should integrate with other versions of the same item", fields: [["id", "Source ID", "number"], ["name", "Source Name", "text"], ["baseId", "Target ID", "number"], ["baseName", "Target Name", "text"], ["inbound", "Inbound", "checkbox"]] },
     { key: "merged_games", title: "Merged Editions", description: "Shows one edition while borrowing descriptive, ranking, and relationship data from another BGG entry. The first ID is the displayed edition.", fields: [["id", "Displayed Edition ID", "number"], ["name", "Displayed Edition Name", "text"], ["baseId", "Details Source ID", "number"], ["baseName", "Details Source Name", "text"], ["containsOriginal", "Contains Original", "checkbox"]] },
-    { key: "application_groups", title: "Application Groups", description: "Add one row per member. BGG copies with the same ID are matched by exact Game Name; use Collection ID when available for an exact copy.", fields: [["id", "BGG ID", "number"], ["name", "Game Name", "text"], ["collectionId", "Collection ID (optional)", "number"], ["group", "Group Name", "text"], ["relationship", "system / family / series / sequel", "text"], ["representative", "Representative", "checkbox"]] },
     { key: "base_game_ids", title: "Base Game IDs", description: "These are expansions that should be treated like base games", fields: [["id", "BGG ID", "number"], ["name", "Name", "text"]] },
     { key: "accessory_mappings", title: "Accessory Mappings", description: "These are custom mappings of accessories to base games", fields: [["id", "Accessory ID", "number"], ["name", "Accessory Name", "text"], ["baseId", "Base Game ID", "number"], ["baseName", "Base Game Name", "text"]] },
     { key: "expansion_mappings", title: "Expansion Mappings", description: "These are custom mappings of expansions to base games", fields: [["id", "Expansion ID", "number"], ["name", "Expansion Name", "text"], ["baseId", "Base Game ID", "number"], ["baseName", "Base Game Name", "text"]] },
@@ -1018,6 +1026,7 @@
     if (!window.initSqlJs) {
       console.warn("SQL.js was not loaded; cover art lookup is disabled.");
       state.coverArtLoaded = true;
+      refreshBoardgameMemberSearch();
       return;
     }
 
@@ -1031,6 +1040,7 @@
 
       if (!dbPayload) {
         state.coverArtLoaded = true;
+        refreshBoardgameMemberSearch();
         if (state.selectedId) {
           renderSelectedCover(state.selectedId, getSelectedEntry());
         }
@@ -1039,6 +1049,7 @@
 
       const db = new SQL.Database(dbPayload.bytes);
       const covers = {};
+      const collectionGames = [];
       const statement = db.prepare(`
         SELECT collection_id, id, name, image, thumbnail, year, rank, rating, playing_time, min_age, weight, tags, wishlist_priority, expansions, accessories, wl_exp, wl_acc, po_exp, po_acc, numowned, numplays, last_modified
         FROM games
@@ -1051,6 +1062,7 @@
         const thumbnail = String(row.thumbnail || "").trim();
         if (!id) continue;
         const gameName = String(row.name || "").trim();
+        collectionGames.push({ id: Number(row.id), collectionId: Number(row.collection_id), name: gameName });
         if (gameName) state.overrideCatalog.games[id] = gameName;
         if (row.collection_id !== undefined && row.collection_id !== null) {
           state.overrideCatalog.collections[String(row.collection_id)] = gameName;
@@ -1096,17 +1108,23 @@
       db.close();
 
       state.coverArtById = covers;
+      state.collectionGames = collectionGames;
       state.coverArtSource = dbPayload.source;
       state.coverArtLoaded = true;
 
       renderGameList();
-      if (Object.keys(state.overrideData).length > 0) renderOverridesEditor();
+      if (Object.keys(state.overrideData).length > 0) {
+        state.overrideData = collectOverrides();
+        renderOverridesEditor();
+      }
+      refreshBoardgameMemberSearch();
       if (state.selectedId) {
         renderSelectedCover(state.selectedId, getSelectedEntry());
       }
     } catch (error) {
       console.warn("Failed to load cover art from SQLite.", error);
       state.coverArtLoaded = true;
+      refreshBoardgameMemberSearch();
       if (state.selectedId) {
         renderSelectedCover(state.selectedId, getSelectedEntry());
       }
@@ -1572,11 +1590,12 @@
   }
 
   function setOverridesStatus(message, kind = "") {
-    if (!els.overridesStatus) return;
-    els.overridesStatus.textContent = String(message || "");
-    els.overridesStatus.classList.remove("success", "error");
-    if (kind === "success" || kind === "error") {
-      els.overridesStatus.classList.add(kind);
+    for (const status of [els.overridesStatus, els.boardgameGroupsStatus]) {
+      status.textContent = String(message || "");
+      status.classList.remove("success", "error");
+      if (kind === "success" || kind === "error") {
+        status.classList.add(kind);
+      }
     }
   }
 
@@ -1590,17 +1609,292 @@
   }
 
   async function loadOverrides() {
+    if (state.overridesDirty && !confirm("Discard unsaved custom overrides and boardgame group changes?")) return;
     try {
       const response = await fetch("data/custom_overrides.json", { cache: "no-store" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       state.overrideData = data && typeof data === "object" ? data : {};
+      state.overrideData.boardgame_groups ||= [];
       renderOverridesEditor();
+      renderBoardgameGroups();
       state.overridesHandle = null;
       setOverridesDirty(false);
     } catch (error) {
       setOverridesStatus(`Could not load data/custom_overrides.json: ${error.message}`, "error");
     }
+  }
+
+  function refreshBoardgameMemberSearch() {
+    document.getElementById("boardgame-member-search")?.dispatchEvent(new Event("input"));
+  }
+
+  function boardgameMemberReference(member) {
+    return member.collectionId
+      ? { id: member.id, collectionId: member.collectionId }
+      : { id: member.id, name: member.name || "" };
+  }
+
+  function sameBoardgameMember(left, right) {
+    if (!left || !right || left.id !== right.id) return false;
+    return left.collectionId || right.collectionId
+      ? left.collectionId === right.collectionId
+      : (left.name || "") === (right.name || "");
+  }
+
+  function validateBoardgameGroups(groups) {
+    if (!Array.isArray(groups)) throw new Error("Boardgame groups must be a list.");
+    const ids = new Set();
+    for (const group of groups) {
+      if (!group.id || ids.has(group.id)) throw new Error("Boardgame group IDs must be unique.");
+      ids.add(group.id);
+      if (!group.name?.trim()) throw new Error("Every boardgame group needs a name.");
+      if (!["system", "family", "series", "sequel"].includes(group.relationship)) {
+        throw new Error(`Choose a relationship for ${group.name}.`);
+      }
+      if (!Array.isArray(group.members) || !group.members.length) {
+        throw new Error(`Add at least one member to ${group.name}.`);
+      }
+      group.members.forEach((member, index) => {
+        if (!Number.isInteger(member.id) || member.id <= 0 ||
+            (member.collectionId !== undefined && (!Number.isInteger(member.collectionId) || member.collectionId <= 0))) {
+          throw new Error(`Invalid member ID in ${group.name}.`);
+        }
+        if (group.members.slice(0, index).some(other => sameBoardgameMember(member, other))) {
+          throw new Error(`Duplicate member in ${group.name}.`);
+        }
+      });
+      if (!group.members.some(member => sameBoardgameMember(member, group.representative))) {
+        throw new Error(`Choose a representative from ${group.name}'s members.`);
+      }
+    }
+  }
+
+  function getSelectedBoardgameGroup() {
+    return (state.overrideData.boardgame_groups || []).find(group => group.id === state.selectedBoardgameGroupId);
+  }
+
+  function renderBoardgameGroupList() {
+    const query = normalizeSearchText(els.boardgameGroupSearch.value);
+    els.boardgameGroupList.replaceChildren();
+    const groups = [...(state.overrideData.boardgame_groups || [])]
+      .sort((left, right) => left.name.localeCompare(right.name));
+    for (const group of groups) {
+      if (query && !normalizeSearchText(`${group.name} ${group.relationship}`).includes(query)) continue;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "boardgame-group-choice";
+      button.classList.toggle("active", group.id === state.selectedBoardgameGroupId);
+      button.setAttribute("aria-pressed", String(group.id === state.selectedBoardgameGroupId));
+      const name = document.createElement("strong");
+      name.textContent = group.name || "Untitled group";
+      const count = document.createElement("span");
+      count.textContent = `${group.members.length} members · ${group.relationship}`;
+      button.append(name, count);
+      button.addEventListener("click", () => {
+        state.selectedBoardgameGroupId = group.id;
+        renderBoardgameGroups();
+      });
+      els.boardgameGroupList.appendChild(button);
+    }
+    if (!els.boardgameGroupList.children.length) {
+      const empty = document.createElement("p");
+      empty.textContent = groups.length ? "No matching groups." : "Create your first boardgame group.";
+      els.boardgameGroupList.appendChild(empty);
+    }
+  }
+
+  function renderBoardgameGroups() {
+    const groups = state.overrideData.boardgame_groups || [];
+    if (!getSelectedBoardgameGroup()) state.selectedBoardgameGroupId = groups[0]?.id || null;
+    renderBoardgameGroupList();
+    const detail = els.boardgameGroupDetail;
+    detail.replaceChildren();
+    const group = getSelectedBoardgameGroup();
+    if (!group) {
+      detail.textContent = "Create a group to start organizing your boardgames.";
+      return;
+    }
+
+    const fields = document.createElement("div");
+    fields.className = "boardgame-group-fields";
+    const nameLabel = document.createElement("label");
+    nameLabel.textContent = "Group name";
+    const name = document.createElement("input");
+    name.value = group.name;
+    name.id = "boardgame-group-name";
+    name.addEventListener("input", () => {
+      group.name = name.value;
+      setOverridesDirty(true);
+      renderBoardgameGroupList();
+    });
+    nameLabel.appendChild(name);
+    const relationshipLabel = document.createElement("label");
+    relationshipLabel.textContent = "Relationship";
+    const relationship = document.createElement("select");
+    relationship.id = "boardgame-group-relationship";
+    for (const [value, text] of [
+      ["system", "System - interoperable games"],
+      ["family", "Family - closely related games"],
+      ["series", "Series - shared lineage"],
+      ["sequel", "Sequel - follow-up games"],
+    ]) {
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = text;
+      relationship.appendChild(option);
+    }
+    relationship.value = group.relationship;
+    relationship.addEventListener("change", () => {
+      group.relationship = relationship.value;
+      setOverridesDirty(true);
+      renderBoardgameGroupList();
+    });
+    relationshipLabel.appendChild(relationship);
+    const removeGroup = document.createElement("button");
+    removeGroup.type = "button";
+    removeGroup.className = "btn danger";
+    removeGroup.textContent = "Delete group";
+    removeGroup.addEventListener("click", () => {
+      if (!confirm(`Delete boardgame group "${group.name}"? Games will not be deleted.`)) return;
+      state.overrideData.boardgame_groups = groups.filter(item => item.id !== group.id);
+      setOverridesDirty(true);
+      renderBoardgameGroups();
+    });
+    fields.append(nameLabel, relationshipLabel, removeGroup);
+
+    const heading = document.createElement("h3");
+    heading.textContent = "Members";
+    const help = document.createElement("p");
+    help.className = "panel-help";
+    help.textContent = "Select one representative for collapsed system and family groups. Removing a member never deletes the game.";
+    const members = document.createElement("div");
+    members.id = "boardgame-group-members";
+    members.className = "boardgame-group-members";
+    members.setAttribute("aria-label", "Group members");
+    const searchLabel = document.createElement("label");
+    searchLabel.textContent = "Add games from your collection";
+    const search = document.createElement("input");
+    search.type = "search";
+    search.id = "boardgame-member-search";
+    search.placeholder = "Search by name, BGG ID, or collection ID...";
+    searchLabel.appendChild(search);
+    const results = document.createElement("div");
+    results.id = "boardgame-member-results";
+    results.className = "boardgame-member-results";
+    results.setAttribute("aria-label", "Collection search results");
+
+    function renderMembers() {
+      heading.textContent = `Members (${group.members.length})`;
+      members.replaceChildren();
+      group.members.forEach((member, index) => {
+        const row = document.createElement("div");
+        row.className = "boardgame-member-row";
+        const choice = document.createElement("label");
+        choice.className = "boardgame-representative";
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = "boardgame-representative";
+        radio.checked = sameBoardgameMember(member, group.representative);
+        const memberLabel = `${member.name}${member.collectionId ? ` copy ${member.collectionId}` : ""}`;
+        radio.setAttribute("aria-label", `Use ${memberLabel} as representative`);
+        radio.addEventListener("change", () => {
+          group.representative = boardgameMemberReference(member);
+          setOverridesDirty(true);
+        });
+        const info = document.createElement("span");
+        const title = document.createElement("strong");
+        title.textContent = member.name || `BGG ${member.id}`;
+        const ids = document.createElement("small");
+        ids.textContent = `BGG ${member.id}${member.collectionId ? ` · Copy ${member.collectionId}` : " · Matched by name"}`;
+        info.append(title, ids);
+        choice.append(radio, info);
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "btn mini ghost";
+        remove.textContent = "Remove";
+        remove.setAttribute("aria-label", `Remove ${memberLabel} from group`);
+        remove.addEventListener("click", () => {
+          const wasRepresentative = sameBoardgameMember(member, group.representative);
+          group.members.splice(index, 1);
+          if (wasRepresentative) {
+            group.representative = group.members[0] ? boardgameMemberReference(group.members[0]) : null;
+          }
+          setOverridesDirty(true);
+          renderMembers();
+          renderResults();
+          renderBoardgameGroupList();
+        });
+        row.append(choice, remove);
+        members.appendChild(row);
+      });
+      if (!group.members.length) members.textContent = "No members yet. Search below to add games.";
+    }
+
+    function isMember(game) {
+      return group.members.some(member => {
+        if (member.collectionId) return member.collectionId === game.collectionId;
+        const alias = (state.overrideData.merged_games || []).find(rule => rule.baseId === member.id);
+        return (alias?.id || member.id) === game.id && member.name === game.name;
+      });
+    }
+
+    function renderResults() {
+      results.replaceChildren();
+      const query = normalizeSearchText(search.value);
+      const message = document.createElement("p");
+      message.className = "panel-help";
+      results.appendChild(message);
+      if (!state.collectionGames.length) {
+        message.textContent = state.coverArtLoaded
+          ? "Collection unavailable. Reload the editor with a local gamecache.sqlite to search for members."
+          : "Loading collection...";
+        return;
+      }
+      if (!query) {
+        message.textContent = "Search your collection to add members. Exact copies are shown separately.";
+        return;
+      }
+      const matches = state.collectionGames.filter(game =>
+        normalizeSearchText(`${game.name} ${game.id} ${game.collectionId}`).includes(query)
+      ).sort((left, right) => left.name.localeCompare(right.name) || left.collectionId - right.collectionId);
+      message.textContent = matches.length > 40
+        ? `${matches.length} matches. Showing the first 40; refine your search for more.`
+        : `${matches.length} matching games.`;
+      for (const game of matches.slice(0, 40)) {
+        const row = document.createElement("div");
+        row.className = "boardgame-member-row";
+        const info = document.createElement("span");
+        const title = document.createElement("strong");
+        title.textContent = game.name;
+        const ids = document.createElement("small");
+        ids.textContent = `BGG ${game.id} · Copy ${game.collectionId}`;
+        info.append(title, ids);
+        const add = document.createElement("button");
+        add.type = "button";
+        add.className = "btn mini";
+        add.disabled = isMember(game);
+        add.textContent = add.disabled ? "Added" : "Add";
+        add.setAttribute("aria-label", `${add.disabled ? "Added" : "Add"} ${game.name} copy ${game.collectionId}`);
+        add.addEventListener("click", () => {
+          if (isMember(game)) return;
+          group.members.push({ ...game });
+          if (!group.representative) group.representative = boardgameMemberReference(game);
+          setOverridesDirty(true);
+          renderMembers();
+          renderResults();
+          renderBoardgameGroupList();
+          search.focus();
+        });
+        row.append(info, add);
+        results.appendChild(row);
+      }
+    }
+
+    search.addEventListener("input", renderResults);
+    renderMembers();
+    renderResults();
+    detail.append(fields, heading, help, members, searchLabel, results);
   }
 
   function renderOverridesEditor() {
@@ -1908,9 +2202,10 @@
   }
 
   function collectOverrides() {
-    const output = {};
+    const output = { ...state.overrideData };
     for (const section of OVERRIDE_SECTIONS) {
       const wrapper = els.overridesEditor.querySelector(`[data-override-key="${section.key}"]`);
+      if (!wrapper) continue;
       const rows = Array.from(wrapper.querySelectorAll(".override-row"));
       output[section.key] = rows.map((row) => {
         if (section.key === "base_game_ids") {
@@ -1943,6 +2238,7 @@
   function getOverridesPayload() {
     try {
       const data = collectOverrides();
+      validateBoardgameGroups(data.boardgame_groups || []);
       for (const section of OVERRIDE_SECTIONS) {
         for (const item of data[section.key]) {
           const fields = section.key === "base_game_ids"
@@ -1975,6 +2271,7 @@
     anchor.remove();
     URL.revokeObjectURL(url);
     setOverridesDirty(false);
+    setOverridesStatus("Download created. Place custom_overrides.json in data/, then resync to update the collection.", "success");
   }
 
   async function saveOverrides() {
@@ -1996,10 +2293,10 @@
       await writable.write(payload);
       await writable.close();
       setOverridesDirty(false);
+      setOverridesStatus("Custom overrides saved. Resync Custom Data to update the collection.", "success");
     } catch (error) {
       if (error && error.name === "AbortError") return;
       setOverridesStatus(`Could not save overrides: ${error.message}`, "error");
-      downloadOverrides();
     }
   }
 
@@ -2009,6 +2306,7 @@
       return;
     }
     els.resyncCustomData.disabled = true;
+    els.resyncBoardgameGroups.disabled = true;
     setOverridesStatus("Resyncing custom data into gamecache.sqlite...", "success");
     try {
       const response = await fetch("/api/resync-custom-data", {
@@ -2023,25 +2321,26 @@
       const summary = payload.summary || {};
       const warningCount = Array.isArray(summary.warnings) ? summary.warnings.length : 0;
       setOverridesStatus(
-        `Custom data synced: ${summary.metadata_updated || 0} metadata records, ${summary.application_group_memberships || 0} group memberships, ${summary.editions_merged || 0} editions merged${warningCount ? ` (${warningCount} already-synced)` : ""}.`,
+        `Custom data synced: ${summary.metadata_updated || 0} metadata records, ${summary.boardgame_groups || 0} boardgame groups, ${summary.boardgame_group_memberships || 0} memberships, ${summary.editions_merged || 0} editions merged.${warningCount ? ` Warnings: ${summary.warnings.join("; ")}` : ""}`,
         "success"
       );
     } catch (error) {
       setOverridesStatus(`Could not resync custom data: ${error.message}`, "error");
     } finally {
       els.resyncCustomData.disabled = false;
+      els.resyncBoardgameGroups.disabled = false;
     }
   }
 
   function setEditorTab(tab) {
     const overridesActive = tab === "overrides";
-    els.gamesTab.classList.toggle("active", !overridesActive);
+    const groupsActive = tab === "boardgame-groups";
+    els.gamesTab.classList.toggle("active", tab === "games");
     els.overridesTab.classList.toggle("active", overridesActive);
-    els.gamesTabPanel.classList.toggle("hidden", overridesActive);
+    els.boardgameGroupsTab.classList.toggle("active", groupsActive);
+    els.gamesTabPanel.classList.toggle("hidden", tab !== "games");
     els.overridesTabPanel.classList.toggle("hidden", !overridesActive);
-    if (overridesActive && Object.keys(state.overrideData).length > 0) {
-      renderOverridesEditor();
-    }
+    els.boardgameGroupsPanel.classList.toggle("hidden", !groupsActive);
   }
 
   function onOverridesEditorClick(event) {
@@ -2863,6 +3162,31 @@ ${entries.join(",\n")}
 
     els.gamesTab.addEventListener("click", () => setEditorTab("games"));
     els.overridesTab.addEventListener("click", () => setEditorTab("overrides"));
+    els.boardgameGroupsTab.addEventListener("click", () => setEditorTab("boardgame-groups"));
+    els.boardgameGroupSearch.addEventListener("input", renderBoardgameGroupList);
+    document.getElementById("create-boardgame-group").addEventListener("click", () => {
+      if (!Array.isArray(state.overrideData.boardgame_groups)) {
+        setOverridesStatus("Load custom overrides before creating a boardgame group.", "error");
+        return;
+      }
+      const group = {
+        id: crypto.randomUUID(),
+        name: "",
+        relationship: "system",
+        members: [],
+        representative: null,
+      };
+      state.overrideData.boardgame_groups.push(group);
+      state.selectedBoardgameGroupId = group.id;
+      els.boardgameGroupSearch.value = "";
+      setOverridesDirty(true);
+      renderBoardgameGroups();
+      document.getElementById("boardgame-group-name").focus();
+    });
+    document.getElementById("save-boardgame-groups").addEventListener("click", saveOverrides);
+    document.getElementById("reload-boardgame-groups").addEventListener("click", loadOverrides);
+    document.getElementById("download-boardgame-groups").addEventListener("click", downloadOverrides);
+    els.resyncBoardgameGroups.addEventListener("click", resyncCustomData);
     els.reloadOverrides.addEventListener("click", loadOverrides);
     els.resyncCustomData.addEventListener("click", resyncCustomData);
     els.saveOverrides.addEventListener("click", saveOverrides);

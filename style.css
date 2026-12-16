@@ -1199,7 +1199,7 @@ a.accessory-tile.wl-accessory-chip {
     flex-shrink: 0;
 }
 
-.application-group-toggle {
+.boardgame-group-toggle {
     position: absolute;
     right: 6px;
     bottom: 8px;
@@ -1217,16 +1217,16 @@ a.accessory-tile.wl-accessory-chip {
     z-index: 3;
 }
 
-.application-group-toggle .material-symbols-rounded {
+.boardgame-group-toggle .material-symbols-rounded {
     font-size: 19px;
     line-height: 30px;
 }
 
-.application-group-card {
+.boardgame-group-card {
     box-shadow: inset 0 0 0 2px rgba(0, 123, 135, 0.45);
 }
 
-.application-group-outline {
+.boardgame-group-outline {
     position: absolute;
     border: 2px solid rgba(0, 123, 135, 0.42);
     border-radius: 10px;
@@ -1234,7 +1234,7 @@ a.accessory-tile.wl-accessory-chip {
     z-index: 4;
 }
 
-.application-group-count {
+.boardgame-group-count {
     position: absolute;
     top: 6px;
     left: 6px;
