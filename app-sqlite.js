@@ -2417,7 +2417,7 @@ function getFiltersFromURL() {
     selectedWishlist: params.get('wishlist')?.split(',').filter(Boolean) || [],
     selectedDigital: params.get('digital')?.split(',').filter(Boolean) || [],
     selectedCrowdfundingSite: params.get('crowdfunding_site')?.split(',').filter(Boolean) || [],
-    hideDigitalOnly: params.get('hide_digital') === '1',
+    hideDigitalOnly: true,
     selectedAgeRange: ageRangeParam ? { min: Number(ageRangeParam.split('-')[0]), max: Number(ageRangeParam.split('-')[1]) } : null,
     selectedUseCommunityAge: params.get('age_source') === 'community',
     sortBy: params.get('sort') || 'name',
@@ -2494,7 +2494,7 @@ function updateURLWithFilters(filters) {
   if (filters.selectedWishlist?.length) params.set('wishlist', filters.selectedWishlist.join(','));
   if (filters.selectedDigital?.length) params.set('digital', filters.selectedDigital.join(','));
   if (filters.selectedCrowdfundingSite?.length) params.set('crowdfunding_site', filters.selectedCrowdfundingSite.join(','));
-  if (filters.hideDigitalOnly) params.set('hide_digital', '1');
+  // Hide-digital is intentionally session-local and always defaults on after reload.
   if (filters.selectedAgeRange) params.set('age', `${filters.selectedAgeRange.min}-${filters.selectedAgeRange.max}`);
   if (filters.selectedUseCommunityAge) params.set('age_source', 'community');
   if (filters.sortBy && filters.sortBy !== 'name') params.set('sort', filters.sortBy);
@@ -2507,7 +2507,6 @@ function updateURLWithFilters(filters) {
 function updateUIFromState(state) {
   document.getElementById('search-input').value = state.query;
   const digitalOnlyToggle = document.getElementById('hide-digital-only');
-  if (digitalOnlyToggle) digitalOnlyToggle.checked = Boolean(state.hideDigitalOnly);
 
   // Update the clear button visibility based on the input value
   const clearButton = document.getElementById("clear-button");
@@ -2516,6 +2515,7 @@ function updateUIFromState(state) {
 
   document.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
   document.querySelectorAll('input[type="radio"][name="digital"]').forEach(radio => radio.checked = false);
+  if (digitalOnlyToggle) digitalOnlyToggle.checked = Boolean(state.hideDigitalOnly);
 
   const checkboxFilters = {
     'categories': state.selectedCategories,
