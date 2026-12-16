@@ -1088,6 +1088,19 @@ a.accessory-tile.wl-accessory-chip {
     text-align: left;
 }
 
+.cover-hover-details {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.7);
+    font-size: 0.85em;
+    line-height: 1.35;
+    text-align: left;
+}
+
 .cover-hover-description {
     position: absolute;
     right: 0;
@@ -1238,16 +1251,16 @@ a.accessory-tile.wl-accessory-chip {
     position: absolute;
     top: 6px;
     left: 6px;
-    min-width: 24px;
-    height: 24px;
-    padding: 0 5px;
+    width: 18px;
+    height: 18px;
+    padding: 0;
     border: 1px solid #fff;
-    border-radius: 12px;
+    border-radius: 50%;
     background: #007b87;
     color: #fff;
-    font-size: 9px;
+    font-size: 8px;
     font-weight: 700;
-    line-height: 22px;
+    line-height: 16px;
     text-align: center;
     pointer-events: none;
     z-index: 4;

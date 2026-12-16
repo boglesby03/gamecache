@@ -108,3 +108,12 @@ test('groups sort by representative and expanded non-representatives are alphabe
     ).map(game => game.collection_id)
   })`), { sorted: [201, 301, 101], alphabetical: [101, 102, 103] });
 });
+
+test('arrow pagination respects first and last page boundaries', async t => {
+  const app = await appFixture(t);
+  assert.equal(app.run("getPageForKeyboardNavigation(2, 'ArrowLeft', 5)"), 1);
+  assert.equal(app.run("getPageForKeyboardNavigation(2, 'ArrowRight', 5)"), 3);
+  assert.equal(app.run("getPageForKeyboardNavigation(1, 'ArrowLeft', 5)"), 1);
+  assert.equal(app.run("getPageForKeyboardNavigation(5, 'ArrowRight', 5)"), 5);
+  assert.equal(app.run("getPageForKeyboardNavigation(2, 'Enter', 5)"), null);
+});

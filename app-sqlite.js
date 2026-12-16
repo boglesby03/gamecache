@@ -4018,7 +4018,7 @@ function escapeHtmlChars(unsafe) {
     .replace(/'/g, "&#039;");
 }
 
-function createCoverHover(trigger, imageUrl, altText, description = "") {
+function createCoverHover(trigger, imageUrl, altText, description = "", game = null) {
   let hoverWrapper = null;
 
   trigger.addEventListener("mouseenter", () => {
@@ -4041,6 +4041,29 @@ function createCoverHover(trigger, imageUrl, altText, description = "") {
     hoverImg.style.maxHeight = "min(420px, calc(100vh - 24px))";
     hoverImg.style.objectFit = "contain";
     hoverWrapper.appendChild(hoverImg);
+
+    if (game) {
+      const detailsOverlay = document.createElement("div");
+      detailsOverlay.className = "cover-hover-details";
+      const name = document.createElement("strong");
+      name.textContent = String(game.name || altText || "");
+      detailsOverlay.appendChild(name);
+
+      const rating = Number(game.rating);
+      detailsOverlay.appendChild(document.createElement("br"));
+      detailsOverlay.append(`Rating: ${Number.isNaN(rating) ? 'N/A' : rating.toFixed(2)}`);
+      if (game.year) {
+        detailsOverlay.appendChild(document.createElement("br"));
+        detailsOverlay.append(String(game.year));
+      }
+      if (game.wishlist_priority && game.wishlist_priority !== 'Own') {
+        detailsOverlay.appendChild(document.createElement("br"));
+        detailsOverlay.append(game.wishlist_priority === 'Preorder'
+          ? String(game.wishlist_priority)
+          : `Wishlist: ${game.wishlist_priority}`);
+      }
+      hoverWrapper.appendChild(detailsOverlay);
+    }
 
     if (description) {
       const descriptionOverlay = document.createElement("div");
@@ -4141,8 +4164,8 @@ function renderGameCard(game) {
 
   const shortDescription = String(game.short_description || '').trim()
     || readDigitalEntry(game).short_description;
-  createCoverHover(summaryImg, game.image, `${game.name} cover art`, shortDescription);
-  createCoverHover(coverImg, game.image, `${game.name} cover art`, shortDescription);
+  createCoverHover(summaryImg, game.image, `${game.name} cover art`, shortDescription, game);
+  createCoverHover(coverImg, game.image, `${game.name} cover art`, shortDescription, game);
 
   // Set title
   const title = clone.querySelector('.game-title');
@@ -4846,7 +4869,8 @@ function updatePagination() {
 }
 
 function goToPage(page) {
-  currentPage = page;
+  const totalPages = Math.ceil(collapseBoardgameGroupsForDisplay(filteredGames).length / GAMES_PER_PAGE);
+  currentPage = Math.min(Math.max(1, page), Math.max(1, totalPages));
   const state = getFiltersFromUI();
   updateURLWithFilters(state);
   updateResults();
@@ -4854,6 +4878,12 @@ function goToPage(page) {
     top: 0,
     behavior: 'smooth'
   });
+}
+
+function getPageForKeyboardNavigation(page, key, totalPages) {
+  if (key !== 'ArrowLeft' && key !== 'ArrowRight') return null;
+  const nextPage = key === 'ArrowLeft' ? page - 1 : page + 1;
+  return nextPage >= 1 && nextPage <= totalPages ? nextPage : page;
 }
 
 function handleOverflowListToggle(button) {
@@ -4997,6 +5027,18 @@ function closeAll(event) {
 
 document.addEventListener("click", closeAll);
 document.addEventListener("keydown", (event) => {
+  const target = event.target;
+  const isEditing = target instanceof Element && (
+    target.closest('input, textarea, select, [contenteditable="true"]')
+  );
+  if (!isEditing && !event.defaultPrevented && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+    const totalPages = Math.ceil(collapseBoardgameGroupsForDisplay(filteredGames).length / GAMES_PER_PAGE);
+    const nextPage = getPageForKeyboardNavigation(currentPage, event.key, totalPages);
+    if (nextPage !== null && nextPage !== currentPage) {
+      event.preventDefault();
+      goToPage(nextPage);
+    }
+  }
   if (event.key === "Escape") {
     closeAllDetails();
   }
