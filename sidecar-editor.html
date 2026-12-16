@@ -27,7 +27,33 @@
   <nav class="editor-tabs" aria-label="Editor sections">
     <button id="games-tab" class="editor-tab active" type="button">Games</button>
     <button id="overrides-tab" class="editor-tab" type="button">Custom Overrides</button>
+    <button id="boardgame-groups-tab" class="editor-tab" type="button">Boardgame Groups</button>
   </nav>
+
+  <main id="boardgame-groups-panel" class="panel boardgame-groups-panel hidden">
+    <header class="section-head">
+      <div>
+        <h2>Boardgame Groups</h2>
+        <p class="panel-help">Create a group, add games from your collection, and choose its representative. Only system groups collapse in the collection.</p>
+      </div>
+      <div class="toolbar">
+        <button id="reload-boardgame-groups" class="btn ghost" type="button">Reload</button>
+        <button id="save-boardgame-groups" class="btn" type="button">Save JSON As...</button>
+        <button id="download-boardgame-groups" class="btn ghost" type="button">Download JSON</button>
+        <button id="resync-boardgame-groups" class="btn ghost" type="button">Resync Custom Data</button>
+      </div>
+    </header>
+    <p id="boardgame-groups-status" class="actions-status" role="status"></p>
+    <p class="panel-help">Groups are saved with Custom Overrides. Save to data/custom_overrides.json, then resync to update the collection.</p>
+    <div class="boardgame-groups-workspace">
+      <aside class="boardgame-groups-sidebar">
+        <button id="create-boardgame-group" class="btn" type="button">Create group</button>
+        <label>Find a group<input id="boardgame-group-search" type="search" placeholder="Search groups..." /></label>
+        <div id="boardgame-group-list" class="boardgame-group-list" aria-label="Boardgame groups"></div>
+      </aside>
+      <section id="boardgame-group-detail" class="boardgame-group-detail" aria-label="Group editor"></section>
+    </div>
+  </main>
 
   <main id="games-tab-panel" class="layout">
     <aside class="panel left">

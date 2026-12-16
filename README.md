@@ -290,14 +290,63 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    database update. To apply edits without a full BGG sync, save the JSON files
    and click **Resync Custom Data** in the Custom Overrides page.
 
-   `application_groups` describes related games without merging or hiding any
-   records. Add every member with the same `group` value and choose a
-   `relationship`: `system` for interoperable games, `family` for closely related
-   games, or `sequel`/`series` for historical or lineage relationships. System
-   groups collapse to one representative tile on the main grid and expand
-   in-place with the labeled button on that tile. Each representative is marked
-   **Game Group**, so groups can be expanded independently. Family and
-   historical groups remain individual records.
+   **Boardgame groups**:
+   Open the **Boardgame Groups** tab in the sidecar editor. Select a group or
+   click **Create group**, set its name and relationship, then search the
+   collection to add members. Search accepts names, BGG IDs, and collection IDs;
+   duplicate copies are listed separately. Choose one member's radio button as
+   the representative. Remove members or delete groups without deleting games.
+   Use **Save JSON As...** to save `data/custom_overrides.json` (or download and
+   replace that file), then **Resync Custom Data** with the API-enabled server.
+   This saves Custom Overrides edits and boardgame groups together.
+
+   `boardgame_groups` in `data/custom_overrides.json` stores each group once:
+   ```json
+   {
+     "boardgame_groups": [
+       {
+         "id": "advancequest",
+         "name": "AdvanceQuest",
+         "relationship": "system",
+         "members": [
+           {"id": 338692, "name": "AdvanceQuest: Among I, The Fungi", "collectionId": 97117472},
+           {"id": 365873, "name": "AdvanceQuest: An Abduction in Darkhill", "collectionId": 109587707}
+         ],
+         "representative": {"id": 338692, "collectionId": 97117472}
+       }
+     ]
+   }
+   ```
+   Group IDs are stable when names change. `relationship` is `system` for
+   interoperable games, `family` for closely related games, or `sequel`/`series`
+   for lineage relationships. Only system groups collapse to a representative
+   tile and expand in place. A search matching a non-representative member still
+   shows that game even when its representative does not match.
+
+   A member's optional `collectionId` selects an exact copy. Without it, BGG ID
+   and name identify the member, with a unique BGG ID as a fallback for renamed
+   or merged editions. Missing or ambiguous members produce warnings rather than
+   silently selecting a different copy. The representative references a member
+   by `id` and `collectionId`, or by `id` and `name` when no collection ID exists.
+   At least one member and exactly one representative are required.
+
+   SQLite stores groups in `boardgame_groups` and ordered memberships in
+   `boardgame_group_members`, not duplicated JSON on every game. Full indexing
+   and custom-data resync use the same resolver. To migrate an older checkout's
+   flat group data and local database, preview and then apply:
+   ```bash
+   python scripts/migrate_boardgame_groups.py
+   python scripts/migrate_boardgame_groups.py --apply
+   ```
+   This updates the source JSON, SQLite, and compressed SQLite snapshot. Existing
+   ambiguous same-name copies are pinned using the previous database's membership.
+   Alternate files can be supplied with `--custom` and `--db`.
+
+   Run focused group tests from the repository root:
+   ```bash
+   python -m unittest scripts.test_boardgame_groups
+   node --test scripts/test_boardgame_groups.js
+   ```
 
 8. **(Optional) Discover rulebook URLs**:
    ```bash

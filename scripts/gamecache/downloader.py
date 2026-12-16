@@ -201,7 +201,6 @@ class Downloader():
 
         games = apply_integrates_copy_rules(games)
         games = apply_merged_game_rules(games)
-        games = apply_application_group_rules(games)
 
         # Cleanup the game
         for game in games:
@@ -413,111 +412,6 @@ def _has_merge_value(value):
     if isinstance(value, (int, float, Decimal)):
         return value not in (0, -1)
     return True
-
-def apply_application_group_rules(games):
-    """Populate bidirectional application-group relationships without merging records."""
-    rules = CUSTOM_OVERRIDES.get("application_groups", [])
-    if not rules:
-        return games
-
-    games_by_id = {}
-    games_by_name = {}
-    for game in games:
-        games_by_id.setdefault(game.id, []).append(game)
-        games_by_name.setdefault(str(game.name).strip().casefold(), []).append(game)
-
-    memberships = {}
-    representatives = {}
-    merged_aliases = {
-        rule.get("baseId"): rule.get("id")
-        for rule in CUSTOM_OVERRIDES.get("merged_games", [])
-        if rule.get("baseId") is not None and rule.get("id") is not None
-    }
-    for rule in rules:
-        game_id = merged_aliases.get(rule.get("id"), rule.get("id"))
-        exact_name = str(rule.get("name", "")).strip().casefold()
-        collection_id = int(rule.get("collectionId", 0) or 0)
-        exact_game = next(
-            (
-                candidate
-                for candidate in games_by_name.get(exact_name, [])
-                if not collection_id or candidate.collection_id == collection_id
-            ),
-            games_by_name.get(exact_name, [None])[0],
-        )
-        if exact_game:
-            game_id = exact_game.id
-        group_name = str(rule.get("group", "")).strip()
-        relationship = str(rule.get("relationship", "family")).strip().lower()
-        if game_id is None or not group_name:
-            continue
-        if relationship not in {"system", "family", "sequel", "series"}:
-            relationship = "family"
-        member_key = (
-            str(exact_game.collection_id)
-            if exact_game
-            else str(collection_id or game_id)
-        )
-        group_key = (group_name, relationship)
-        memberships.setdefault(group_key, []).append(member_key)
-        if rule.get("representative") is True:
-            representatives[group_key] = member_key
-
-    for game in games:
-        game.application_groups = []
-
-    for (group_name, relationship), member_ids in memberships.items():
-        unique_ids = list(dict.fromkeys(member_ids))
-        for member_key in unique_ids:
-            members = []
-            for other_key in unique_ids:
-                if other_key == member_key:
-                    continue
-                other = next(
-                    (
-                        candidate
-                        for candidates in games_by_name.values()
-                        for candidate in candidates
-                        if str(candidate.collection_id) == other_key
-                    ),
-                    None,
-                )
-                if other:
-                    members.append(_relationship_snapshot(other))
-            game = next(
-                (
-                    candidate
-                    for candidates in games_by_name.values()
-                    for candidate in candidates
-                    if str(candidate.collection_id) == member_key
-                ),
-                None,
-            )
-            if not game:
-                continue
-            representative_key = representatives.get((group_name, relationship), unique_ids[0])
-            representative_game = next(
-                (
-                    candidate
-                    for candidates in games_by_name.values()
-                    for candidate in candidates
-                    if str(candidate.collection_id) == representative_key
-                ),
-                game,
-            )
-            game.application_groups.append({
-                "name": group_name,
-                "relationship": relationship,
-                "representativeName": str(representative_game.name).casefold(),
-                "representativeCollectionId": getattr(
-                    representative_game,
-                    "collection_id",
-                    None,
-                ),
-                "members": members,
-            })
-
-    return games
 
 def apply_merged_game_rules(games):
     """Merge base-edition detail data into a displayed edition and hide the base record."""
