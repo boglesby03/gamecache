@@ -497,7 +497,13 @@ def apply_merged_game_rules(games):
                     if value not in (None, "", [], -1):
                         snapshot[field] = _json_safe_value(value)
                 snapshots.append(snapshot)
-            display.merged_editions = snapshots
+            existing_snapshots = getattr(display, "merged_editions", [])
+            snapshots_by_id = {
+                snapshot.get("id"): snapshot
+                for snapshot in [*existing_snapshots, *snapshots]
+                if isinstance(snapshot, dict) and snapshot.get("id") is not None
+            }
+            display.merged_editions = list(snapshots_by_id.values())
 
             for field in detail_fields:
                 if (

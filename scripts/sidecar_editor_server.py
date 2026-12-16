@@ -390,7 +390,13 @@ def resync_custom_data(
                         json.dumps([_database_relationship_snapshot(details)]),
                         values["contained"],
                     )
-                values["merged_editions"] = json.dumps(snapshots)
+                existing_snapshots = json.loads(display["merged_editions"] or "[]")
+                snapshots_by_id = {
+                    snapshot.get("id"): snapshot
+                    for snapshot in [*existing_snapshots, *snapshots]
+                    if isinstance(snapshot, dict) and snapshot.get("id") is not None
+                }
+                values["merged_editions"] = json.dumps(list(snapshots_by_id.values()))
                 assignments = ", ".join(f"{field} = ?" for field in values)
                 conn.execute(
                     f"UPDATE games SET {assignments} WHERE id = ?",
