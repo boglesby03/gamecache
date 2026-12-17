@@ -452,6 +452,12 @@
       "name": "Vindication: Archive of the Ancients",
       "baseId": 224783,
       "baseName": "Vindication"
+    },
+    {
+      "id": 473071,
+      "name": "Ichor: Deluxe Edition",
+      "baseId": 420915,
+      "baseName": "Ichor"
     }
   ],
   "boardgame_groups": [
@@ -989,10 +995,6 @@
           "name": "DC Deck-Building Game: Arkham Asylum"
         },
         {
-          "id": 221368,
-          "name": "DC Deck-Building Game: Confrontations"
-        },
-        {
           "id": 301665,
           "name": "DC Deck-Building Game: Dark Nights – Metal"
         },
@@ -1015,30 +1017,6 @@
         {
           "id": 394064,
           "name": "DC Deck-Building Game: Justice League Dark"
-        },
-        {
-          "id": 246535,
-          "name": "DC Deck-Building Game: Rebirth"
-        },
-        {
-          "id": 160958,
-          "name": "DC Deck-Building Game: Rivals – Batman vs The Joker"
-        },
-        {
-          "id": 252576,
-          "name": "DC Deck-Building Game: Rivals – Green Lantern vs Sinestro"
-        },
-        {
-          "id": 393385,
-          "name": "DC Deck-Building Game: Rivals – Shazam! vs Black Adam"
-        },
-        {
-          "id": 450088,
-          "name": "DC Deck-Building Game: Rivals – Superman vs. Lex Luthor"
-        },
-        {
-          "id": 360932,
-          "name": "DC Deck-Building Game: Rivals – The Flash vs Reverse-Flash"
         },
         {
           "id": 167763,
@@ -4872,6 +4850,89 @@
       "representative": {
         "id": 260605,
         "collectionId": 124238662
+      }
+    },
+    {
+      "id": "e99ecda0-9dbf-4d9d-8c70-2662be110cc5",
+      "name": "Villianous",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 256382,
+          "collectionId": 256382,
+          "name": "Disney Villainous: The Worst Takes it All"
+        },
+        {
+          "id": 302336,
+          "collectionId": 302336,
+          "name": "Marvel Villainous: Infinite Power"
+        }
+      ],
+      "representative": {
+        "id": 256382,
+        "collectionId": 256382
+      }
+    },
+    {
+      "id": "084a6593-ff50-4e47-b0da-a5b96f32b968",
+      "name": "Munchkin",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 86955,
+          "collectionId": 30237651,
+          "name": "Munchkin Zombies Deluxe"
+        },
+        {
+          "id": 1927,
+          "collectionId": 1927,
+          "name": "Munchkin"
+        }
+      ],
+      "representative": {
+        "id": 86955,
+        "collectionId": 30237651
+      }
+    },
+    {
+      "id": "ec97d509-9beb-4c01-badf-8777c5453358",
+      "name": "DC Deck-Building Rivals",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 221368,
+          "collectionId": 109562103,
+          "name": "DC Deck-Building Game: Confrontations"
+        },
+        {
+          "id": 160958,
+          "collectionId": 104870546,
+          "name": "DC Deck-Building Game: Rivals – Batman vs The Joker"
+        },
+        {
+          "id": 252576,
+          "collectionId": 127007468,
+          "name": "DC Deck-Building Game: Rivals – Green Lantern vs Sinestro"
+        },
+        {
+          "id": 393385,
+          "collectionId": 107816288,
+          "name": "DC Deck-Building Game: Rivals – Shazam! vs Black Adam"
+        },
+        {
+          "id": 360932,
+          "collectionId": 95568858,
+          "name": "DC Deck-Building Game: Rivals – The Flash vs Reverse-Flash"
+        },
+        {
+          "id": 450088,
+          "collectionId": 134198520,
+          "name": "DC Deck-Building Game: Rivals – Superman vs. Lex Luthor"
+        }
+      ],
+      "representative": {
+        "id": 221368,
+        "collectionId": 109562103
       }
     }
   ],
