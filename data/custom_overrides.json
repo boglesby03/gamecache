@@ -458,6 +458,18 @@
       "name": "Ichor: Deluxe Edition",
       "baseId": 420915,
       "baseName": "Ichor"
+    },
+    {
+      "id": 377793,
+      "name": "Jekyll & Hyde vs Scotland Yard",
+      "baseId": 297129,
+      "baseName": "Jekyll vs. Hyde"
+    },
+    {
+      "id": 67877,
+      "name": "Anomia: Promotional Edition",
+      "baseId": 67877,
+      "baseName": "Anomia"
     }
   ],
   "boardgame_groups": [
@@ -3222,6 +3234,11 @@
           "id": 406459,
           "collectionId": 118240860,
           "name": "Love Letter: Bridgerton"
+        },
+        {
+          "id": 168584,
+          "collectionId": 168584,
+          "name": "Love Letter: Batman"
         }
       ],
       "representative": {
@@ -4834,7 +4851,7 @@
     {
       "id": "cb806e9a-5075-47e4-9928-9a029b9f91d3",
       "name": "Camel Up",
-      "relationship": "family",
+      "relationship": "system",
       "members": [
         {
           "id": 260605,
@@ -4933,6 +4950,221 @@
       "representative": {
         "id": 221368,
         "collectionId": 109562103
+      }
+    },
+    {
+      "id": "238659ec-4be0-4955-84b1-1cec66df515c",
+      "name": "Table Battles",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 305221,
+          "collectionId": 75593584,
+          "name": "Dinosaur Table Battles"
+        },
+        {
+          "id": 389112,
+          "collectionId": 109787418,
+          "name": "Kaiju Table Battles"
+        }
+      ],
+      "representative": {
+        "id": 305221,
+        "collectionId": 75593584
+      }
+    },
+    {
+      "id": "b0e1c73c-b7dd-447d-95b4-cbd45c7212e9",
+      "name": "Hanami/Samurai",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 450860,
+          "collectionId": 134874035,
+          "name": "Hanami"
+        },
+        {
+          "id": 3,
+          "collectionId": 31757169,
+          "name": "Samurai"
+        }
+      ],
+      "representative": {
+        "id": 450860,
+        "collectionId": 134874035
+      }
+    },
+    {
+      "id": "5f581b26-6617-4f3e-bf49-99099ac53ee7",
+      "name": "Set a Watch",
+      "relationship": "family",
+      "members": [
+        {
+          "id": 228855,
+          "collectionId": 72740952,
+          "name": "Set a Watch"
+        },
+        {
+          "id": 307386,
+          "collectionId": 72626062,
+          "name": "Set a Watch: Swords of the Coin"
+        }
+      ],
+      "representative": {
+        "id": 228855,
+        "collectionId": 72740952
+      }
+    },
+    {
+      "id": "d8e88d03-52f2-462b-bb3b-f1fa28bce088",
+      "name": "Rhino Hero",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 91514,
+          "collectionId": 34715126,
+          "name": "Rhino Hero"
+        },
+        {
+          "id": 218333,
+          "collectionId": 134474048,
+          "name": "Rhino Hero: Super Battle"
+        }
+      ],
+      "representative": {
+        "id": 91514,
+        "collectionId": 34715126
+      }
+    },
+    {
+      "id": "af1b510f-48ae-425d-901d-5beaf90d29a0",
+      "name": "Alhambra",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 326355,
+          "collectionId": 147708884,
+          "name": "Alhambra: Premium Big Box"
+        },
+        {
+          "id": 45358,
+          "collectionId": 45358,
+          "name": "Alhambra: Big Box"
+        }
+      ],
+      "representative": {
+        "id": 326355,
+        "collectionId": 147708884
+      }
+    },
+    {
+      "id": "3a0cb8ae-3ce8-4046-99f2-aa59ebb8149e",
+      "name": "Bruges",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 136888,
+          "collectionId": 30568269,
+          "name": "Bruges"
+        },
+        {
+          "id": 314580,
+          "collectionId": 72793286,
+          "name": "Hamburg"
+        }
+      ],
+      "representative": {
+        "id": 136888,
+        "collectionId": 30568269
+      }
+    },
+    {
+      "id": "2ac7218d-0c9b-405d-99b4-4824bacdf1e4",
+      "name": "Huang",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 371688,
+          "collectionId": 104181841,
+          "name": "Huang"
+        },
+        {
+          "id": 244114,
+          "collectionId": 244114,
+          "name": "Yellow & Yangtze"
+        },
+        {
+          "id": 42,
+          "collectionId": 42,
+          "name": "Tigris & Euphrates"
+        }
+      ],
+      "representative": {
+        "id": 371688,
+        "collectionId": 104181841
+      }
+    },
+    {
+      "id": "4afb868a-99a5-4be3-8aab-69920c6f47d6",
+      "name": "Amsterdam",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 314582,
+          "collectionId": 72793298,
+          "name": "Amsterdam: Essential Edition"
+        },
+        {
+          "id": 55670,
+          "collectionId": 55670,
+          "name": "Macao"
+        }
+      ],
+      "representative": {
+        "id": 314582,
+        "collectionId": 72793298
+      }
+    },
+    {
+      "id": "45eceee3-5b46-4f86-8f22-0c5fc1a7f58c",
+      "name": "Roll Through the Ages",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 37380,
+          "collectionId": 62170869,
+          "name": "Roll Through the Ages: The Bronze Age"
+        },
+        {
+          "id": 167828,
+          "collectionId": 62170875,
+          "name": "Roll Through the Ages: The Iron Age with Mediterranean Expansion"
+        }
+      ],
+      "representative": {
+        "id": 37380,
+        "collectionId": 62170869
+      }
+    },
+    {
+      "id": "9eceaf1b-3bc4-4d81-865a-6881963cfdf2",
+      "name": "Trekking the World",
+      "relationship": "system",
+      "members": [
+        {
+          "id": 420361,
+          "collectionId": 147778610,
+          "name": "Trekking the World: Second Edition"
+        },
+        {
+          "id": 300442,
+          "collectionId": 300442,
+          "name": "Trekking the World"
+        }
+      ],
+      "representative": {
+        "id": 420361,
+        "collectionId": 147778610
       }
     }
   ],
