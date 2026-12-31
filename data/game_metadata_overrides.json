@@ -2051,6 +2051,21 @@
         }
       ]
     },
+    "1219": {
+      "name": "Labyrinth",
+      "short_description": "Hunt for treasure in an ever-changing maze. Will you open a path? Or block a rival?",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": [],
+      "pc": [
+        {
+          "store": "Steam",
+          "url": "https://store.steampowered.com/app/2386620/Labyrinth/",
+          "note": "Labyrinth",
+          "wishlisted": true
+        }
+      ]
+    },
     "1294": {
       "name": "Clue",
       "short_description": "Catch the culprit of a crime by identifying who did it, with what, and where.",
@@ -5628,7 +5643,7 @@
           "store": "Play Store",
           "url": "https://play.google.com/store/apps/details?id=com.geeksong.agricolascorer",
           "note": "Scorer",
-          "wishlisted": true
+          "support_app": true
         },
         {
           "store": "Play Store",
@@ -10148,7 +10163,7 @@
           "store": "Play Store",
           "url": "https://play.google.com/store/apps/details?id=com.digidiced.abvrelease",
           "note": "Agricola: All Creatures",
-          "wishlisted": true
+          "owned": true
         }
       ],
       "ios": [
@@ -53641,6 +53656,13 @@
           "online": true
         }
       ]
+    },
+    "475970": {
+      "name": "Unmatched: Once Upon a Time",
+      "short_description": "",
+      "rulebooks": [],
+      "supplemental_files": [],
+      "crowdfunding_links": []
     },
     "475971": {
       "name": "Unmatched Adventures: A Study in Terror",
