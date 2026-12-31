@@ -36,7 +36,7 @@ pillow==13.0.0
     # via
     #   -r requirements.in
     #   colorgram-py
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via requests-cache
 pycparser==3.12
     # via cffi
@@ -52,7 +52,7 @@ typing==3.7.4.3
     # via declxml
 typing-extensions==4.16.0
     # via cattrs
-url-normalize==4.0.0
+url-normalize==4.1.0
     # via requests-cache
 urllib3==2.8.1
     # via
