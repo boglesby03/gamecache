@@ -291,6 +291,14 @@ Create a beautiful, searchable website for your BoardGameGeek collection! This p
    and click **Resync Custom Data** in the Custom Overrides page.
 
    **Boardgame groups**:
+   To add a newly acquired game before it exists in SQLite, use **Games**
+   → enter its BGG ID → **Create / Open**, then set its name and save
+   `data/game_metadata_overrides.json`. Switch to **Boardgame Groups** and search
+   by that BGG ID or name; sidecar-only games are marked explicitly and can be
+   added without a collection ID. Save `data/custom_overrides.json` as well.
+   After the next full BGG database update, use **Resync Custom Data** to resolve
+   the pending member to its collection copy.
+
    Open the **Boardgame Groups** tab in the sidecar editor. Select a group or
    click **Create group**, set its name and relationship, then search the
    collection to add members. Search accepts names, BGG IDs, and collection IDs;

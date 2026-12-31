@@ -1642,6 +1642,20 @@
       : (left.name || "") === (right.name || "");
   }
 
+  function getBoardgameMemberCandidates() {
+    const candidates = [...state.collectionGames];
+    const databaseIds = new Set(candidates.map(game => String(game.id)));
+    for (const [id, entry] of Object.entries(state.data.games || {})) {
+      if (databaseIds.has(String(id))) continue;
+      candidates.push({
+        id: Number(id),
+        name: String(entry?.name || "").trim(),
+        sidecarOnly: true,
+      });
+    }
+    return candidates;
+  }
+
   function validateBoardgameGroups(groups) {
     if (!Array.isArray(groups)) throw new Error("Boardgame groups must be a list.");
     const ids = new Set();
@@ -1845,9 +1859,10 @@
       const message = document.createElement("p");
       message.className = "panel-help";
       results.appendChild(message);
-      if (!state.collectionGames.length) {
+      const candidates = getBoardgameMemberCandidates();
+      if (!candidates.length) {
         message.textContent = state.coverArtLoaded
-          ? "Collection unavailable. Reload the editor with a local gamecache.sqlite to search for members."
+          ? "No games are available. Reload the editor with a local gamecache.sqlite or create a game on the Games tab."
           : "Loading collection...";
         return;
       }
@@ -1855,10 +1870,13 @@
         message.textContent = "Search your collection to add members. Exact copies are shown separately.";
         return;
       }
-      const matches = state.collectionGames.filter(game =>
-        normalizeSearchText(`${game.name} ${game.id} ${game.collectionId}`).includes(query) &&
+      const matches = candidates.filter(game =>
+        normalizeSearchText(`${game.name} ${game.id} ${game.collectionId || ""}`).includes(query) &&
         !isMember(game)
-      ).sort((left, right) => left.name.localeCompare(right.name) || left.collectionId - right.collectionId);
+      ).sort((left, right) =>
+        left.name.localeCompare(right.name) ||
+        (Number(left.collectionId) || 0) - (Number(right.collectionId) || 0)
+      );
       message.textContent = matches.length === 0
         ? "No matching games are available to add."
         : matches.length > 40
@@ -1869,17 +1887,22 @@
         row.className = "boardgame-member-row";
         const info = document.createElement("span");
         const title = document.createElement("strong");
-        title.textContent = game.name;
+        title.textContent = game.name || `BGG ${game.id}`;
         const ids = document.createElement("small");
-        ids.textContent = `BGG ${game.id} · Copy ${game.collectionId}`;
+        ids.textContent = game.collectionId
+          ? `BGG ${game.id} · Copy ${game.collectionId}`
+          : `BGG ${game.id} · Sidecar only; collection copy will be resolved after the next database update`;
         info.append(title, ids);
         const add = document.createElement("button");
         add.type = "button";
         add.className = "btn mini";
         add.textContent = "Add";
-        add.setAttribute("aria-label", `Add ${game.name} copy ${game.collectionId}`);
+        add.setAttribute("aria-label", game.collectionId
+          ? `Add ${game.name} copy ${game.collectionId}`
+          : `Add ${game.name || `BGG ${game.id}`} as a sidecar-only member`);
         add.addEventListener("click", () => {
-          group.members.push({ ...game });
+          const { sidecarOnly: _sidecarOnly, ...member } = game;
+          group.members.push(member);
           if (!group.representative) group.representative = boardgameMemberReference(game);
           setOverridesDirty(true);
           renderMembers();
