@@ -370,15 +370,17 @@ body.game-details-modal-open {
 .game-details {
     box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
     border-radius: 8px;
-    left: 50%;
+    left: var(--game-details-center-x, 50%);
     position: fixed;
-    top: 50%;
+    top: var(--game-details-center-y, 50%);
     transform: translate(-50%, -50%);
-    width: min(900px, calc(100vw - 32px));
+    width: min(900px, calc(var(--game-details-viewport-width, 100vw) - 32px));
     max-height: calc(100vh - 32px);
+    max-height: calc(var(--game-details-viewport-height, 100dvh) - 32px);
     z-index: 101;
     padding: 0;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
     display: flex;
     flex-direction: column;
     font-size: 12px
@@ -448,6 +450,7 @@ body.game-details-modal-open {
 }
 
 .game-details-body {
+    flex: 1 1 auto;
     min-height: 0;
     overflow-x: hidden;
     overflow-y: auto;
@@ -1207,9 +1210,27 @@ a.accessory-tile.wl-accessory-chip {
     background: #f8f9fa;
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 15px;
     margin-top: auto;
     flex-shrink: 0;
+}
+
+.bottom-info .stat-item {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.bottom-info a {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-height: 500px) {
+    .game-details-body {
+        flex-shrink: 0;
+        overflow: visible;
+    }
 }
 
 .boardgame-group-toggle {
@@ -1264,10 +1285,6 @@ a.accessory-tile.wl-accessory-chip {
     text-align: center;
     pointer-events: none;
     z-index: 4;
-}
-
-.base-game-bgg-link-section a {
-    white-space: nowrap;
 }
 
 .loading {

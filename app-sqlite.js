@@ -982,12 +982,11 @@ function initializeUI() {
     updateStats();
   });
 
-  window.addEventListener('resize', function () {
-    const openDetails = document.querySelector('details[open] .game-details');
-    if (openDetails) {
-      positionPopupInViewport(openDetails);
-    }
-  });
+  window.addEventListener('resize', positionOpenGameDetailsInViewport);
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', positionOpenGameDetailsInViewport);
+    window.visualViewport.addEventListener('scroll', positionOpenGameDetailsInViewport);
+  }
 }
 
 function handleMoreButtonClick(button) {
@@ -4921,9 +4920,20 @@ function getTextColorForBg(rgbColor) {
   return luminance > 0.5 ? '#000000' : '#FFFFFF';
 }
 
-function positionPopupInViewport(popup) {
-  popup.style.height = '';
-  popup.style.overflowY = 'hidden';
+function positionOpenGameDetailsInViewport() {
+  const popup = document.querySelector('details.game-card[open] .game-details');
+  if (!popup) return;
+
+  const viewport = window.visualViewport;
+  const width = viewport ? viewport.width : window.innerWidth;
+  const height = viewport ? viewport.height : window.innerHeight;
+  const offsetLeft = viewport ? viewport.offsetLeft : 0;
+  const offsetTop = viewport ? viewport.offsetTop : 0;
+
+  popup.style.setProperty('--game-details-viewport-width', `${width}px`);
+  popup.style.setProperty('--game-details-viewport-height', `${height}px`);
+  popup.style.setProperty('--game-details-center-x', `${offsetLeft + width / 2}px`);
+  popup.style.setProperty('--game-details-center-y', `${offsetTop + height / 2}px`);
 }
 
 function on_render() {
@@ -4982,7 +4992,7 @@ function setupGameDetails() {
         if (gameDetails) {
           requestAnimationFrame(() => {
             document.body.classList.add("game-details-modal-open");
-            positionPopupInViewport(gameDetails);
+            positionOpenGameDetailsInViewport();
             gameDetails.focus();
           });
         }
